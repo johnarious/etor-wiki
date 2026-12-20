@@ -1,3 +1,44 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+// Etor: γραμματοσειρές με ελληνικά. Οι γραμματοσειρές του ITS theme δεν έχουν ελληνικούς χαρακτήρες.
+:root {
+  --etor-heading: "Alegreya SC", "Alegreya", Georgia, serif;
+  --etor-body: "Alegreya", Georgia, serif;
+}
+
+body,
+article,
+article p,
+article li,
+article blockquote,
+.popover,
+.search,
+.explorer,
+input {
+  font-family: var(--etor-body) !important;
+}
+
+// Small caps μόνο στον τίτλο του site: στα ελληνικά τα small caps κρατάνε τους τόνους.
+.page-title,
+.page-title a {
+  font-family: var(--etor-heading) !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--etor-body) !important;
+  font-weight: 700;
+}
+
+article {
+  font-size: 1.1rem;
+}
+
+// Το ITS theme μετακινεί το κείμενο 45px δεξιά από τον τίτλο της σελίδας.
+.markdown-preview-view {
+  margin-left: 0 !important;
+}
