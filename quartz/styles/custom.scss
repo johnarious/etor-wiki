@@ -38,6 +38,17 @@ article {
   font-size: 1.1rem;
 }
 
+// Εικόνες: σε όλο το πλάτος του κειμένου, με στρογγυλεμένες γωνίες.
+article img {
+  display: block;
+  max-width: 100%;
+  max-height: 70vh;
+  width: auto;
+  height: auto;
+  margin: 1rem auto;
+  border-radius: 6px;
+}
+
 // Το ITS theme μετακινεί το κείμενο 45px δεξιά από τον τίτλο της σελίδας.
 .markdown-preview-view {
   margin-left: 0 !important;
