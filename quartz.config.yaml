@@ -222,7 +222,9 @@ plugins:
   - source: "@quartz-community/footer"
     enabled: true
     options:
-      links: {}
+      # Η σημείωση που ζητάει το Fan Content Policy της Wizards of the Coast (για τους χάρτες τους).
+      links:
+        "Etor – The Borderland is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.": "https://company.wizards.com/en/legal/fancontentpolicy"
     layout:
       position: footer
       priority: 50
