@@ -11,6 +11,7 @@ description: Οι δυνάμεις που παλεύουν για τα Borderlan
 - [[Thornfoot Clan]]: halflings και νάνοι barbarians με ξύλινες μάσκες.
 - [[Moon Elves of Shar]]: οι εξόριστοι των moon elves.
 - [[Cult of the Dragon]]: όσοι λατρεύουν τους απέθαντους δράκους.
+- [[Σπασμένος Κύκλος]]: το κομμάτι της Cult που στράφηκε ενάντια στη Λευκή Μάσκα.
 
 ## Στα Caves of Chaos
 
