@@ -1,6 +1,8 @@
 ---
 title: Ilsa
 description: Μια necromancer της Λευκής Μάσκας.
+aliases:
+  - Phaia
 ---
 
 ![[ilsa.jpg|Ilsa]]
@@ -13,3 +15,4 @@ description: Μια necromancer της Λευκής Μάσκας.
 
 - Κάνει πειράματα σε νεκρούς.
 - Θεωρεί τα πειράματά της ιδιοκτησία της Λευκής Μάσκας.
+- Κάποιοι την έχουν δει και με άλλη μορφή: ως **Phaia**, μια necromancer της Cult μέσα στο Doomvault. Δείτε [[Masters Domain|Masters' Domain]].
