@@ -15,14 +15,14 @@ aliases:
 | Τι | Plot Points |
 | --- | --- |
 | Κάθε session που έρχεστε | 1 ανά session |
-| Party Leader | 1 ανά session |
-| Lorekeeper | 2 ανά session |
-| Cartographer | 1 ανά session |
-| Mapmaker | 1 ανά session |
 | Group DJ Bard | 1 ανά session |
 | Riddles, puzzles ή plot που λύσατε | 1–3 ανά session |
 | Personal Quest | 1–15, και 1 για κάθε session που προσπαθείτε να το πετύχετε |
 | Cool RP Scene | 1–2 ανά session, όταν την προτείνει το party |
+| (Expedition) Party Leader | 1 ανά session |
+| (Expedition) Lorekeeper | 2 ανά session |
+| (Expedition) Cartographer | 1 ανά session |
+| (Expedition) Mapmaker | 1 ανά session |
 
 ## Τι παίρνετε
 
