@@ -1,8 +1,10 @@
 @use "./variables.scss" as *;
 
 // Etor: γραμματοσειρές με ελληνικά. Οι γραμματοσειρές του ITS theme δεν έχουν ελληνικούς χαρακτήρες.
+// Cinzel Decorative μόνο για τον τίτλο του site (λατινικά). Noto Serif Display για τις επικεφαλίδες (έχει ελληνικά).
 :root {
-  --etor-heading: "Alegreya SC", "Alegreya", Georgia, serif;
+  --etor-heading: "Cinzel Decorative", "Alegreya SC", Georgia, serif;
+  --etor-display: "Noto Serif Display", "Alegreya", Georgia, serif;
   --etor-body: "Alegreya", Georgia, serif;
 }
 
@@ -30,7 +32,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: var(--etor-body) !important;
+  font-family: var(--etor-display) !important;
   font-weight: 700;
 }
 
@@ -138,3 +140,440 @@ textarea.pc-note { display: block; width: 100%; box-sizing: border-box; min-heig
 textarea.pc-note:focus { outline: none; border-color: var(--secondary); box-shadow: 0 0 0 2px var(--highlight); }
 .pc-note-hint { font-size: 0.85rem; color: var(--gray); }
 .popover .pc-box, .popover .pc-note-hint { display: none; }
+
+// ════════════════════════════════════════════════════════════════════════════
+// Fantasy εμφάνιση «Arcane Night»: μωβ νυχτερινός ουρανός με αστέρια,
+// γυάλινη κάρτα για το κείμενο, φωτεινοί τίτλοι. Το ITS theme ζει σε
+// @layer obsidian, άρα οι κανόνες εδώ (χωρίς layer) κερδίζουν.
+// ════════════════════════════════════════════════════════════════════════════
+
+// ── Χρώματα του ITS theme: σκοτεινό ──
+:root[saved-theme="dark"] body {
+  --note: #140d26;
+  --td: transparent;
+  --note-rgb: 20, 13, 38;
+  --outer-bar: #0d0819;
+  --side-bar-bg: transparent;
+  --dark-sidebar: #1a1033;
+  --aside-bg: #170e2c;
+  --deep-dark-accent: #24143f;
+  --dark-accent: #3d2466;
+  --accent: #9b5de5;
+  --accent-color: 155, 93, 229;
+  --lite-accent: #c79bff;
+  --accent2: #ff8fd8;
+  --accent2-lite: #e3b8ff;
+  --headers: #e9d7ff;
+  --text: #e6def3;
+  --soft-text: #b9abd3;
+  --faint-text: #7a6d99;
+  --inactive: #8a79ad;
+  --bg: #2a1a48;
+  --fg: #ffffff;
+  --hr: #4a3373;
+  --table: #2b1d4a;
+  --th: #3d2466;
+  --tag: #3d2466;
+  --tag-text: #ffc6f1;
+  --code-bg: #1d1433;
+  --code-text: #ffb3ec;
+  --i-at: #ff9de6;
+  --folder: #b98cff;
+  --folder-open: #ff9de6;
+  --highlight: #a66bff40;
+  --hvr: #9b5de544;
+  --hvr-active: #c45ee566;
+  --text-normal: #e6def3;
+  --text-muted: #b9abd3;
+  --text-faint: #7a6d99;
+  --text-accent: #dcb2ff;
+  --text-accent-hover: #ff9de6;
+  --link-color: #dcb2ff;
+  --link-color-hover: #ff9de6;
+  --nav-item-color: #d8cdec;
+  --nav-item-color-hover: #ffffff;
+  --nav-item-background-hover: #3d246699;
+  --nav-item-background-active: #3d2466;
+  --tag-background: #3d2466;
+  --tag-background-hover: #9b5de5;
+  --h1-color: #f6efff;
+  --h2-color: #ecc2ff;
+  --h3-color: #cdb8ff;
+  --h4-color: #e0d0ff;
+  --h5-color: #e0d0ff;
+  --h6-color: #e0d0ff;
+  --hr-color: #4a3373;
+  --blockquote-border-color: #b77cff;
+  --blockquote-background-color: transparent;
+  --blockquote-color: #efe6ff;
+
+  --etor-card: rgba(20, 12, 40, 0.66);
+  --etor-card-border: rgba(196, 150, 255, 0.2);
+  --etor-glow: rgba(170, 100, 255, 0.45);
+  --etor-glow-pink: rgba(255, 130, 220, 0.55);
+  --etor-line: rgba(196, 150, 255, 0.16);
+
+  background-color: #0d0819;
+  background-image:
+    radial-gradient(ellipse 80% 55% at 50% -8%, rgba(126, 64, 214, 0.55), transparent 70%),
+    radial-gradient(ellipse 55% 45% at 100% 100%, rgba(214, 64, 178, 0.3), transparent 70%),
+    radial-gradient(ellipse 50% 50% at 0% 75%, rgba(72, 44, 170, 0.35), transparent 70%),
+    linear-gradient(180deg, #1b0f35 0%, #0f0920 55%, #170b2c 100%);
+  background-attachment: fixed;
+}
+
+// ── Χρώματα του ITS theme: φωτεινό («λυκόφως σε περγαμηνή») ──
+:root[saved-theme="light"] body {
+  --note: #f7f1fc;
+  --td: transparent;
+  --note-rgb: 247, 241, 252;
+  --outer-bar: #efe5f9;
+  --side-bar-bg: transparent;
+  --dark-sidebar: #ece1f8;
+  --aside-bg: #f1e8fa;
+  --dark-accent: #e3d0fa;
+  --accent: #7b2fc0;
+  --accent-color: 123, 47, 192;
+  --lite-accent: #9b5de5;
+  --accent2: #c02a8f;
+  --accent2-lite: #7b2fc0;
+  --headers: #4a1f7a;
+  --text: #2b1e40;
+  --soft-text: #5d4a7a;
+  --faint-text: #9a88b5;
+  --inactive: #8a79ad;
+  --bg: #eadcf8;
+  --hr: #d6c2ee;
+  --table: #f1e7fb;
+  --th: #e3d0fa;
+  --tag: #e3d0fa;
+  --tag-text: #5a1f8f;
+  --code-bg: #efe4fa;
+  --code-text: #a0207a;
+  --folder: #7b2fc0;
+  --folder-open: #c02a8f;
+  --highlight: #9b5de526;
+  --text-normal: #2b1e40;
+  --text-muted: #5d4a7a;
+  --text-accent: #7b2fc0;
+  --text-accent-hover: #c02a8f;
+  --link-color: #7b2fc0;
+  --link-color-hover: #c02a8f;
+  --nav-item-color: #3a2a52;
+  --nav-item-background-hover: #e3d0fa;
+  --nav-item-background-active: #e3d0fa;
+  --h1-color: #3b1766;
+  --h2-color: #7a2390;
+  --h3-color: #5a2fa0;
+  --h4-color: #4a1f7a;
+  --h5-color: #4a1f7a;
+  --h6-color: #4a1f7a;
+  --hr-color: #d6c2ee;
+  --blockquote-border-color: #9b5de5;
+  --blockquote-background-color: transparent;
+  --blockquote-color: #33224d;
+
+  --etor-card: rgba(255, 255, 255, 0.72);
+  --etor-card-border: rgba(123, 47, 192, 0.16);
+  --etor-glow: rgba(155, 93, 229, 0.25);
+  --etor-glow-pink: rgba(192, 42, 143, 0.3);
+  --etor-line: rgba(123, 47, 192, 0.14);
+
+  background-color: #f4ecfb;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(190, 150, 255, 0.45), transparent 70%),
+    radial-gradient(ellipse 50% 40% at 100% 100%, rgba(255, 170, 225, 0.35), transparent 70%),
+    linear-gradient(180deg, #f3eafc 0%, #f8f3fd 60%, #f5eafa 100%);
+  background-attachment: fixed;
+}
+
+// ── Αστέρια (μόνο στο σκοτεινό) ──
+:root[saved-theme="dark"] body::before,
+:root[saved-theme="dark"] body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-repeat: repeat;
+}
+:root[saved-theme="dark"] body::before {
+  background-image:
+    radial-gradient(1px 1px at 23px 41px, rgba(255, 255, 255, 0.9), transparent),
+    radial-gradient(1px 1px at 97px 133px, rgba(255, 230, 255, 0.8), transparent),
+    radial-gradient(1.5px 1.5px at 171px 67px, rgba(255, 255, 255, 0.85), transparent),
+    radial-gradient(1px 1px at 211px 191px, rgba(220, 200, 255, 0.7), transparent),
+    radial-gradient(1px 1px at 59px 233px, rgba(255, 255, 255, 0.6), transparent),
+    radial-gradient(1px 1px at 139px 17px, rgba(255, 210, 245, 0.7), transparent);
+  background-size: 257px 263px;
+  opacity: 0.55;
+}
+:root[saved-theme="dark"] body::after {
+  background-image:
+    radial-gradient(2px 2px at 61px 89px, rgba(255, 255, 255, 0.95), transparent),
+    radial-gradient(1.5px 1.5px at 313px 241px, rgba(235, 200, 255, 0.9), transparent),
+    radial-gradient(2px 2px at 199px 359px, rgba(255, 190, 240, 0.85), transparent),
+    radial-gradient(1.5px 1.5px at 367px 47px, rgba(255, 255, 255, 0.8), transparent);
+  background-size: 419px 401px;
+  opacity: 0.7;
+  animation: etor-twinkle 6s ease-in-out infinite alternate;
+}
+@keyframes etor-twinkle {
+  from { opacity: 0.25; }
+  to { opacity: 0.8; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root[saved-theme="dark"] body::after { animation: none; }
+}
+
+// ── Η κάρτα του κειμένου ──
+main.center {
+  background: var(--etor-card);
+  border: 1px solid var(--etor-card-border);
+  border-radius: 18px;
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, 0.35),
+    0 0 60px -10px var(--etor-glow);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  padding: 0.5rem 2.25rem 2rem !important;
+  margin-top: 1.25rem !important;
+  margin-bottom: 1.25rem !important;
+}
+@media (max-width: 800px) {
+  main.center {
+    padding: 0.25rem 1rem 1.25rem !important;
+    border-radius: 12px;
+  }
+}
+
+// ── Τίτλος του site ──
+.page-title a {
+  letter-spacing: 0.02em;
+  background: linear-gradient(180deg, #ffffff 10%, #e8c9ff 60%, #c58cff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+  filter: drop-shadow(0 0 10px var(--etor-glow));
+}
+:root[saved-theme="light"] .page-title a {
+  background: linear-gradient(180deg, #5a1f8f 10%, #7b2fc0 60%, #c02a8f 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+// ── Επικεφαλίδες ──
+article h1,
+.article-title {
+  font-weight: 400 !important;
+  letter-spacing: 0.01em;
+  color: var(--h1-color) !important;
+  text-shadow: 0 0 22px var(--etor-glow);
+}
+article h2 {
+  font-weight: 400 !important;
+  color: var(--h2-color) !important;
+  text-shadow: 0 0 16px var(--etor-glow);
+  border-bottom: 0 !important;
+}
+article h2::after {
+  content: "";
+  display: block;
+  height: 1px;
+  margin-top: 0.35em;
+  background: linear-gradient(90deg, var(--h2-color), var(--etor-glow-pink) 35%, transparent 85%);
+  opacity: 0.8;
+}
+article h3 {
+  color: var(--h3-color) !important;
+}
+article h4,
+article h5,
+article h6 {
+  color: var(--h4-color) !important;
+}
+
+// ── Links ──
+article a.internal,
+article a.external {
+  color: var(--link-color) !important;
+  background: transparent !important;
+  text-decoration: underline dotted;
+  text-decoration-color: color-mix(in srgb, var(--link-color) 45%, transparent);
+  text-underline-offset: 3px;
+  transition: color 0.15s ease, text-shadow 0.15s ease;
+}
+article a.internal:hover,
+article a.external:hover {
+  color: var(--link-color-hover) !important;
+  text-decoration-color: var(--link-color-hover);
+  text-shadow: 0 0 10px var(--etor-glow-pink);
+}
+
+// ── Παραθέματα ──
+article blockquote {
+  border-left: 3px solid var(--blockquote-border-color) !important;
+  border-radius: 0 10px 10px 0;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 22%, transparent), transparent 90%) !important;
+  box-shadow: -6px 0 16px -8px var(--etor-glow);
+  font-style: italic;
+  color: var(--blockquote-color) !important;
+  padding: 0.6rem 1rem !important;
+}
+
+// ── Πίνακες ──
+article table {
+  border-collapse: separate !important;
+  border-spacing: 0;
+  border: 1px solid var(--etor-card-border) !important;
+  border-radius: 10px;
+  overflow: hidden;
+}
+article table th {
+  background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 45%, transparent), color-mix(in srgb, var(--accent2) 30%, transparent)) !important;
+  color: var(--text) !important;
+  border: 0 !important;
+}
+article table td {
+  border: 0 !important;
+  border-top: 1px solid var(--etor-line) !important;
+  background: transparent !important;
+}
+article table tr:hover td {
+  background: color-mix(in srgb, var(--accent) 12%, transparent) !important;
+}
+
+// ── Γραμμές ──
+article hr {
+  border: 0 !important;
+  height: 1px !important;
+  background: linear-gradient(90deg, transparent, var(--h2-color), transparent) !important;
+  opacity: 0.6;
+}
+
+// ── Εικόνες ──
+article img {
+  border-radius: 10px;
+  box-shadow:
+    0 0 0 1px var(--etor-card-border),
+    0 12px 40px -8px var(--etor-glow);
+}
+
+// ── Μενού (explorer) ──
+.explorer a,
+.explorer button.folder-button {
+  color: var(--nav-item-color) !important;
+  transition: color 0.15s ease, text-shadow 0.15s ease;
+}
+.explorer a:hover,
+.explorer button.folder-button:hover {
+  color: var(--link-color-hover) !important;
+  text-shadow: 0 0 8px var(--etor-glow-pink);
+}
+.explorer a.active {
+  color: var(--link-color-hover) !important;
+  font-weight: 700;
+}
+.explorer .folder-icon {
+  color: var(--folder) !important;
+}
+
+// ── Αναζήτηση και κουμπιά ──
+.search > .search-button {
+  background: color-mix(in srgb, var(--accent) 14%, transparent) !important;
+  border: 1px solid var(--etor-card-border) !important;
+  border-radius: 999px !important;
+}
+.search > .search-container > .search-space {
+  background: var(--note) !important;
+  border: 1px solid var(--etor-card-border) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 0 60px -10px var(--etor-glow) !important;
+}
+a.tag-link,
+.tags a {
+  background: linear-gradient(135deg, #9b5de5, #e05fb8) !important;
+  color: #fff !important;
+  border-radius: 999px !important;
+}
+
+// ── Popovers ──
+.popover > .popover-inner {
+  background: var(--note) !important;
+  border: 1px solid var(--etor-card-border) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 16px 50px rgba(0, 0, 0, 0.4), 0 0 40px -10px var(--etor-glow) !important;
+}
+
+// ── Επιλογή κειμένου και scrollbar ──
+::selection {
+  background: color-mix(in srgb, var(--accent) 40%, transparent);
+}
+* {
+  scrollbar-color: color-mix(in srgb, var(--accent) 55%, transparent) transparent;
+}
+
+// ── Hex maps: λιλά αντί για χρυσό ──
+.hexmap a.hex:hover,
+.hexmap a.hex:focus-visible {
+  background: rgba(220, 170, 255, 0.45) !important;
+}
+.hexmap a.area:hover,
+.hexmap a.area:focus-visible {
+  background: rgba(220, 170, 255, 0.3) !important;
+  box-shadow: 0 0 0 2px rgba(235, 200, 255, 0.95), 0 0 18px rgba(200, 120, 255, 0.8);
+}
+
+// ── Διορθώσεις μετά τον πρώτο έλεγχο ──
+article table,
+article th,
+article td,
+.breadcrumb-container,
+.content-meta,
+.toc,
+.backlinks,
+footer {
+  font-family: var(--etor-body) !important;
+}
+article table tr {
+  background: transparent !important;
+}
+article table tbody tr:nth-child(even) td {
+  background: color-mix(in srgb, var(--accent) 5%, transparent) !important;
+}
+main.center > .page-header {
+  margin-top: 1.5rem !important;
+}
+article table tbody tr:hover td {
+  background: color-mix(in srgb, var(--accent) 14%, transparent) !important;
+}
+article h2 {
+  margin-top: 2rem !important;
+}
+article h2::after {
+  height: 2px;
+  border-radius: 2px;
+}
+.toc ul a {
+  color: var(--soft-text) !important;
+}
+.toc ul a.in-view,
+.toc ul a:hover {
+  color: var(--link-color) !important;
+}
+.article-title,
+article h1 {
+  line-height: 1.25 !important;
+}
+@media (max-width: 800px) {
+  .page-title,
+  .page-title a {
+    font-size: 0.85rem !important;
+    letter-spacing: 0 !important;
+    line-height: 1.2 !important;
+    white-space: normal;
+  }
+  .article-title {
+    font-size: 1.9rem !important;
+  }
+}
