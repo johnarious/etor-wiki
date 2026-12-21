@@ -12,3 +12,8 @@ aliases:
 ## Τι λέγεται
 
 - Kobolds επιτέθηκαν στη Revenguard και στα κοντινά χωριά. Πίσω τους βρισκόταν ένας πράσινος δράκος, και πίσω από τον δράκο η Cult of the Dragon. Δείτε [[Η Λευκή Μάσκα]].
+
+## Πρόσωπα
+
+- [[Sister Calia]]: θεραπεύτρια της Selûne.
+- [[Tobin Brindle|Tobin «Two-Teas» Brindle]]: ο πανδοχέας του Half-House Inn.
