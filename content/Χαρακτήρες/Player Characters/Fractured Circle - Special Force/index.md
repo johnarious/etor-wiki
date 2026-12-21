@@ -1,0 +1,15 @@
+---
+title: "Fractured Circle: Special Force"
+description: Το party που δουλεύει για τον Σπασμένο Κύκλο.
+---
+
+Το party που δουλεύει για τον [[Σπασμένος Κύκλος|Σπασμένο Κύκλο (Fractured Circle)]].
+
+| Χαρακτήρας | Παίκτης | Με μια ματιά |
+| --- | --- | --- |
+| [[Aldric]] | — | Squire μιας ιππότισσας του Edar. Ορκίστηκε να τη φέρει πίσω. |
+| [[Bram]] | Αποστόλης | Αγρότης από το Elmvale που έχασε την οικογένειά του από τους paladins του Pelor. |
+| [[Daven Vigil\|Daven Vigil «το Κυνηγόσκυλο»]] | — | Κυνηγός μάγων του Τάγματος του Άγρυπνου Ματιού. |
+| [[Severin]] | Alex | Drow elf, arcane trickster, από τη Cult of the Dragon. |
+| [[Valu]] | Βασίλης Αλ. | Γέρος γιατρός της Everhope. |
+| [[Παιδάκι]] | — | Ένα παιδί από τη Zyrraketh που ακούει φωνές. |
