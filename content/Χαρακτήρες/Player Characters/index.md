@@ -10,3 +10,4 @@ description: Οι χαρακτήρες των παικτών, με το backstor
 ## Parties
 
 - **[[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]]**
+- **[[Χαρακτήρες/Player Characters/First Barons of Revenguard/index|First Barons of Revenguard]]**
