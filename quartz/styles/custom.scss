@@ -577,3 +577,150 @@ article h1 {
     font-size: 1.9rem !important;
   }
 }
+
+// ════════════════════════════════════════════════════════════════════════════
+// Panels: κάρτες με εικόνα για τις ενότητες, banner και έμβλημα στις σελίδες
+// των φακέλων. Markup: <div class="etor-cards"><a class="etor-card" …>.
+// ════════════════════════════════════════════════════════════════════════════
+.etor-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 14px;
+  margin: 1.25rem 0 1.75rem;
+}
+article a.etor-card {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 3;
+  border-radius: 14px;
+  overflow: hidden;
+  padding: 0 !important;
+  background: #000 !important;
+  border: 1px solid var(--etor-card-border);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  text-decoration: none !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+article a.etor-card img {
+  display: block;
+  width: 100%;
+  height: 100% !important;
+  max-height: none !important;
+  margin: 0 !important;
+  object-fit: cover;
+  object-position: var(--pos, center);
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  transition: transform 0.45s ease, filter 0.45s ease;
+  filter: saturate(0.95) brightness(0.92);
+}
+article a.etor-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.45), 0 0 26px var(--etor-glow);
+  text-shadow: none !important;
+}
+article a.etor-card:hover img {
+  transform: scale(1.06);
+  filter: saturate(1.1) brightness(1);
+}
+.etor-card-label {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 2.4rem 0.85rem 0.7rem;
+  background: linear-gradient(180deg, transparent, rgba(12, 6, 28, 0.94) 70%);
+  color: #fff;
+  font-family: var(--etor-display);
+  font-size: 1.15rem;
+  line-height: 1.2;
+  text-shadow: 0 0 12px rgba(190, 120, 255, 0.7);
+}
+.etor-card-text {
+  display: block;
+  margin-top: 0.25rem;
+  font-family: var(--etor-body);
+  font-size: 0.85rem;
+  line-height: 1.3;
+  color: #e6dcf5;
+  text-shadow: none;
+}
+article img.etor-banner {
+  width: 100% !important;
+  height: 250px !important;
+  max-height: none !important;
+  object-fit: cover;
+  object-position: var(--pos, center 35%);
+  border-radius: 14px !important;
+  margin: 0.5rem 0 1.25rem !important;
+}
+article img.etor-emblem {
+  width: 190px !important;
+  height: 190px !important;
+  object-fit: cover;
+  border-radius: 50% !important;
+  margin: 0.5rem auto 1.25rem !important;
+  box-shadow: 0 0 0 2px var(--etor-card-border), 0 0 40px var(--etor-glow) !important;
+}
+.etor-credit {
+  margin-top: -0.9rem;
+  font-size: 0.75rem;
+  color: var(--text-faint);
+  text-align: right;
+}
+@media (max-width: 800px) {
+  .etor-cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .etor-card-label { font-size: 1rem; padding: 1.8rem 0.6rem 0.55rem; }
+  .etor-card-text { display: none; }
+  article img.etor-banner { height: 170px !important; }
+}
+
+// ── Μενού: στρογγυλή εικόνα για κάθε φάκελο (αντί για το εικονίδιο φακέλου) ──
+// Το data-path είναι η διαδρομή του φακέλου μέσα στο content/.
+$etor-folder-icons: (
+  "Φήμες": "rumours",
+  "Φατρίες": "factions",
+  "Φατρίες/Outer Woods Factions": "outer-woods-factions",
+  "Φατρίες/Caves of Chaos Factions": "caves-of-chaos-factions",
+  "Χαρακτήρες": "characters",
+  "Χαρακτήρες/NPCs": "npcs",
+  "Χαρακτήρες/NPCs/Revenguard NPCs": "revenguard-npcs",
+  "Χαρακτήρες/NPCs/Cult of the Dragon NPCs": "cult-of-the-dragon-npcs",
+  "Χαρακτήρες/NPCs/Shadow Market NPCs": "shadow-market-npcs",
+  "Χαρακτήρες/NPCs/Necropolis NPCs": "necropolis-npcs",
+  "Χαρακτήρες/NPCs/Caves of Chaos NPCs": "caves-of-chaos-npcs",
+  "Χαρακτήρες/Player Characters": "player-characters",
+  "Χαρακτήρες/Player Characters/First Barons of Revenguard": "first-barons",
+  "Χαρακτήρες/Player Characters/Fractured Circle - Special Force": "fractured-circle",
+  "Borderlands": "borderlands",
+  "Borderlands/Outer Woods": "outer-woods",
+  "Borderlands/Stolen Lands": "stolen-lands",
+  "Borderlands/Black Keep": "black-keep",
+  "Borderlands/Everhope": "everhope",
+  "Borderlands/Everhope/Revenguard": "revenguard",
+  "Borderlands/Everhope/Revenguard/Shops": "shops",
+  "Borderlands/Doomvault": "doomvault",
+  "Session Recaps": "session-recaps",
+  "Session Recaps/First Barons of Revenguard Sessions": "first-barons",
+  "Session Recaps/Fractured Circle - Special Force Sessions": "fractured-circle",
+);
+@each $path, $icon in $etor-folder-icons {
+  .explorer .folder-container[data-path="#{$path}"] .nav-folder-title-content::before {
+    content: "" !important;
+    font-size: 0 !important;
+    width: 24px !important;
+    height: 24px !important;
+    margin-top: -2px;
+    border-radius: 50%;
+    background: url("./images/icon-#{$icon}.jpg") center / cover no-repeat;
+    box-shadow:
+      0 0 0 1.5px rgba(220, 180, 255, 0.55),
+      0 0 10px rgba(180, 110, 255, 0.45);
+  }
+}
+.explorer .folder-container:hover .nav-folder-title-content::before {
+  filter: brightness(1.15);
+}

@@ -1,11 +1,18 @@
 ---
 title: Φατρίες
-description: Οι δυνάμεις που παλεύουν για τα Borderlands.
+description: Οι δυνάμεις που παλεύουν για τα Borderlands, ανά περιοχή.
 ---
 
-Οι δυνάμεις που παλεύουν για τα Borderlands.
+<img class="etor-emblem" src="sec-factions.jpg" alt="Το έμβλημα μιας φατρίας">
 
-## Στο Outer Woods
+Οι δυνάμεις που παλεύουν για τα Borderlands, ανά περιοχή.
+
+<div class="etor-cards">
+<a class="etor-card" href="Φατρίες/Outer Woods Factions/index" data-no-popover="true"><img src="thornfoot-clan.jpg" alt=""><span class="etor-card-label">Outer Woods<span class="etor-card-text">Ξωτικά, halflings και η Cult of the Dragon.</span></span></a>
+<a class="etor-card" href="Φατρίες/Caves of Chaos Factions/index" data-no-popover="true"><img src="spider-eye-tribe.jpg" alt=""><span class="etor-card-label">Caves of Chaos<span class="etor-card-text">Οι φυλές των σπηλιών.</span></span></a>
+</div>
+
+## Outer Woods
 
 - [[Sylvan Hold]]: τα wood elves του Vesper, του Λευκού Λύκου.
 - [[Thornfoot Clan]]: halflings και νάνοι barbarians με ξύλινες μάσκες.
@@ -13,7 +20,7 @@ description: Οι δυνάμεις που παλεύουν για τα Borderlan
 - [[Cult of the Dragon]]: όσοι λατρεύουν τους απέθαντους δράκους.
 - [[Σπασμένος Κύκλος]]: το κομμάτι της Cult που στράφηκε ενάντια στη Λευκή Μάσκα.
 
-## Στα Caves of Chaos
+## Caves of Chaos
 
 - [[Spider-Eye Tribe]]: goblins που καβαλούν αράχνες.
 - [[Ashblood Orcs]]: orcs με λεπίδες που καίνε.

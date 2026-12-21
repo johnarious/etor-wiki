@@ -3,6 +3,8 @@ title: Revenguard
 description: Πρόσωπα που θα βρείτε στη Revenguard.
 ---
 
+<img class="etor-banner" src="sec-revenguard-npcs.jpg" alt="Μια σιδηρουργός στο εργαστήρι της" style="--pos: center 25%">
+
 Πρόσωπα που θα βρείτε στην πόλη [[Revenguard]].
 
 ## Οι βαρώνοι

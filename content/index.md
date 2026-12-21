@@ -11,6 +11,15 @@ description: Ό,τι ξέρουν οι ήρωές σας για την Etor κα
 
 Κάθε χρωματιστό όνομα είναι link. Πατήστε το, ή αφήστε το ποντίκι από πάνω για μια γρήγορη ματιά.
 
+<div class="etor-cards">
+<a class="etor-card" href="Η ιστορία ως τώρα" data-no-popover="true"><img src="sec-player-characters.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Η ιστορία ως τώρα<span class="etor-card-text">Από εδώ ξεκινάτε.</span></span></a>
+<a class="etor-card" href="Φήμες/index" data-no-popover="true"><img src="sec-rumours.jpg" alt=""><span class="etor-card-label">Φήμες<span class="etor-card-text">Ό,τι ψιθυρίζεται στα Borderlands.</span></span></a>
+<a class="etor-card" href="Φατρίες/index" data-no-popover="true"><img src="sec-factions.jpg" alt=""><span class="etor-card-label">Φατρίες<span class="etor-card-text">Οι δυνάμεις, ανά περιοχή.</span></span></a>
+<a class="etor-card" href="Χαρακτήρες/index" data-no-popover="true"><img src="sec-characters.jpg" alt=""><span class="etor-card-label">Χαρακτήρες<span class="etor-card-text">NPCs και ήρωες.</span></span></a>
+<a class="etor-card" href="Borderlands/index" data-no-popover="true"><img src="sec-borderlands.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Borderlands<span class="etor-card-text">Χάρτες και τόποι.</span></span></a>
+<a class="etor-card" href="Session Recaps/index" data-no-popover="true"><img src="sec-session-recaps.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Session Recaps<span class="etor-card-text">Τι έγινε σε κάθε session.</span></span></a>
+</div>
+
 ## Ξεκινήστε από εδώ
 
 **[[Η ιστορία ως τώρα]]**: πώς χάθηκε ο κόσμος σας, πώς ξαναβρέθηκε η Etor και πώς φτάσατε στην άκρη της.
