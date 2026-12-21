@@ -38,4 +38,5 @@ description: Ό,τι ξέρουν οι ήρωές σας για την Etor κα
 
 **[[Session Recaps/index|Session Recaps]]**: τι έγινε σε κάθε session, party προς party, με link σε κάθε NPC και τόπο που εμφανίστηκε. Ανεβαίνουν μετά από κάθε session.
 
+- [[Session Recaps/First Barons of Revenguard Sessions/index|First Barons of Revenguard]]: Sessions 1–18.
 - [[Session Recaps/Fractured Circle - Special Force Sessions/index|Fractured Circle: Special Force]]: Sessions 27–30.
