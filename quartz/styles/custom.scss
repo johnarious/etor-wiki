@@ -706,6 +706,7 @@ $etor-folder-icons: (
   "Session Recaps": "session-recaps",
   "Session Recaps/First Barons of Revenguard Sessions": "first-barons",
   "Session Recaps/Fractured Circle - Special Force Sessions": "fractured-circle",
+  "Character Forge": "forge",
 );
 @each $path, $icon in $etor-folder-icons {
   .explorer .folder-container[data-path="#{$path}"] .nav-folder-title-content::before {
@@ -723,4 +724,198 @@ $etor-folder-icons: (
 }
 .explorer .folder-container:hover .nav-folder-title-content::before {
   filter: brightness(1.15);
+}
+
+// ════════════════════════════════════════════════════════════════════════════
+// Character Forge (quartz/components/scripts/etor-forge.inline.ts)
+// ════════════════════════════════════════════════════════════════════════════
+.etor-forge {
+  margin: 1.25rem 0 2rem;
+}
+.etor-forge-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  align-items: end;
+  padding: 1rem;
+  border: 1px solid var(--etor-card-border);
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+.etor-forge-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.85rem;
+  color: var(--soft-text);
+}
+.etor-forge-field select {
+  font-family: var(--etor-body);
+  font-size: 1rem;
+  padding: 0.4rem 0.5rem;
+  color: var(--text);
+  background: var(--note);
+  border: 1px solid var(--etor-card-border);
+  border-radius: 8px;
+}
+.etor-forge-btn {
+  font-family: var(--etor-display);
+  font-size: 1.05rem;
+  padding: 0.55rem 1rem;
+  color: #fff;
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #9b5de5, #e05fb8);
+  box-shadow: 0 0 18px var(--etor-glow);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.etor-forge-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 26px var(--etor-glow-pink);
+}
+.etor-forge-btn.ghost {
+  font-family: var(--etor-body);
+  font-size: 0.95rem;
+  padding: 0.4rem 0.9rem;
+  color: var(--link-color);
+  background: transparent;
+  border: 1px solid var(--etor-card-border);
+  box-shadow: none;
+}
+.etor-forge-result {
+  margin-top: 1.25rem;
+  padding: 1.25rem 1.4rem;
+  border: 1px solid var(--etor-card-border);
+  border-radius: 16px;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 16%, transparent), transparent 70%);
+  box-shadow: 0 0 40px -14px var(--etor-glow);
+}
+.etor-forge-name {
+  font-family: var(--etor-display);
+  font-size: 2rem;
+  line-height: 1.15;
+  color: var(--h1-color);
+  text-shadow: 0 0 18px var(--etor-glow);
+}
+.etor-forge-sub {
+  margin-top: 0.2rem;
+  color: var(--h2-color);
+  letter-spacing: 0.03em;
+}
+.etor-forge-list {
+  margin: 1rem 0 0;
+}
+.etor-forge-row {
+  display: grid;
+  grid-template-columns: 11.5rem 1fr;
+  gap: 0.75rem;
+  padding: 0.55rem 0;
+  border-top: 1px solid var(--etor-line);
+}
+.etor-forge-row dt {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-weight: 700;
+  color: var(--h3-color);
+}
+.etor-forge-row dd {
+  margin: 0;
+  white-space: pre-line;
+}
+.etor-forge-reroll {
+  flex: none;
+  width: 1.7rem;
+  height: 1.7rem;
+  line-height: 1;
+  font-size: 1rem;
+  color: var(--link-color);
+  background: transparent;
+  border: 1px solid var(--etor-card-border);
+  border-radius: 50%;
+  cursor: pointer;
+}
+.etor-forge-reroll:hover {
+  color: #fff;
+  background: color-mix(in srgb, var(--accent) 45%, transparent);
+}
+.etor-forge-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+.etor-forge-lib-title {
+  margin-top: 2.5rem !important;
+}
+.etor-forge-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.75rem 0 1rem;
+}
+.etor-forge-tab {
+  font-family: var(--etor-body);
+  font-size: 0.95rem;
+  padding: 0.35rem 0.85rem;
+  color: var(--soft-text);
+  background: transparent;
+  border: 1px solid var(--etor-card-border);
+  border-radius: 999px;
+  cursor: pointer;
+}
+.etor-forge-tab.active,
+.etor-forge-tab:hover {
+  color: #fff;
+  background: linear-gradient(135deg, #7d45c9, #c04f9f);
+  border-color: transparent;
+}
+.etor-forge-lib-item {
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--etor-line);
+}
+.etor-forge-lib-item h4 {
+  margin: 0 0 0.35rem !important;
+  color: var(--h3-color) !important;
+}
+.etor-forge-lib-item p {
+  margin: 0.25rem 0;
+}
+.etor-forge-note {
+  font-style: italic;
+  color: var(--soft-text);
+}
+.etor-forge-loading {
+  color: var(--soft-text);
+  font-style: italic;
+}
+@media (max-width: 800px) {
+  .etor-forge-controls {
+    grid-template-columns: 1fr 1fr;
+  }
+  .etor-forge-controls .etor-forge-btn {
+    grid-column: 1 / -1;
+  }
+  .etor-forge-row {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
+  .etor-forge-name {
+    font-size: 1.6rem;
+  }
+}
+.popover .etor-forge {
+  display: none;
+}
+// A card that spans the whole row (the Character Forge on the home page).
+article a.etor-card.etor-card-wide {
+  grid-column: 1 / -1;
+  aspect-ratio: 16 / 5;
+}
+@media (max-width: 800px) {
+  article a.etor-card.etor-card-wide {
+    aspect-ratio: 16 / 7;
+  }
 }

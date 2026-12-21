@@ -18,6 +18,7 @@ description: Ό,τι ξέρουν οι ήρωές σας για την Etor κα
 <a class="etor-card" href="Χαρακτήρες/index" data-no-popover="true"><img src="sec-characters.jpg" alt=""><span class="etor-card-label">Χαρακτήρες<span class="etor-card-text">NPCs και ήρωες.</span></span></a>
 <a class="etor-card" href="Borderlands/index" data-no-popover="true"><img src="sec-borderlands.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Borderlands<span class="etor-card-text">Χάρτες και τόποι.</span></span></a>
 <a class="etor-card" href="Session Recaps/index" data-no-popover="true"><img src="sec-session-recaps.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Session Recaps<span class="etor-card-text">Τι έγινε σε κάθε session.</span></span></a>
+<a class="etor-card etor-card-wide" href="Character Forge/index" data-no-popover="true"><img src="sec-forge.jpg" alt="" style="--pos: center 18%"><span class="etor-card-label">Character Forge<span class="etor-card-text">Φτιάχνετε νέο χαρακτήρα; Πάρτε ιδέες από τον κόσμο.</span></span></a>
 </div>
 
 ## Ξεκινήστε από εδώ
