@@ -53,3 +53,27 @@ article img {
 .markdown-preview-view {
   margin-left: 0 !important;
 }
+
+// Μενού: το ITS theme κρύβει το βελάκι των φακέλων. Χωρίς βελάκι, το κλικ στο όνομα του φακέλου
+// μόνο τον ανοιγοκλείνει. Με το βελάκι ορατό, το όνομα ανοίγει τη σελίδα του φακέλου
+// και το βελάκι ανοιγοκλείνει τον φάκελο.
+.explorer .folder-container .folder-icon {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  min-width: 16px;
+  height: 16px;
+  margin-right: 2px;
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.explorer .folder-container .folder-icon svg {
+  display: block;
+  transition: transform 0.15s ease;
+}
+
+.explorer .folder-container .folder-icon.is-collapsed svg {
+  transform: rotate(-90deg);
+}

@@ -3,13 +3,11 @@ title: Durgan Ironfist
 description: Mountain dwarf, πρώην στρατιώτης και master blacksmith, ιδιοκτήτης του Crimson Anvil.
 aliases:
   - Durgan
-  - The Crimson Anvil
-  - Crimson Anvil
 ---
 
 ![[durgan-ironfist.jpg|Durgan Ironfist]]
 
-Ο ιδιοκτήτης του σιδηρουργείου **The Crimson Anvil**, στη [[Revenguard]]. Mountain dwarf, πρώην στρατιώτης και master blacksmith. Περήφανος, φωνακλάς, πεισματάρης και πάρα πολύ ανταγωνιστικός.
+Ο ιδιοκτήτης του σιδηρουργείου [[The Crimson Anvil]], στη [[Revenguard]]. Mountain dwarf, πρώην στρατιώτης και master blacksmith. Περήφανος, φωνακλάς, πεισματάρης και πάρα πολύ ανταγωνιστικός.
 
 Μυώδης, με πυκνή κόκκινη πλεγμένη γενειάδα. Του λείπει το ένα φρύδι και έχει πολλές ουλές στα χέρια.
 

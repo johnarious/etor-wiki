@@ -4,12 +4,11 @@ description: Half-elf, πρώην royal scout και monster hunter, ιδιοκ�
 aliases:
   - Kaelen
   - Kalen
-  - Hunter's Mark
 ---
 
 ![[kaelen-thornwood.jpg|Kaelen Thornwood]]
 
-Ο ιδιοκτήτης του **Hunter's Mark**, στη [[Revenguard]]. Half-elf, πρώην royal scout και monster hunter. Παρατηρητικός και σαρκαστικός. Δεν εμπιστεύεται τους ξένους, αλλά μένει πιστός σε όποιον κερδίσει την εμπιστοσύνη του.
+Ο ιδιοκτήτης του [[Hunters Mark|Hunter's Mark]], στη [[Revenguard]]. Half-elf, πρώην royal scout και monster hunter. Παρατηρητικός και σαρκαστικός. Δεν εμπιστεύεται τους ξένους, αλλά μένει πιστός σε όποιον κερδίσει την εμπιστοσύνη του.
 
 Ταλαιπωρημένο πρόσωπο, σκούρα καστανά μαλλιά, κοντή γενειάδα, μια ουλή στο μάγουλο και διαπεραστικά πράσινα μάτια.
 
