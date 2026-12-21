@@ -3,17 +3,12 @@ title: "Borderlands (Maps and Areas)"
 description: Η ζώνη όπου ξεκινάει η ερημιά, στην άκρη της Etor. Χάρτες, hexes, βασίλεια και τόποι.
 aliases:
   - Borderlands
-  - "Borderlands/Lost Lands"
 ---
 
 <img class="etor-banner" src="sec-borderlands.jpg" alt="Ένας δράκος στη φωλιά του" style="--pos: center 28%">
 <p class="etor-credit">Artwork: Conceptopolis LLC · © 2022 Penguin Random House LLC and Wizards of the Coast</p>
 
-Το Weatherlight δεν έπεσε στην καρδιά της Etor. Έπεσε στην άκρη της.
-
-Οι κάτοικοι της Etor λένε αυτά τα μέρη **Lost Lands**, γιατί βρίσκονται στο τέλος του κόσμου. Εκεί πάνε μόνο δύο είδη ανθρώπων: εγκληματίες, γιατί κανείς δεν θα πάει να τους ψάξει, και adventurers, γιατί λένε ότι σε αυτή τη γη είναι σκορπισμένα κειμήλια των παλιών κόσμων.
-
-Οι otherworlders ονόμασαν Borderlands τη ζώνη όπου ξεκινάει η ερημιά. Εδώ θα βρείτε τους χάρτες της περιοχής και τους τόπους που ξέρουν οι ήρωές σας.
+Τα Borderlands είναι η ζώνη όπου ξεκινάει η ερημιά, στην άκρη των [[Lost Lands]]. Εδώ θα βρείτε τους χάρτες της περιοχής και τους τόπους που ξέρουν οι ήρωές σας.
 
 <div class="etor-cards">
 <a class="etor-card" href="Borderlands/Outer Woods/index" data-no-popover="true"><img src="outer-woods-map.jpg" alt=""><span class="etor-card-label">Outer Woods<span class="etor-card-text">Ο χάρτης με τα hexes, ως τα Caves of Chaos.</span></span></a>
@@ -40,3 +35,4 @@ aliases:
 
 - **[[Doomvault]]**: ένα αρχαίο οχυρό στα Outer Woods.
 - **[[Shadow Market]]**: μια αγορά ανάμεσα στους κόσμους.
+- **[[Lost Lands]]**: γιατί οι κάτοικοι της Etor λένε έτσι αυτά τα μέρη.
