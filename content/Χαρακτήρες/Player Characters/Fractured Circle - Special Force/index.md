@@ -5,6 +5,8 @@ description: Το party που δουλεύει για τον Σπασμένο �
 
 Το party που δουλεύει για τον [[Σπασμένος Κύκλος|Σπασμένο Κύκλο (Fractured Circle)]].
 
+**Session recaps:** [[Session Recaps/Fractured Circle - Special Force Sessions/index|τι έχει γίνει ως τώρα]].
+
 | Χαρακτήρας | Παίκτης | Με μια ματιά |
 | --- | --- | --- |
 | [[Aldric]] | Βασίλης Στερ. | Squire μιας ιππότισσας του Edar. Ορκίστηκε να τη φέρει πίσω. |

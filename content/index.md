@@ -36,4 +36,6 @@ description: Ό,τι ξέρουν οι ήρωές σας για την Etor κα
 
 ## Sessions
 
-Μετά από κάθε session θα ανεβαίνει εδώ το recap, με link σε κάθε NPC και τόπο που εμφανίστηκε.
+**[[Session Recaps/index|Session Recaps]]**: τι έγινε σε κάθε session, party προς party, με link σε κάθε NPC και τόπο που εμφανίστηκε. Ανεβαίνουν μετά από κάθε session.
+
+- [[Session Recaps/Fractured Circle - Special Force Sessions/index|Fractured Circle: Special Force]]: Sessions 27–30.
