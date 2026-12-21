@@ -8,7 +8,7 @@ aliases:
 
 ![[pc-daven-vigil.jpg|Daven Vigil]]
 
-**Παίκτης:** —
+**Παίκτης:** Αντώνης
 **Party:** [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]]
 
 ## Backstory

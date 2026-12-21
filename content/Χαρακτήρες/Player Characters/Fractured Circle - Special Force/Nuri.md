@@ -1,11 +1,13 @@
 ---
-title: Παιδάκι
+title: Nuri
+aliases:
+  - Παιδάκι
 description: Ένα παιδί από τη Zyrraketh που άκουσε φωνές και άρχισε να καλεί επικίνδυνα όντα.
 ---
 
-![[pc-paidaki.jpg|Παιδάκι]]
+![[pc-nuri.jpg|Nuri]]
 
-**Παίκτης:** —
+**Παίκτης:** Βασίλης Τσι.
 **Party:** [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]]
 
 ## Backstory
@@ -14,11 +16,11 @@ description: Ένα παιδί από τη Zyrraketh που άκουσε φων�
 
 ## Backpack / Special items
 
-<div class="pc-box"><textarea class="pc-note" data-key="paidaki-backpack" rows="8" aria-label="Backpack / Special items: το Παιδάκι" placeholder="Εξοπλισμός, special items, χρυσός..."></textarea></div>
+<div class="pc-box"><textarea class="pc-note" data-key="nuri-backpack" rows="8" aria-label="Backpack / Special items: Nuri" placeholder="Εξοπλισμός, special items, χρυσός..."></textarea></div>
 
 ## Personal notes
 
-<div class="pc-box"><textarea class="pc-note" data-key="paidaki-notes" rows="8" aria-label="Personal notes: το Παιδάκι" placeholder="Σημειώσεις, ονόματα, στόχοι, υποψίες..."></textarea></div>
+<div class="pc-box"><textarea class="pc-note" data-key="nuri-notes" rows="8" aria-label="Personal notes: Nuri" placeholder="Σημειώσεις, ονόματα, στόχοι, υποψίες..."></textarea></div>
 
 <p class="pc-note-hint">Ό,τι γράφετε στα πλαίσια σώζεται αυτόματα, μόνο σε αυτόν τον browser και σε αυτή τη συσκευή. Δεν το βλέπει κανείς άλλος.</p>
 

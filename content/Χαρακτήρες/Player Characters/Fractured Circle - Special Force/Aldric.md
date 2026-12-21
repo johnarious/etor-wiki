@@ -5,7 +5,7 @@ description: Squire μιας ιππότισσας του Edar. Ορκίστηκ�
 
 ![[pc-aldric.jpg|Aldric]]
 
-**Παίκτης:** —
+**Παίκτης:** Βασίλης Στερ.
 **Party:** [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]]
 
 ## Backstory
