@@ -12,6 +12,15 @@ aliases:
 
 Κάποτε ήταν κρησφύγετο κλεφτών και φονιάδων. Οι otherworlders την κράτησαν με αίμα σε μια πολιορκία, και σήμερα είναι μια σκληρή, νέα πόλη που μεγαλώνει γρήγορα.
 
+## Οι βαρώνοι
+
+Η Revenguard έχει νέους άρχοντες, τους **Barons of Revenguard**:
+
+- **Rhazien Varkesh**: Dragonborn Warlord.
+- **Lady Seraphine Halcyra**: Human Noble Diplomat.
+- **Lady Margaret Bales**: Human priestess.
+- **Dorian Vex**: Half-Elf Arcanist / Scholar.
+
 ## Τι λέγεται
 
 - Kobolds επιτέθηκαν στη Revenguard και στα κοντινά χωριά. Πίσω τους βρισκόταν ένας πράσινος δράκος, και πίσω από τον δράκο η Cult of the Dragon. Δείτε [[Η Λευκή Μάσκα]].

@@ -77,3 +77,57 @@ article img {
 .explorer .folder-container .folder-icon.is-collapsed svg {
   transform: rotate(-90deg);
 }
+
+// Clickable hex maps (Borderlands - Outer Woods / Stolen Lands)
+.hexmap {
+  position: relative;
+  width: 100%;
+  max-width: 680px;
+  margin: 1rem auto;
+  overflow: hidden;
+  line-height: 0;
+  border-radius: 6px;
+}
+.hexmap img {
+  display: block;
+  width: 100%;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: none !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+}
+.hexmap a.hex,
+.hexmap a.area {
+  position: absolute;
+  display: block;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  text-decoration: none !important;
+  transform: translate(-50%, -50%);
+  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+}
+.hexmap a.hex {
+  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+}
+.hexmap a.area {
+  border-radius: 6px !important;
+}
+.hexmap a.hex:hover,
+.hexmap a.hex:focus-visible {
+  background: rgba(255, 236, 150, 0.5) !important;
+}
+.hexmap a.area:hover,
+.hexmap a.area:focus-visible {
+  background: rgba(255, 236, 150, 0.35) !important;
+  box-shadow: 0 0 0 2px rgba(255, 236, 150, 0.9);
+}
+.hexmap a.hex::after,
+.hexmap a.area::after,
+.hexmap a.hex::before,
+.hexmap a.area::before {
+  display: none !important;
+  content: none !important;
+}

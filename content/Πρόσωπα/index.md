@@ -9,6 +9,8 @@ description: Τα πρόσωπα που έχουν συναντήσει οι ή�
 
 [[Yibjib]] · [[Tobin Brindle|Tobin «Two-Teas» Brindle]] · [[Sister Calia]] · [[Kaelen Thornwood]] · [[Durgan Ironfist]] · [[Grashnak]]
 
+Οι βαρώνοι της πόλης: Rhazien Varkesh · Lady Seraphine Halcyra · Lady Margaret Bales · Dorian Vex. Δείτε [[Revenguard#Οι βαρώνοι|Οι βαρώνοι]].
+
 ## Cult of the Dragon
 
 [[Severin Hale]] · [[Ilsa]]

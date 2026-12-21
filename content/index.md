@@ -21,6 +21,7 @@ description: Ό,τι ξέρουν οι ήρωές σας για την Etor κα
 - **Etor.** Το άλλο μισό του παλιού κόσμου, κρυμμένο για αιώνες πίσω από το Spellstorm της Mystra. Πουθενά σε όλη την Etor δεν υπάρχει ούτε ένα illithid.
 - **Otherworlders.** Έτσι λένε οι ντόπιοι όσους ήρθαν από τον χαμένο σας κόσμο, από τη μέρα που έπεσε το Weatherlight. Από τότε έχουν περάσει έξι χρόνια.
 - **[[Lost Lands]].** Η άκρη της Etor, όπου έπεσε το Weatherlight. Τη ζώνη όπου ξεκινάει η ερημιά οι otherworlders τη λένε Borderlands.
+- **[[Borderlands/index|Χάρτες των Borderlands]].** Τα [[Borderlands/Outer Woods/index|Outer Woods]] και τα [[Borderlands/Stolen Lands/index|Stolen Lands]], hex προς hex. Πατήστε ένα hex για να δείτε τι υπάρχει εκεί.
 - **Τα δύο βασίλεια.** Το [[Black Keep|Kingdom of Black Keep]] και το [[Everhope|Kingdom of Everhope]]. Πρωτεύουσα του Everhope είναι η [[Revenguard]].
 
 ## Ό,τι ψιθυρίζεται στα Borderlands

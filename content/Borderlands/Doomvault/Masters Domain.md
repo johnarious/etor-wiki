@@ -5,7 +5,7 @@ aliases:
   - Masters' Domain
 ---
 
-Ένας τομέας του [[Τόποι/Doomvault/index|Doomvault]]. Εδώ ζουν, εκπαιδεύονται και προσεύχονται οι μάγοι της [[Cult of the Dragon]].
+Ένας τομέας του [[Borderlands/Doomvault/index|Doomvault]]. Εδώ ζουν, εκπαιδεύονται και προσεύχονται οι μάγοι της [[Cult of the Dragon]].
 
 - **Καθαρά:** 29, 31, 32, 33, 34, 35
 

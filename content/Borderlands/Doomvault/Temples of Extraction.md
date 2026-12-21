@@ -3,7 +3,7 @@ title: Temples of Extraction
 description: Ένας τομέας του Doomvault. Δεν είναι ναοί, είναι εργαστήρια.
 ---
 
-Ένας τομέας του [[Τόποι/Doomvault/index|Doomvault]]. Οι ήρωες δεν έχουν μπει ακόμα.
+Ένας τομέας του [[Borderlands/Doomvault/index|Doomvault]]. Οι ήρωες δεν έχουν μπει ακόμα.
 
 ## Τι λέγεται
 

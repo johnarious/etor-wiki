@@ -3,7 +3,7 @@ title: Blood Pens
 description: Ένας τομέας του Doomvault. Οι ήρωες δεν έχουν μπει ακόμα.
 ---
 
-Ένας τομέας του [[Τόποι/Doomvault/index|Doomvault]]. Οι ήρωες δεν έχουν μπει ακόμα.
+Ένας τομέας του [[Borderlands/Doomvault/index|Doomvault]]. Οι ήρωες δεν έχουν μπει ακόμα.
 
 ## Dark Gardens
 
