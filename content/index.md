@@ -50,3 +50,5 @@ description: Ό,τι ξέρουν οι ήρωές σας για την Etor κα
 
 - [[Session Recaps/First Barons of Revenguard Sessions/index|First Barons of Revenguard]]: Sessions 1–18.
 - [[Session Recaps/Fractured Circle - Special Force Sessions/index|Fractured Circle: Special Force]]: Sessions 27–30.
+
+**[[Plot Points]]**: πώς κερδίζετε πόντους στα sessions και τι παίρνετε με αυτούς. Πόσους έχει ο καθένας: [[Plot Points - First Barons|First Barons of Revenguard]] · [[Plot Points - Fractured Circle|Fractured Circle: Special Force]].

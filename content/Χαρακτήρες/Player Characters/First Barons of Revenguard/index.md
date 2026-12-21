@@ -7,6 +7,8 @@ description: Το πρώτο party, οι πρώτοι βαρώνοι της Reve
 
 **Session recaps:** [[Session Recaps/First Barons of Revenguard Sessions/index|τι έχει γίνει ως τώρα]].
 
+**Plot Points:** [[Plot Points - First Barons|πόντοι, personal quests και τίτλοι]].
+
 | Χαρακτήρας | Παίκτης | Με μια ματιά |
 | --- | --- | --- |
 | [[Govraxas]] | Αλέξ | Από το God's Edge της Zyrraketh. Ίσως το «golden child» μιας προφητείας. |

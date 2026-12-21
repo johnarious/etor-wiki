@@ -1,11 +1,11 @@
 ---
 title: Severin
-description: "Drow elf, 250 χρονών, arcane trickster (mark of handling). Παίκτης: Alex."
+description: "Drow elf, 250 χρονών, arcane trickster (mark of handling). Παίκτης: Αλέξ."
 ---
 
 ![[pc-severin.jpg|Severin]]
 
-**Παίκτης:** Alex
+**Παίκτης:** Αλέξ
 **Party:** [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]]
 
 Drow elf, 250 χρονών, arcane trickster (mark of handling).
