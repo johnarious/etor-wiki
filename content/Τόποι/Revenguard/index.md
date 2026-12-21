@@ -2,8 +2,11 @@
 title: Revenguard
 description: Η πρωτεύουσα του Everhope. Πρώην Greyfield, κρησφύγετο κλεφτών και φονιάδων.
 aliases:
+  - Revenguard
   - Greyfield
 ---
+
+![[revenguard.jpg|Η Revenguard]]
 
 Η πρωτεύουσα του [[Everhope]], του βασιλείου των otherworlders. Παλιά λεγόταν Greyfield.
 
@@ -13,7 +16,16 @@ aliases:
 
 - Kobolds επιτέθηκαν στη Revenguard και στα κοντινά χωριά. Πίσω τους βρισκόταν ένας πράσινος δράκος, και πίσω από τον δράκο η Cult of the Dragon. Δείτε [[Η Λευκή Μάσκα]].
 
+## Shops
+
+- **The Crimson Anvil**: το σιδηρουργείο του [[Durgan Ironfist]].
+- **Hunter's Mark**: μαγαζί για rangers και rogues, του [[Kaelen Thornwood]].
+
 ## Πρόσωπα
 
-- [[Sister Calia]]: θεραπεύτρια της Selûne.
+- [[Yibjib]]: head officer στη φρουρά της πόλης.
 - [[Tobin Brindle|Tobin «Two-Teas» Brindle]]: ο πανδοχέας του Half-House Inn.
+- [[Sister Calia]]: θεραπεύτρια της Selûne.
+- [[Kaelen Thornwood]]: ο ιδιοκτήτης του Hunter's Mark.
+- [[Durgan Ironfist]]: ο ιδιοκτήτης του Crimson Anvil.
+- [[Grashnak]]: ένα orc, πρώην cultist, που μαθαίνει να γίνει σιδεράς.
