@@ -13,6 +13,7 @@ import prefetchScript from "../../components/scripts/prefetch.inline"
 // @ts-ignore
 import etorNotesScript from "../../components/scripts/etor-notes.inline"
 import etorForgeScript from "../../components/scripts/etor-forge.inline"
+import etorRumoursScript from "../../components/scripts/etor-rumours.inline"
 import baseStyles from "../../styles/base.scss"
 import customStyles from "../../styles/custom.scss"
 import popoverStyle from "../../components/styles/popover.scss"
@@ -123,6 +124,7 @@ function addGlobalPageResources(ctx: BuildCtx, componentResources: ComponentReso
   // Etor: the note boxes of the Player Characters pages (before the router dispatches `nav`)
   componentResources.afterDOMLoaded.push(etorNotesScript)
   componentResources.afterDOMLoaded.push(etorForgeScript)
+  componentResources.afterDOMLoaded.push(etorRumoursScript)
 
   // Config values are written into the generated scripts as JSON string literals (`<` escaped),
   // never spliced into code or nested string templates (#2571).

@@ -947,3 +947,39 @@ article a.etor-pp-badge:hover {
   transform: translateY(-1px);
   box-shadow: 0 0 26px var(--etor-glow-pink);
 }
+
+// ── Random rumour (Φήμες της ταβέρνας) ────────────────────────────────
+.etor-rumour-roll {
+  margin: 1rem 0 1.75rem;
+}
+.etor-rumour-card {
+  margin-top: 1rem;
+  padding: 1.1rem 1.4rem;
+  border: 1px solid var(--etor-card-border);
+  border-radius: 16px;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 16%, transparent), transparent 70%);
+  box-shadow: 0 0 40px -14px var(--etor-glow);
+}
+.etor-rumour-where {
+  margin: 0 0 0.4rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+.etor-rumour-text {
+  margin: 0;
+  font-family: var(--etor-display);
+  font-size: 1.3rem;
+  line-height: 1.45;
+}
+.etor-rumour-in {
+  animation: etor-rumour-in 0.35s ease;
+}
+@keyframes etor-rumour-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: none; }
+}
+.popover .etor-rumour-roll {
+  display: none;
+}
