@@ -20,7 +20,7 @@ description: Τα sessions του πρώτου party του Kingmaker, από τ
 | 9 | [[Session 9 - Spire of Iriolarthas\|Spire of Iriolarthas]] | Το 7ο Συμβούλιο, το Spire και το Staff of Power. |
 | 10 | [[Session 10 - Seeking Allies\|Seeking Allies]] | Σύμμαχοι για τον πόλεμο. |
 | 11 | [[Session 11 - War\|War]] | Το Staff πάει στον Buu, και η μάχη του Bleeding Totem. |
-| 12 | [[Session 12 - Whirlreader\|Whirlreader]] | Νίκες στον πόλεμο, και η Cult of the Dragon στο Black Keep. |
+| 12 | [[Session 12 - Whirlreader\|Whirlreader]] | Νίκες στον πόλεμο, η Cult of the Dragon στο Black Keep, και ο Whirlreader στο lair της Yserthrax. |
 | 13 | [[Session 13 - Seal of the Ember Forge\|Seal of the Ember Forge]] | Άλλη μία σφραγίδα του οβελίσκου, και ο θάνατος του Buu. |
 | 14 | [[Session 14 - Roc Hunt\|Roc Hunt]] | Το κυνήγι του roc. |
 | 15 | [[Session 15 - Reverse the Spell\|Reverse the Spell!]] | Το Silver Hollow γίνεται Selesnya. Τα moon elves παίρνουν τον Kujo. |
