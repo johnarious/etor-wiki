@@ -8,7 +8,7 @@ aliases:
 
 Τα **Plot Points** (παλιότερα RP Points) είναι η ανταμοιβή σας όταν έρχεστε στο session, όταν αναλαμβάνετε έναν ρόλο στο party, ή όταν κάνετε κάτι που θα το θυμόμαστε. Μετά τα ξοδεύετε για τις ανταμοιβές παρακάτω.
 
-Πόσα έχει ο καθένας: [[Plot Points - First Barons|First Barons of Revenguard]] · [[Plot Points - Fractured Circle|Fractured Circle: Special Force]]. Τις σελίδες αυτές τις ενημερώνουμε μετά από κάθε session.
+Τα Plot Points είναι του κάθε χαρακτήρα. Πόσα έχει ο καθένας το βλέπετε στη σελίδα του χαρακτήρα και στη σελίδα του party: [[Χαρακτήρες/Player Characters/First Barons of Revenguard/index|First Barons of Revenguard]] · [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]]. Εκεί είναι και τα personal quests. Τα ενημερώνουμε μετά από κάθε session.
 
 ## Πώς κερδίζονται
 

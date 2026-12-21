@@ -3,6 +3,8 @@ title: Govraxas
 description: Από το God's Edge της Zyrraketh. Ίσως το «golden child» μιας προφητείας.
 ---
 
+<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>4</b></a></p>
+
 ![[pc-govraxas.jpg|Govraxas]]
 
 **Παίκτης:** Αλέξ

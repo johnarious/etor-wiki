@@ -5,6 +5,8 @@ aliases:
   - Laskhar
 ---
 
+<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>9</b></a></p>
+
 ![[pc-las.jpg|Las]]
 
 **Παίκτης:** Βασίλης Τσι.

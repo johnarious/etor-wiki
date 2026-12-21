@@ -3,6 +3,8 @@ title: Aldric
 description: Squire μιας ιππότισσας του Edar. Ορκίστηκε να τη φέρει πίσω.
 ---
 
+<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>2</b></a></p>
+
 ![[pc-aldric.jpg|Aldric]]
 
 **Παίκτης:** Βασίλης Στερ.

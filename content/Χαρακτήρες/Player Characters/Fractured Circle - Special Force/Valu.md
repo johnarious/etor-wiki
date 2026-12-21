@@ -3,6 +3,8 @@ title: Valu
 description: "Γέρος γιατρός της Everhope. Παίκτης: Βασίλης Αλ."
 ---
 
+<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>2</b></a></p>
+
 ![[pc-valu.jpg|Valu]]
 
 **Παίκτης:** Βασίλης Αλ.

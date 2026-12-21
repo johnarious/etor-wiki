@@ -3,6 +3,8 @@ title: Severin
 description: "Drow elf, 250 χρονών, arcane trickster (mark of handling). Παίκτης: Αλέξ."
 ---
 
+<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>2</b></a></p>
+
 ![[pc-severin.jpg|Severin]]
 
 **Παίκτης:** Αλέξ

@@ -3,6 +3,8 @@ title: Bram
 description: Αγρότης από τη Zyrraketh, στο Elmvale, που έχασε την οικογένειά του από τους paladins του Pelor.
 ---
 
+<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>2</b></a></p>
+
 ![[pc-bram.jpg|Bram]]
 
 **Παίκτης:** Αποστόλης

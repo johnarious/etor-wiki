@@ -3,6 +3,8 @@ title: Illyndra
 description: Paladin της Selûne από τη Mystia, αρχηγός της φρουράς της Revenguard.
 ---
 
+<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>2</b></a></p>
+
 ![[pc-illyndra.jpg|Illyndra]]
 
 **Παίκτης:** Χριστίνα

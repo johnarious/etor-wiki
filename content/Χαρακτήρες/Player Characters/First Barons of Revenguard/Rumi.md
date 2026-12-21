@@ -3,6 +3,8 @@ title: Rumi
 description: Κόρη μιας werelord. Το berserk του veilstone πέρασε και σε αυτήν.
 ---
 
+<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>5</b></a></p>
+
 ![[pc-rumi.jpg|Rumi]]
 
 **Παίκτης:** Βασίλης Αλ.

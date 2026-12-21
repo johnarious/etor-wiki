@@ -5,6 +5,8 @@ aliases:
   - Sonboku
 ---
 
+<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>4</b></a></p>
+
 ![[pc-son-boku.jpg|Son Boku]]
 
 **Παίκτης:** Αποστόλης

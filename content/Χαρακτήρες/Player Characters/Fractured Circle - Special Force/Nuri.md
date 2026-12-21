@@ -5,6 +5,8 @@ aliases:
 description: Ένα παιδί από τη Zyrraketh που άκουσε φωνές και άρχισε να καλεί επικίνδυνα όντα.
 ---
 
+<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>2</b></a></p>
+
 ![[pc-nuri.jpg|Nuri]]
 
 **Παίκτης:** Βασίλης Τσι.

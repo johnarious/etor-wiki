@@ -3,6 +3,8 @@ title: Zagiza
 description: Moon elf 425 χρονών, από μια clan που έκανε πειράματα με το far realm.
 ---
 
+<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>4</b></a></p>
+
 ![[pc-zagiza.jpg|Zagiza]]
 
 **Παίκτης:** Αλέξ
