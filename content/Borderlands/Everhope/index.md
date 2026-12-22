@@ -10,7 +10,7 @@ aliases:
 
 Το νεότερο από τα δύο βασίλεια των otherworlders. Πρωτεύουσα είναι η [[Revenguard]], που παλιά λεγόταν Greyfield. Το άλλο βασίλειο είναι το [[Black Keep|Kingdom of Black Keep]].
 
-Είναι ένα σκληρό, νέο βασίλειο που μεγαλώνει γρήγορα. Γεννήθηκε μετά την πολιορκία της Greyfield: οι otherworlders κράτησαν την πόλη με αίμα, και η Greyfield έγινε η Revenguard.
+Είναι ένα σκληρό, νέο βασίλειο που μεγαλώνει γρήγορα. Γεννήθηκε μετά την πολιορκία της Greyfield: οι otherworlders κράτησαν την πόλη με αίμα, και η Greyfield έγινε η Revenguard. Δείτε το [[Η ιστορία ως τώρα#The Siege of Greyfield|timeline]].
 
 ## Πόλεις
 

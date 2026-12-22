@@ -26,7 +26,7 @@ aliases:
 | Nymeria | 2 | Χριστίνα | Level 14 Human Fighter | Από το [[Session 1 - The Sunless Truth\|Session 1]]. |
 | [[Rumi]] | 5 | Βασίλης Αλ. | Level 15 Werelord (Rabbit) Monk | Κόρη μιας werelord, με το berserk του veilstone. |
 | [[Son Boku]] | 4 | Αποστόλης | Level 15 Monk | Ψάχνει τα Dragon scrolls. |
-| [[Zagiza]] | 4 | Αλέξ | Level 20 Moon Elf Circle of the Stars Druid | Moon elf 425 χρονών, master of dread domain. *Retired.* |
+| [[Zagiza]] | 4 | Αλέξ | Level 20 Moon Elf Circle of the Stars Druid | Moon elf 425 χρονών, master of dread domain. Παγιδευμένος στη [[O8\|Selesnya]]. *Retired.* |
 
 ### Πεσόντες
 

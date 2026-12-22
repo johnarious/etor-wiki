@@ -28,6 +28,7 @@ description: Moon elf 425 χρονών, από μια clan που έκανε π�
 
 - Έγινε master of dread domain και vestige του Or Gallud.
 - Έκανε pact, και ο Warden of Black Keep (Seran Valthor) παρέδωσε τη θέση του στον Warden of the Stars. Δείτε και [[O8]].
+- Πήρε τον έλεγχο του Silver Hollow και το έκανε Selesnya. Σήμερα είναι παγιδευμένος εκεί.
 
 ![[pact-of-the-two-wardens.jpg|The Pact of the Two Wardens]]
 

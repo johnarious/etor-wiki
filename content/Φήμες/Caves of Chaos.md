@@ -13,6 +13,10 @@ description: «Όλες οι φυλές υπακούνε σε κάποιον. Κ
 
 Και ότι τελευταία είναι πεινασμένο.
 
+## Ο πόλεμος
+
+Τον Δεκέμβριο του 0005 WL οι ορδές τους βγήκαν στα Borderlands. Έχασαν στο Bleeding Totem, κέρδισαν στα Flooded Roads, και σταμάτησαν μπροστά στη Greyfield. Δείτε το [[Η ιστορία ως τώρα#The War with the Caves of Chaos|timeline]].
+
 ## Ποιοι ζουν εκεί σήμερα
 
 - [[Spider-Eye Tribe]]: goblins που καβαλούν αράχνες.

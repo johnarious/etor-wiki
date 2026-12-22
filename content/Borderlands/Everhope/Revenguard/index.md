@@ -14,7 +14,7 @@ aliases:
 
 ## Οι βαρώνοι
 
-Η Revenguard έχει νέους άρχοντες, τους **Barons of Revenguard**:
+Οι [[Χαρακτήρες/Player Characters/First Barons of Revenguard/index|First Barons of Revenguard]] έχασαν την εξουσία. Η Revenguard έχει νέους άρχοντες, τους **Barons of Revenguard**:
 
 - **Rhazien Varkesh**: Dragonborn Warlord.
 - **Lady Seraphine Halcyra**: Human Noble Diplomat.
