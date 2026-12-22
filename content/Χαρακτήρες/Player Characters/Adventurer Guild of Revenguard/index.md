@@ -14,7 +14,7 @@ description: Το party της Adventurer Guild of Revenguard.
 | Χαρακτήρας | Plot Points | Παίκτης | Με μια ματιά |
 | --- | :---: | --- | --- |
 | [[Clank-8]] | 2 | Βασίλης Τσι. | Warforged artificer. Ήταν blacksmith, και τώρα έγινε adventurer. |
-| [[Hadar\|Hadar «the amazing» Thornfoot]] | 2 | Περικλής | Wanna-be μάγος (barblock) από το Thornfoot Clan, με ένα όπλο που τον μαλώνει. |
+| [[Hadar\|Hadarious «the amazing»]] | 2 | Περικλής | Μάγος, αλλά όχι και πολύ καλός. |
 | [[Kravagos]] | 2 | Αλέξ | Abjuration wizard, 47 χρονών. Βλέπει τη μαγεία σαν σύστημα που θέλει βελτιστοποίηση. |
 | [[Nyx\|Nyx Woke'Lyn]] | 2 | Αποστόλης | Drow paladin, από έναν οίκο μάγων σε ένα ιπτάμενο Kaer. |
 | [[Rhinar]] | 2 | Αλέξ | Barbarian που μεγάλωσε ανάμεσα στη megafauna των Titanwilds. |

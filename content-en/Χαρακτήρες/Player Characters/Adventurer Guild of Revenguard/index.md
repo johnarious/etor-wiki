@@ -14,7 +14,7 @@ The second column shows each character's [[Plot Points]]. We update them after e
 | Character | Plot Points | Player | At a glance |
 | --- | :---: | --- | --- |
 | [[Clank-8]] | 2 | Vasilis Tsi. | Warforged artificer. He was a blacksmith, and now he has become an adventurer. |
-| [[Hadar\|Hadar “the amazing” Thornfoot]] | 2 | Periklis | A wanna-be mage (barblock) from the Thornfoot Clan, with a weapon that scolds him. |
+| [[Hadar\|Hadarious “the amazing”]] | 2 | Periklis | A mage, but not a very good one. |
 | [[Kravagos]] | 2 | Alex | Abjuration wizard, 47 years old. He views magic as a system to be optimized. |
 | [[Nyx\|Nyx Woke'Lyn]] | 2 | Apostolis | Drow paladin, from a house of wizards in a flying Kaer. |
 | [[Rhinar]] | 2 | Alex | A barbarian who grew up among the megafauna of the Titanwilds. |
