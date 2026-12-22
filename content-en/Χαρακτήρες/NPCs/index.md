@@ -12,6 +12,7 @@ The NPCs the heroes have met or heard about, by where you will find them.
 <div class="etor-cards">
 <a class="etor-card" href="Χαρακτήρες/NPCs/Revenguard NPCs/index" data-no-popover="true"><img src="tobin-brindle.jpg" alt="" style="--pos: center 20%"><span class="etor-card-label">Revenguard</span></a>
 <a class="etor-card" href="Χαρακτήρες/NPCs/Cult of the Dragon NPCs/index" data-no-popover="true"><img src="cult-of-the-dragon.jpg" alt=""><span class="etor-card-label">Cult of the Dragon</span></a>
+<a class="etor-card" href="Χαρακτήρες/NPCs/Cult of Ashardalon NPCs/index" data-no-popover="true"><img src="gulthias.jpg" alt="" style="--pos: center 25%"><span class="etor-card-label">Cult of Ashardalon</span></a>
 <a class="etor-card" href="Χαρακτήρες/NPCs/Shadow Market NPCs/index" data-no-popover="true"><img src="bone-merchant.jpg" alt="" style="--pos: center 25%"><span class="etor-card-label">Shadow Market</span></a>
 <a class="etor-card" href="Χαρακτήρες/NPCs/Necropolis NPCs/index" data-no-popover="true"><img src="iriolarthas.jpg" alt="" style="--pos: center 25%"><span class="etor-card-label">Necropolis</span></a>
 <a class="etor-card" href="Χαρακτήρες/NPCs/Caves of Chaos NPCs/index" data-no-popover="true"><img src="kthar.jpg" alt="" style="--pos: center 25%"><span class="etor-card-label">Caves of Chaos</span></a>
@@ -26,6 +27,10 @@ The barons of the city: Rhazien Varkesh · Lady Seraphine Halcyra · Lady Margar
 ## Cult of the Dragon
 
 [[The White Mask|The White Mask]] · [[Severin Hale]] · [[Ilsa]]
+
+## Cult of Ashardalon
+
+[[Ashardalon]] · [[Gulthias]] · [[Orog|Dragon Priest Orog]]
 
 ## Shadow Market
 

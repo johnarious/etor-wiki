@@ -8,7 +8,7 @@ description: The siege of Greyfield and the birth of Everhope, with Revenguard a
 
 [[Session 15 - Reverse the Spell|← Session 15]] · [[Session 17 - Caves of Bones|Session 17 →]]
 
-Gulthias warned [[Black Keep]]: the orcs were heading for Greyfield, to strike Vesper from the flank.
+[[Gulthias]] warned [[Black Keep]]: the orcs were heading for Greyfield, to strike Vesper from the flank.
 
 The siege of Greyfield ended in victory, but with many losses. Led by [[Son Boku|Sonboku]] and [[Govraxas]], the heroes barely drove back the hordes of chaos and killed two of their leaders.
 

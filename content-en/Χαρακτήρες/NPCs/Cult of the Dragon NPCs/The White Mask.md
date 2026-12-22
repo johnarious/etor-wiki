@@ -14,7 +14,7 @@ The new leader of the [[Cult of the Dragon]]. Nobody has seen her face. They cal
 
 ## What we know
 
-- She wants to bring the red dragon back as a dracolich. That is why the Cult is trying to make a phylactery, a container for souls.
+- She wants to bring the [[Ashardalon|red dragon]] back as a dracolich. That is why the Cult is trying to make a phylactery, a container for souls.
 - Her material came from the [[Shadow Market]]: corpses, items, even souls.
 - Some of the corpses she kept for experiments of her own. She is trying to join two kinds of magic that were never meant to touch: conjuration and death. Only three of her trials succeeded.
 - She had two secret laboratories: one in a quiet village at the edge of the forest, and one deep inside the [[Doomvault]].

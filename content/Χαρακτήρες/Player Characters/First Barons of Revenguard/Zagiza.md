@@ -22,7 +22,7 @@ description: Moon elf 425 χρονών, από μια clan που έκανε π�
 **Ideals:** Far realm
 **Goal:** Create city that bans non-elves
 **Bonds:** Kujo, Ubaba, Argyros, [[Son Boku|Sonboku]], [[Rumi]]
-**Beef:** Thalindra (who is better), Gulthias
+**Beef:** Thalindra (who is better), [[Gulthias]]
 
 ## Session 15: Reverse the spell!
 

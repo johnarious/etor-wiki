@@ -21,7 +21,7 @@ description: Το Silver Hollow, ο Seran Valthor, ο Zagiza άρχοντας τ
 
 - Η [[Cult of the Dragon]] έχει μαζί της ένα dragon demilich.
 - Έμαθαν την ιστορία του [[Black Keep]].
-- Η καρδιά του Ashardalon βρίσκεται στο [[H1]].
+- Η καρδιά του [[Ashardalon]] βρίσκεται στο [[H1]].
 
 ## Το τέλος
 

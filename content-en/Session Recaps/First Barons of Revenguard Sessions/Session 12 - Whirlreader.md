@@ -19,8 +19,8 @@ description: Vesper and Entris win their battles, the Cult of the Dragon comes t
 > “Enough, my little thorns. Whirlreader's game is over, but yours is only beginning. If you kill him, you will have won a corpse and my eternal wrath. But if you lower your weapons, you will win your lives, and the truth that your ally's pale smile is hiding from you.”
 
 - The dragons have Rika, [[Rumi]]'s sister. The Stag Lord took her a while ago, when Rumi was starting to become known.
-- Sylraeth explained to them why she stands against Orog:
-  - The orcs and the vampire want to resurrect Ashardalon, but they need his heart. Only an order of dragon slayers knew where it is, and they are all dead.
+- Sylraeth explained to them why she stands against [[Orog]]:
+  - The orcs and the [[Gulthias|vampire]] want to resurrect [[Ashardalon]], but they need his heart. Only an order of dragon slayers knew where it is, and they are all dead.
   - They want to bring him back because Ashardalon is the red aspect of Tiamat.
   - Many years ago Tiamat called the ancient chromatic dragons to Etor, because she had a plan to free herself. The strongest ancient of each colour would become one of the 5 aspects of the imprisoned goddess. The aspects would then unite and free her from her prison, in the Nine Hells.
   - If Ashardalon returns, as the strongest of all, he could take the lead of the new goddess.

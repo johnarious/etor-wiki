@@ -26,7 +26,7 @@ Every coloured name is a link. Click it, or hover over it for a quick look.
 
 **[[Η ιστορία ως τώρα|The Story So Far]]**: a [[Η ιστορία ως τώρα#Timeline|timeline]] of all the great events, how your world was lost, how Etor was found again, and how you reached its edge.
 
-**[[Timelines]]**: the smaller timelines, one for each story: [[Obelisks of Mystra Timeline|Obelisks of Mystra]] and [[Doomvault Timeline|Doomvault]].
+**[[Timelines]]**: the smaller timelines, one for each story: [[Obelisks of Mystra Timeline|Obelisks of Mystra]], [[Doomvault Timeline|Doomvault]] and [[Ashardalon Timeline|Ashardalon]].
 
 ## The world at a glance
 

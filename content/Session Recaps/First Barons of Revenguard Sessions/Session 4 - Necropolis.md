@@ -19,4 +19,4 @@ description: Ο Meredin, οι moon elves της Shar, το Arcane Blight και 
 2. Η πόλη φέρνει μια αρρώστια, το **Arcane Blight**. Όσο πιο ισχυρός spellcaster είναι κάποιος, τόσο πιο ευάλωτος.
 3. Στην Eldarion υπάρχει η γνώση για το πώς σπάει το seal του οβελίσκου.
 
-Και τότε τους βρήκε το παρελθόν. Τους πλησίασε ένας vampire: ο Gulthias, αυτός που είχαν ελευθερώσει στο Sunless Citadel.
+Και τότε τους βρήκε το παρελθόν. Τους πλησίασε ένας vampire: ο [[Gulthias]], αυτός που είχαν ελευθερώσει στο Sunless Citadel.

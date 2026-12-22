@@ -11,7 +11,7 @@ description: The battle of Ashardalon and Inis Mona, flaming skulls in the templ
 ## Nymeria's research
 
 - The Battle-Scarred Oak ([[H4]]) is a manifestation of the power of Inis Mona, the dragon Maow had met.
-- About 200 years ago, the red dragon Ashardalon, whose cult was based in the Sunless Citadel, fought Inis Mona. Her druids, with her help, summoned the giant tree and pierced Ashardalon's heart. He struck back, and his fire has been burning the tree ever since.
+- About 200 years ago, the red dragon [[Ashardalon]], whose cult was based in the Sunless Citadel, fought Inis Mona. Her druids, with her help, summoned the giant tree and pierced Ashardalon's heart. He struck back, and his fire has been burning the tree ever since.
 - In the years that followed the cult did little, until the paladins of the Order of the Dragonslayers went to the Sunless Citadel and broke it up.
 
 ## The expedition

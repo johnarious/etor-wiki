@@ -29,7 +29,7 @@ The heroes returned to the [[H14|Necropolis]] and entered the Spire. There they 
 
 - **Veneranda**, a brain in a jar, offered eternal life to anyone who leaves their body and remains only a brain. She said that if the Staff of Power is broken against Mystra's obelisk, spacetime will break, and they will be able to change the world however they want.
 - **The meteorite.** Once, when it was passing close to the earth, the elves performed a ritual to kill and weaken the dragons. Ever since, every time it passes, the dragons go mad: they kill their young and each other. The dragons attacked the Last Fortress, where the ritual was held, and the winged elves sacrificed themselves to stop them. In the end the dragons united in one last attack on the meteorite, but they missed.
-- **The hourglass.** It was made by the first inhabitants of Black Keep. It measures ten years: as long as one beat of Ashardalon's heart.
+- **The hourglass.** It was made by the first inhabitants of Black Keep. It measures ten years: as long as one beat of [[Ashardalon]]'s heart.
 - **The heart of Ashardalon.** About 200 years ago, the paladins who broke up the cult of Ashardalon found that his heart was still alive. They could not destroy it, so they hid it. It has been beating ever since. See [[Η καρδιά που χτυπάει ακόμα|The Heart That Still Beats]].
 
 ## Iriolarthas

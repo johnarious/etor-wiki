@@ -21,7 +21,7 @@ description: The Silver Hollow, Seran Valthor, Zagiza as lord of Selesnya, and t
 
 - The [[Cult of the Dragon]] has a dragon demilich with it.
 - They learned the story of [[Black Keep]].
-- The heart of Ashardalon is in [[H1]].
+- The heart of [[Ashardalon]] is in [[H1]].
 
 ## The end
 

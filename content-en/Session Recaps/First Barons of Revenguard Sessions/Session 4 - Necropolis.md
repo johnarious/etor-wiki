@@ -19,4 +19,4 @@ Weeks of searching for the obelisk had brought nothing. Together with Meredin, a
 2. The city brings a sickness, the **Arcane Blight**. The more powerful a spellcaster is, the more vulnerable they are.
 3. The knowledge of how to break the seal of the obelisk lies in Eldarion.
 
-And then the past caught up with them. A vampire approached: Gulthias, the one they had set free in the Sunless Citadel.
+And then the past caught up with them. A vampire approached: [[Gulthias]], the one they had set free in the Sunless Citadel.

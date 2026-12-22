@@ -8,7 +8,7 @@ description: Η πολιορκία της Greyfield και η γέννηση τ�
 
 [[Session 15 - Reverse the Spell|← Session 15]] · [[Session 17 - Caves of Bones|Session 17 →]]
 
-Ο Gulthias ειδοποίησε το [[Black Keep]]: τα orcs πήγαιναν προς τη Greyfield, για να χτυπήσουν τον Vesper από το πλάι.
+Ο [[Gulthias]] ειδοποίησε το [[Black Keep]]: τα orcs πήγαιναν προς τη Greyfield, για να χτυπήσουν τον Vesper από το πλάι.
 
 Η πολιορκία της Greyfield τελείωσε με νίκη, αλλά με πολλές απώλειες. Με αρχηγούς τον [[Son Boku|Sonboku]] και τον [[Govraxas]], οι ήρωες απώθησαν οριακά τις ορδές του χάους και σκότωσαν δύο από τους αρχηγούς τους.
 

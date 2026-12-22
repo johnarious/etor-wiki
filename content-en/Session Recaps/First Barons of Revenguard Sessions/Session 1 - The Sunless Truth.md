@@ -22,7 +22,7 @@ Between mountain and forest, in a rift in the earth ([[H3]]), they found a fortr
 - Kobolds were holding a baby dragon captive, and goblins were trying to steal it.
 - Beneath the fortress, a druid was giving the kobolds apples that cured every disease, and they sold them at auctions in Black Keep. It was for these apples that the missing adventurers had come.
 - The heroes allied with the kobolds.
-- They found a tomb, and inside it the Dragon Priest Orog, an ogre priest.
+- They found a tomb, and inside it the [[Orog|Dragon Priest Orog]], an ogre priest.
 
 In the depths of the fortress the truth came out. Two of the missing adventurers had turned to wood, controlled by a living tree: the Gulthias Tree. The druid, wearing a stag mask, disappeared. The tree and its puppets attacked, but it was not enough. The tree was destroyed, and the missing adventurers died.
 

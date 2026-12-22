@@ -689,6 +689,7 @@ $etor-folder-icons: (
   "Χαρακτήρες/NPCs": "npcs",
   "Χαρακτήρες/NPCs/Revenguard NPCs": "revenguard-npcs",
   "Χαρακτήρες/NPCs/Cult of the Dragon NPCs": "cult-of-the-dragon-npcs",
+  "Χαρακτήρες/NPCs/Cult of Ashardalon NPCs": "cult-of-ashardalon-npcs",
   "Χαρακτήρες/NPCs/Shadow Market NPCs": "shadow-market-npcs",
   "Χαρακτήρες/NPCs/Necropolis NPCs": "necropolis-npcs",
   "Χαρακτήρες/NPCs/Caves of Chaos NPCs": "caves-of-chaos-npcs",
@@ -710,6 +711,7 @@ $etor-folder-icons: (
   "Timelines": "timelines",
   "Timelines/Obelisks of Mystra Timeline": "obelisks",
   "Timelines/Doomvault Timeline": "doomvault",
+  "Timelines/Ashardalon Timeline": "ashardalon",
 );
 @each $path, $icon in $etor-folder-icons {
   .explorer .folder-container[data-path="#{$path}"] .nav-folder-title-content::before {

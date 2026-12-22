@@ -26,7 +26,7 @@ socialImage: images/etor-banner.jpg
 
 **[[Η ιστορία ως τώρα]]**: ένα [[Η ιστορία ως τώρα#Timeline|timeline]] με όλα τα μεγάλα γεγονότα, πώς χάθηκε ο κόσμος σας, πώς ξαναβρέθηκε η Etor και πώς φτάσατε στην άκρη της.
 
-**[[Timelines]]**: τα μικρότερα timelines, ένα για κάθε ιστορία: [[Obelisks of Mystra Timeline|Obelisks of Mystra]] και [[Doomvault Timeline|Doomvault]].
+**[[Timelines]]**: τα μικρότερα timelines, ένα για κάθε ιστορία: [[Obelisks of Mystra Timeline|Obelisks of Mystra]], [[Doomvault Timeline|Doomvault]] και [[Ashardalon Timeline|Ashardalon]].
 
 ## Ο κόσμος με μια ματιά
 
