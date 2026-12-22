@@ -25,7 +25,7 @@ description: Τα NPCs που έχουν συναντήσει οι ήρωες ή
 
 ## Cult of the Dragon
 
-[[Severin Hale]] · [[Ilsa]]
+[[The White Mask|Λευκή Μάσκα]] · [[Severin Hale]] · [[Ilsa]]
 
 ## Shadow Market
 
