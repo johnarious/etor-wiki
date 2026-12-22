@@ -1035,3 +1035,49 @@ article .etor-discord a.etor-discord-join {
 .popover .etor-discord {
   display: none;
 }
+
+// ── Timeline (Η ιστορία ως τώρα) ──────────────────────────────────────
+.etor-timeline {
+  position: relative;
+  margin: 1.5rem 0 2.5rem 0.9rem;
+  padding-left: 2rem;
+  border-left: 2px solid color-mix(in srgb, var(--h2-color) 45%, transparent);
+}
+article .etor-timeline p.etor-when {
+  position: relative;
+  margin: 2rem 0 0;
+  font-family: var(--etor-display);
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  opacity: 0.85;
+}
+article .etor-timeline p.etor-when:first-child {
+  margin-top: 0;
+}
+.etor-timeline p.etor-when > span {
+  position: absolute;
+  left: calc(-2rem - 1px);
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  transform: translate(-50%, -50%);
+  border: 1px solid var(--etor-card-border);
+  border-radius: 50%;
+  background: var(--note);
+  box-shadow: 0 0 16px var(--etor-glow);
+  font-size: 1rem;
+  line-height: 1;
+  opacity: 1;
+}
+article .etor-timeline h3 {
+  margin: 0.1rem 0 0.4rem !important;
+}
+article .etor-timeline ul {
+  margin: 0.3rem 0;
+}
+article .etor-timeline ul + p {
+  margin: 0.4rem 0 0;
+  font-size: 0.95rem;
+}
