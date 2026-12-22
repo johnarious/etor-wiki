@@ -9,6 +9,8 @@ aliases:
 
 ![[doomvault-map.webp|Χάρτης του Doomvault]]
 
+→ [[Doomvault Timeline|Timeline: Doomvault]]
+
 ## Οι τομείς
 
 Τι ξέρουν οι ήρωες για κάθε τομέα και πού έχουν πάει. Οι σελίδες ανανεώνονται μετά από κάθε session.

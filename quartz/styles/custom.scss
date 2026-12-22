@@ -707,6 +707,9 @@ $etor-folder-icons: (
   "Session Recaps/First Barons of Revenguard Sessions": "first-barons",
   "Session Recaps/Fractured Circle - Special Force Sessions": "fractured-circle",
   "Character Forge": "forge",
+  "Timelines": "timelines",
+  "Timelines/Obelisks of Mystra Timeline": "obelisks",
+  "Timelines/Doomvault Timeline": "doomvault",
 );
 @each $path, $icon in $etor-folder-icons {
   .explorer .folder-container[data-path="#{$path}"] .nav-folder-title-content::before {
