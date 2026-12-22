@@ -1,0 +1,16 @@
+# Etor: the English site (served under /en). Only what differs from the Greek one.
+# Built by `node etor/en.mjs build`.
+extends: ./quartz.config.yaml
+configuration:
+  locale: en-US
+  baseUrl: johnarious.github.io/etor-wiki/en
+plugins:
+  - source: "@quartz-community/explorer"
+    options:
+      title: Contents
+  # etor/en.mjs writes the date of the Greek page's last commit into each page
+  - source: "@quartz-community/created-modified-date"
+    options:
+      priority:
+        - frontmatter
+        - filesystem

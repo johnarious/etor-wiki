@@ -1,6 +1,6 @@
 ---
 title: "Zodos, The Still Winter"
-description: Former member of the Honor Guard. Student of the Monastery of the Eternal Seal.
+description: Πρώην μέλος της Honor Guard. Μαθητής του Monastery of the Eternal Seal.
 ---
 
 <p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>0</b></a></p>
@@ -10,45 +10,45 @@ description: Former member of the Honor Guard. Student of the Monastery of the E
 **Παίκτης:** Αλέξ
 **Party:** [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]]
 
-*Former member of the Honor Guard. Student of the Monastery of the Eternal Seal.*
+*Πρώην μέλος της Honor Guard. Μαθητής του Monastery of the Eternal Seal.*
 
-## The Monastery of the Eternal Seal
+## Το Monastery of the Eternal Seal
 
-Zodos spent many years training at the Monastery of the Eternal Seal, an ancient sanctuary hidden high in the frozen mountains. Its monks dedicated themselves to preserving ancient knowledge, sacred relics, and dangerous artifacts, believing that some things were simply too precious to be left unprotected.
+Ο Zodos πέρασε πολλά χρόνια εκπαίδευσης στο Monastery of the Eternal Seal, ένα αρχαίο άσυλο κρυμμένο ψηλά στα παγωμένα βουνά. Οι μοναχοί του είχαν αφιερωθεί στη φύλαξη αρχαίας γνώσης, ιερών κειμηλίων και επικίνδυνων artifacts. Πίστευαν ότι κάποια πράγματα είναι απλώς πολύ πολύτιμα για να μείνουν απροστάτευτα.
 
-Their teachings emphasized patience, restraint, and discipline. True strength, they believed, was not measured by one's ability to destroy, but by one's resolve to protect. Through rigorous martial training and elemental meditation, Zodos mastered his connection to ice, developing his signature ability, the Fingers of Frost.
+Η διδασκαλία τους έδινε βάρος στην υπομονή, στην αυτοσυγκράτηση και στην πειθαρχία. Η αληθινή δύναμη, έλεγαν, δεν μετριέται με το πόσο μπορείς να καταστρέψεις, αλλά με το πόσο αποφασισμένος είσαι να προστατέψεις. Με σκληρή εξάσκηση στις πολεμικές τέχνες και με διαλογισμό πάνω στα στοιχεία της φύσης, ο Zodos κατέκτησε τον δεσμό του με τον πάγο και ανέπτυξε την ικανότητα που τον ξεχωρίζει, τα Fingers of Frost.
 
-Upon completing his training, he ventured into the world to put these teachings into practice.
+Όταν ολοκλήρωσε την εκπαίδευσή του, βγήκε στον κόσμο για να κάνει πράξη όσα έμαθε.
 
-## The Honor Guard
+## Η Honor Guard
 
-His journey led him to the Honor Guard, a prestigious and ancient clan renowned for protecting treasures and artifacts of immense historical and magical significance. Its members were trusted guardians, often employed by powerful noble houses and wealthy individuals to protect possessions they could not afford to lose.
+Ο δρόμος του τον έφερε στην Honor Guard, μια φημισμένη αρχαία clan, γνωστή για την προστασία θησαυρών και artifacts με τεράστια ιστορική και μαγική σημασία. Τα μέλη της ήταν φύλακες εμπιστοσύνης. Συχνά τους προσλάμβαναν ισχυροί οίκοι ευγενών και πλούσιοι ιδιώτες, για να προστατεύουν όσα δεν είχαν την πολυτέλεια να χάσουν.
 
-Zodos quickly earned his place among their ranks. During his service, he was assigned under **Moleth**, a veteran guardian whom he deeply respected and regarded as a mentor. Moleth was renowned for his vigilance and exceptional record of protecting valuable treasures.
+Ο Zodos κέρδισε γρήγορα τη θέση του ανάμεσά τους. Στα χρόνια της υπηρεσίας του τον έβαλαν κάτω από τις διαταγές του **Moleth**, ενός βετεράνου φύλακα που τον σεβόταν βαθιά και τον θεωρούσε μέντορά του. Ο Moleth ήταν ξακουστός για την επαγρύπνησή του και για το εξαιρετικό ιστορικό του στη φύλαξη πολύτιμων θησαυρών.
 
-## The Disappearance of House Sorvin'Saar's Artifact
+## Η εξαφάνιση του artifact του House Sorvin'Saar
 
-One of their most prestigious assignments came from House Sorvin'Saar, the fifth-largest noble house of the Drow. They were entrusted with protecting a particularly valuable artifact within the house's treasury. Moleth had personally overseen its protection for years, successfully defending it against dozens of attacks from rival houses, thieves, and criminal organizations.
+Μια από τις πιο τιμητικές αποστολές τους ήρθε από το House Sorvin'Saar, τον πέμπτο μεγαλύτερο οίκο ευγενών των drow. Τους εμπιστεύτηκαν την προστασία ενός ιδιαίτερα πολύτιμου artifact, μέσα στο θησαυροφυλάκιο του οίκου. Ο Moleth επέβλεπε προσωπικά τη φύλαξή του για χρόνια, και το είχε υπερασπιστεί με επιτυχία από δεκάδες επιθέσεις: αντίπαλοι οίκοι, κλέφτες, εγκληματικές οργανώσεις.
 
-Then, one day, **Moleth disappeared, and the artifact vanished with him**.
+Και τότε, μια μέρα, **ο Moleth εξαφανίστηκε, και το artifact χάθηκε μαζί του**.
 
-An investigation followed, but Zodos had no answers. Rumors suggested the involvement of a mysterious diabolist who had been pursuing the artifact, although nobody knew their identity or intentions. Whether Moleth had betrayed his oath, been manipulated, or fallen victim to something far more sinister remained unknown.
+Ακολούθησε έρευνα, αλλά ο Zodos δεν είχε απαντήσεις. Κάποιες φήμες μιλούσαν για έναν μυστηριώδη diabolist που κυνηγούσε το artifact, όμως κανείς δεν ήξερε ποιος ήταν ή τι ήθελε. Αν ο Moleth πρόδωσε τον όρκο του, αν τον χειραγώγησαν, ή αν έπεσε θύμα σε κάτι πολύ πιο σκοτεινό, έμεινε άγνωστο.
 
-The Matron of House Sorvin'Saar demanded Zodos' head as payment for the lost artifact. The Honor Guard intervened, refusing to surrender one of their own to execution. The Matron eventually accepted their decision, but banished Zodos from all Sorvin'Saar territories under threat of death.
+Η Matron του House Sorvin'Saar ζήτησε το κεφάλι του Zodos ως πληρωμή για το χαμένο artifact. Η Honor Guard μπήκε στη μέση και αρνήθηκε να παραδώσει έναν δικό της για εκτέλεση. Στο τέλος η Matron δέχτηκε την απόφασή τους, αλλά εξόρισε τον Zodos από όλα τα εδάφη των Sorvin'Saar, με την απειλή του θανάτου.
 
-The Honor Guard, eager to protect its reputation and preserve its relationship with the powerful Drow house, offered Zodos little support. Although they did not formally declare him a traitor, they relieved him of his duties and effectively abandoned him.
+Η Honor Guard ήθελε να προστατέψει τη φήμη της και να κρατήσει τη σχέση της με τον ισχυρό οίκο των drow, και πρόσφερε στον Zodos ελάχιστη στήριξη. Δεν τον κήρυξε επίσημα προδότη. Τον απάλλαξε όμως από τα καθήκοντά του, και στην ουσία τον εγκατέλειψε.
 
 ## The Still Winter
 
-Zodos could not accept what had happened. He knew Moleth as a dedicated guardian and struggled to believe he would simply abandon his oath. Yet he could not rule out betrayal.
+Ο Zodos δεν μπορούσε να δεχτεί αυτό που είχε συμβεί. Ήξερε τον Moleth ως έναν αφοσιωμένο φύλακα, και δυσκολευόταν να πιστέψει ότι θα άφηνε έτσι απλά τον όρκο του. Κι όμως, δεν μπορούσε να αποκλείσει την προδοσία.
 
-He also began questioning the circumstances surrounding the assignment. Perhaps House Sorvin'Saar knew more about the artifact than they had revealed. Perhaps Moleth had discovered something that made him turn against his employers. And perhaps the diabolist was connected to something far greater than a simple theft.
+Άρχισε να αναρωτιέται και για την ίδια την αποστολή. Ίσως το House Sorvin'Saar ήξερε για το artifact περισσότερα απ' όσα είχε πει. Ίσως ο Moleth ανακάλυψε κάτι που τον έκανε να στραφεί ενάντια στους εργοδότες του. Και ίσως ο diabolist είχε σχέση με κάτι πολύ μεγαλύτερο από μια απλή κλοπή.
 
-Now travelling as an adventurer, Zodos searches for Moleth, the mysterious diabolist, and the missing artifact. He hopes to uncover the truth, clear his name, and eventually re-establish contact with the Honor Guard.
+Τώρα ο Zodos ταξιδεύει ως τυχοδιώκτης και ψάχνει τον Moleth, τον μυστηριώδη diabolist και το χαμένο artifact. Ελπίζει να βρει την αλήθεια, να καθαρίσει το όνομά του και κάποτε να ξαναβρεί επαφή με την Honor Guard.
 
-He still believes in the clan's ideals, even if the clan itself has turned its back on him. He seeks neither revenge nor wealth, only answers and the opportunity to fulfill his oath.
+Πιστεύει ακόμα στα ιδανικά της clan, ακόμα κι αν η ίδια η clan του γύρισε την πλάτη. Δεν ζητά ούτε εκδίκηση ούτε πλούτη. Ζητά μόνο απαντήσεις, και την ευκαιρία να τηρήσει τον όρκο του.
 
-He is Zodos, The Still Winter. And his watch is not yet over.
+Είναι ο Zodos, The Still Winter. Και η βάρδιά του δεν τελείωσε ακόμα.
 
 ## Backpack / Special items
 

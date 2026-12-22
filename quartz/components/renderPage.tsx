@@ -524,5 +524,21 @@ export function renderPage(
       ? withOfflineLinks(true, slug, pageSlugs(ctx), () => render(doc))
       : render(doc),
   )
-  return "<!DOCTYPE html>\n" + html
+  return "<!DOCTYPE html>\n" + withLanguageSwitch(html, lang, basePath, slug)
+}
+
+/**
+ * Etor: a link to the same page in the other language, before the toolbar's theme button. The
+ * English site has the same pages as the Greek one, under /en (etor/en.mjs).
+ */
+function withLanguageSwitch(html: string, lang: string, basePath: string, slug: string): string {
+  const english = lang === "en"
+  const other = english ? basePath.replace(/\/en$/, "") : `${basePath}/en`
+  const href = `${other}/${encodeURI(slug.replace(/(^|\/)index$/, "$1"))}`
+  const label = english ? "Διαβάστε το στα ελληνικά" : "Read in English"
+  const link =
+    `<a class="etor-lang" href="${href}" hreflang="${english ? "el" : "en"}" title="${label}" aria-label="${label}"` +
+    ` data-router-ignore data-no-popover="true">` +
+    `<span${english ? "" : ' class="on"'}>ΕΛ</span><span${english ? ' class="on"' : ""}>EN</span></a>`
+  return html.replace(/(<div style="[^"]*">)(<button class="darkmode")/, `$1${link}</div>$1$2`)
 }
