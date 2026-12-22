@@ -14,6 +14,7 @@ import prefetchScript from "../../components/scripts/prefetch.inline"
 import etorNotesScript from "../../components/scripts/etor-notes.inline"
 import etorForgeScript from "../../components/scripts/etor-forge.inline"
 import etorRumoursScript from "../../components/scripts/etor-rumours.inline"
+import etorDiscordScript from "../../components/scripts/etor-discord.inline"
 import baseStyles from "../../styles/base.scss"
 import customStyles from "../../styles/custom.scss"
 import popoverStyle from "../../components/styles/popover.scss"
@@ -125,6 +126,7 @@ function addGlobalPageResources(ctx: BuildCtx, componentResources: ComponentReso
   componentResources.afterDOMLoaded.push(etorNotesScript)
   componentResources.afterDOMLoaded.push(etorForgeScript)
   componentResources.afterDOMLoaded.push(etorRumoursScript)
+  componentResources.afterDOMLoaded.push(etorDiscordScript)
 
   // Config values are written into the generated scripts as JSON string literals (`<` escaped),
   // never spliced into code or nested string templates (#2571).

@@ -983,3 +983,55 @@ article a.etor-pp-badge:hover {
 .popover .etor-rumour-roll {
   display: none;
 }
+
+// ── Discord card ──────────────────────────────────────────────────────
+.etor-discord {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 1rem 0 1.75rem;
+  padding: 1.1rem 1.4rem;
+  border: 1px solid var(--etor-card-border);
+  border-radius: 16px;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 16%, transparent), transparent 70%);
+  box-shadow: 0 0 40px -14px var(--etor-glow);
+}
+.etor-discord-head {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.etor-discord img.etor-discord-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0;
+  border-radius: 18px;
+  box-shadow: 0 0 18px var(--etor-glow);
+}
+.etor-discord-name {
+  font-family: var(--etor-display);
+  font-size: 1.2rem;
+  line-height: 1.3;
+}
+.etor-discord-counts {
+  font-size: 0.92rem;
+  opacity: 0.75;
+}
+article .etor-discord a.etor-discord-join svg,
+article .etor-discord a.etor-discord-join::after {
+  display: none !important;
+}
+article .etor-discord a.etor-discord-join {
+  padding: 0.5rem 1.2rem;
+  border-radius: 999px;
+  color: #fff !important;
+  font-family: var(--etor-display);
+  text-decoration: none;
+  background: linear-gradient(135deg, #9b5de5, #e05fb8) !important;
+  box-shadow: 0 0 18px var(--etor-glow);
+}
+.popover .etor-discord {
+  display: none;
+}

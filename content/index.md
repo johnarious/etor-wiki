@@ -1,6 +1,7 @@
 ---
 title: Etor – The Borderland
 description: Ό,τι ξέρουν οι ήρωές σας για την Etor και τα Borderlands.
+socialImage: images/etor-banner.jpg
 ---
 
 ![[etor-banner.jpg|The Lost Lands of Etor]]
@@ -53,3 +54,9 @@ description: Ό,τι ξέρουν οι ήρωές σας για την Etor κα
 - [[Session Recaps/Fractured Circle - Special Force Sessions/index|Fractured Circle: Special Force]]: Sessions 27–30.
 
 **[[Plot Points]]**: πώς κερδίζετε πόντους στα sessions και τι παίρνετε με αυτούς. Πόσους έχει ο κάθε χαρακτήρας: [[Χαρακτήρες/Player Characters/First Barons of Revenguard/index|First Barons of Revenguard]] · [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]].
+
+## Η παρέα στο Discord
+
+Εκεί είναι η κουβέντα, τα polls και τα events.
+
+<div class="etor-discord"><a class="etor-discord-join" href="https://discord.gg/9S5XvZrtM" data-no-popover="true">Μπείτε στον server</a></div>
