@@ -8,7 +8,7 @@ aliases:
 
 **Plot Points** (formerly RP Points) are your reward for coming to a session, for taking on a role in the party, or for doing something we will remember. You then spend them on the rewards below.
 
-Plot Points belong to each character. How many each one has is shown on the character's page and on the party's page: [[Χαρακτήρες/Player Characters/First Barons of Revenguard/index|First Barons of Revenguard]] · [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]]. The personal quests are there too. We update them after every session.
+Plot Points belong to each character. How many each one has is shown on the character's page and on the party's page: [[Χαρακτήρες/Player Characters/First Barons of Revenguard/index|First Barons of Revenguard]] · [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]] · [[Χαρακτήρες/Player Characters/Adventurer Guild of Revenguard/index|Adventurer Guild of Revenguard]]. The personal quests are there too. We update them after every session.
 
 ## How you earn them
 
