@@ -21,7 +21,7 @@ aliases:
 | [[Bram]] | 2 | Αποστόλης | Αγρότης από τη Zyrraketh, στο Elmvale, που έχασε την οικογένειά του από τους paladins του Pelor. |
 | [[Daven Vigil\|Daven Vigil «το Κυνηγόσκυλο»]] | 1 | Αντώνης | Κυνηγός μάγων του Τάγματος του Άγρυπνου Ματιού. |
 | [[Nuri]] | 2 | Βασίλης Τσι. | Ένα παιδί από τη Zyrraketh που ακούει φωνές. |
-| [[Severin]] | 2 | Αλέξ | Drow elf, arcane trickster, από τη Cult of the Dragon. |
+| [[Severin\|Sehrevin]] | 2 | Αλέξ | Drow elf, arcane trickster, από τη Cult of the Dragon. |
 | [[Valu]] | 2 | Βασίλης Αλ. | Γέρος γιατρός της Everhope. |
 | [[Zodos]] | 0 | Αλέξ | Πρώην φύλακας της Honor Guard. Ψάχνει τον μέντορά του, τον Moleth, και το artifact που χάθηκε μαζί του. |
 
@@ -31,6 +31,6 @@ aliases:
 
 **Σε εξέλιξη**
 - **Aldric:** Να βρει την Ilsabet
-- **Severin:** Να βρει τον Mergrim
-- **Severin:** Να σκοτώσει την αδερφή του
-- **Severin:** Να πάρει εκδίκηση από τη Phaia
+- **Sehrevin:** Να βρει τον Mergrim
+- **Sehrevin:** Να σκοτώσει την αδερφή του
+- **Sehrevin:** Να πάρει εκδίκηση από τη Phaia

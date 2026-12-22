@@ -49,7 +49,7 @@ Everything that has happened around the [[Doomvault]], in order. For the great e
 
 ### The Agreement of Ash
 
-- In the Illfelin laboratory the dead wake up inside bodies that are not their own. Among them [[Valu]] and [[Severin]]. Beside them, [[Ilsa]] takes notes.
+- In the Illfelin laboratory the dead wake up inside bodies that are not their own. Among them [[Valu]] and [[Severin|Sehrevin]]. Beside them, [[Ilsa]] takes notes.
 - They find their own bodies in the [[Shadow Market]], at the stall of the [[The Bone Merchant|Bone Merchant]]. [[Severin Hale]] of the [[Σπασμένος Κύκλος|Fractured Circle]] buys them and gives them back.
 - The price: when the Circle knocks on the White Mask's door, they will be there.
 

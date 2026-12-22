@@ -11,7 +11,7 @@ description: The dead wake up in other people's bodies and take back their own. 
 
 The first thing they felt was not pain. It was warmth: a small flame beating inside their chest, where the heart once was.
 
-They woke in a hall beneath the chapel of Corellon, in [[H14|Illfelin]]. Stone beds in rows, a corpse on each one, and above every chest a little flame pulsing like a heart. They were dead, inside bodies that were not their own, and they could speak only to each other. Among them were [[Valu]] and the drow [[Severin]].
+They woke in a hall beneath the chapel of Corellon, in [[H14|Illfelin]]. Stone beds in rows, a corpse on each one, and above every chest a little flame pulsing like a heart. They were dead, inside bodies that were not their own, and they could speak only to each other. Among them were [[Valu]] and the drow [[Severin|Sehrevin]].
 
 Beside them a young woman with ink-stained fingers was taking notes. It was [[Ilsa]].
 
