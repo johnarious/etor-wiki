@@ -9,14 +9,6 @@ description: The high priest of Ashardalon, who died a human and woke a vampire.
 
 The high priest of [[Ashardalon]], and the man who built his cult. Today he is a vampire.
 
-## What we know
-
-- **The betrayal.** [[Orog]] betrayed him twice: first with poison, then with a stake through the heart. He buried him beneath the [[H3|Sunless Citadel]] and took his place.
-- **The return.** From his blood grew the Gulthias Tree. When the heroes destroyed it, they set him free without knowing it. A few weeks later he approached them in the [[H14|Necropolis]].
-- **Greyfield.** He became the leader of the city of criminals. There he received [[Zagiza]], told him his story, and asked him for the Staff of Power of [[Iriolarthas]], so that they could strike Orog together.
-- **What he wants.** To take from Orog the mask and the Orb of Red Dragonkind, which controls any red dragons within its range. That is how he would become his master's dragon priest again.
-- **The alliance.** He made a temporary alliance with [[Black Keep]]. He warned it that the orcs were heading for Greyfield, and after the siege he ceded the city to the heroes. Today it is [[Revenguard]].
-
 ## The Story of Gulthias, the First Blood
 
 Before his name became a curse, before it took root in the earth like a wound that will not close, Gulthias was a human. He was the most faithful of all.
@@ -56,5 +48,15 @@ A little while later, the paladins of the Order of the Dragonslayers, trying to 
 Two enemies. Two prisons.
 
 It took two hundred years for them both to be set free. Gulthias breathed again. This time, though, he knows…
+
+## What we know
+
+- **The betrayal.** [[Orog]] betrayed him twice: first with poison, then with a stake through the heart. He buried him beneath the [[H3|Sunless Citadel]] and took his place.
+- **The return.** From his blood grew the Gulthias Tree. When the heroes destroyed it, they set him free without knowing it. A few weeks later he approached them in the [[H14|Necropolis]].
+- **Greyfield.** He became the leader of the city of criminals. There he received [[Zagiza]], told him his story, and asked him for the Staff of Power of [[Iriolarthas]], so that they could strike Orog together.
+- **What he wants.** To take from Orog the mask and the Orb of Red Dragonkind, which controls any red dragons within its range. That is how he would become his master's dragon priest again.
+- **The alliance.** He made a temporary alliance with [[Black Keep]]. He warned it that the orcs were heading for Greyfield, and after the siege he ceded the city to the heroes. Today it is [[Revenguard]].
+
+
 
 → [[Ashardalon Timeline|Timeline: Ashardalon]] · [[H3|The Sunless Citadel]] · [[Session 8-5 - Greyfield|Session 8.5]] · [[Session 16 - The Siege of Greyfield|Session 16]]
