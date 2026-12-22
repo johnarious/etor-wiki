@@ -30,22 +30,37 @@ const pages = (dir) =>
     .map((e) => path.relative(dir, path.join(e.parentPath, e.name)).split(path.sep).join("/"))
     .sort()
 
-// Plot Points are written once, in Greek: the badge of a character's page and the second
-// column of the party tables are copied into the English page.
+// Numbers that change after a session are written once, in Greek, and copied into the English
+// page: a character's Plot Points badge, the second column of the party tables, the Qty column
+// of the shops (matched by the item's name) and the date of the last update.
 const BADGE = /(etor-pp-badge"[^>]*>[^<]*<b>)([^<]*)(<\/b>)/
 const ROW = /^(\| *(?:\[\[)?([^|\]\\]+?)(?:\\\|[^\]]*)?(?:\]\])? *\| *)(\d+)( *\|)/gm
 
-function syncPlotPoints(el, en) {
-  const badge = el.match(BADGE)
-  if (badge) en = en.replace(BADGE, (_m, a, _n, c) => a + badge[2] + c)
-  const points = new Map([...el.matchAll(ROW)].map((m) => [m[2], m[3]]))
-  return en.replace(ROW, (m, a, name, _n, c) => (points.has(name) ? a + points.get(name) + c : m))
+const QTY = /^(\| *([^|]+?) *\|[^|\n]*\|[^|\n]*\| *\*\*)(\d+)(\*\* *\|)/gm
+const UPDATED = /^\*Τελευταία ενημέρωση: (\d+) (\S+) (\d+)\.\*$/m
+const MONTHS = {
+  Ιανουαρίου: "January", Φεβρουαρίου: "February", Μαρτίου: "March", Απριλίου: "April",
+  Μαΐου: "May", Ιουνίου: "June", Ιουλίου: "July", Αυγούστου: "August",
+  Σεπτεμβρίου: "September", Οκτωβρίου: "October", Νοεμβρίου: "November", Δεκεμβρίου: "December",
 }
 
-// A page's text without its Plot Points, so that updating them does not make it look changed.
+function syncNumbers(el, en) {
+  const badge = el.match(BADGE)
+  if (badge) en = en.replace(BADGE, (_m, a, _n, c) => a + badge[2] + c)
+  for (const column of [ROW, QTY]) {
+    const numbers = new Map([...el.matchAll(column)].map((m) => [m[2], m[3]]))
+    en = en.replace(column, (m, a, name, _n, c) => (numbers.has(name) ? a + numbers.get(name) + c : m))
+  }
+  const date = el.match(UPDATED)
+  if (date && MONTHS[date[2]])
+    en = en.replace(/^\*Last updated: .*\*$/m, `*Last updated: ${date[1]} ${MONTHS[date[2]]} ${date[3]}.*`)
+  return en
+}
+
+// A page's text without these numbers, so that updating them does not make it look changed.
 const hash = (text) =>
   createHash("sha256")
-    .update(text.replace(BADGE, "$1$3").replace(ROW, "$1$4").trim())
+    .update(text.replace(BADGE, "$1$3").replace(ROW, "$1$4").replace(QTY, "$1$4").replace(UPDATED, "").trim())
     .digest("hex")
     .slice(0, 16)
 
@@ -101,7 +116,7 @@ function build() {
     const modified = dates.get("content/" + p)
     const out = isMissing.has(p)
       ? compose(el, { note: NOTE_MISSING, modified })
-      : compose(syncPlotPoints(el, read(path.join(EN, p))), {
+      : compose(syncNumbers(el, read(path.join(EN, p))), {
           note: isOlder.has(p) && NOTE_OLDER,
           modified,
         })

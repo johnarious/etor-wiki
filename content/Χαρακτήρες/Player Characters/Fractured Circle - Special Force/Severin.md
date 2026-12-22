@@ -14,49 +14,49 @@ Drow elf, 250 χρονών, arcane trickster (mark of handling).
 
 *Δεν είναι ο [[Severin Hale]] του Σπασμένου Κύκλου.*
 
-## Early Years
+## Τα πρώτα χρόνια
 
-- Grew up in the Underdark with my brother, Elios, but not in the cities.
-- We ate mushrooms, plants, herbs, rats, spiders and whatever we could get our hands on.
-- Most of our lives was spent hiding from monsters and trying to survive.
-- Someday I met Mergrim, a strange lunatic-looking troll that talked to me about dark elves, their customs, their societies and traditions.
-- Mergrim became my best friend and I was waiting to meet him every day.
-- Elios never talked about our heritage, our roots, or anything connecting to the past.
-- At an early age he taught me how to hunt, and when I became better at it, how to channel magic.
-- One day, a different strange being appeared.
-- Elios was terrified. The being turned out to be our older sister. Verbal conflict turned physical before long.
-- They started exchanging spells and blows, and my brother was obviously trying to protect me but was vastly outclassed.
-- As his last resort, he cast a spell, some runes appeared, and I was teleported to a weird place… filled with so much light and a giant floating scorching ball.
-- The marks on my chest started burning, I was gasping for air, and soon passed out.
+- Μεγάλωσα στο Underdark με τον αδερφό μου, τον Elios, αλλά όχι στις πόλεις.
+- Τρώγαμε μανιτάρια, φυτά, βότανα, αρουραίους, αράχνες και ό,τι άλλο έπεφτε στα χέρια μας.
+- Το μεγαλύτερο μέρος της ζωής μας το περάσαμε κρυμμένοι από τέρατα, προσπαθώντας να επιβιώσουμε.
+- Κάποια μέρα γνώρισα τον Mergrim, ένα παράξενο troll που έμοιαζε τρελό. Μου μιλούσε για τα dark elves, τα έθιμά τους, τις κοινωνίες και τις παραδόσεις τους.
+- Ο Mergrim έγινε ο καλύτερός μου φίλος, και κάθε μέρα περίμενα να τον συναντήσω.
+- Ο Elios δεν μιλούσε ποτέ για την καταγωγή μας, τις ρίζες μας, ή για οτιδήποτε είχε σχέση με το παρελθόν.
+- Από μικρό μου έμαθε να κυνηγάω, και όταν έγινα καλύτερος, πώς να διοχετεύω τη μαγεία.
+- Μια μέρα εμφανίστηκε ένα άλλο, παράξενο πλάσμα.
+- Ο Elios τρομοκρατήθηκε. Το πλάσμα ήταν τελικά η μεγαλύτερη αδερφή μας. Ο καβγάς δεν άργησε να περάσει από τα λόγια στα χέρια.
+- Άρχισαν να ανταλλάσσουν spells και χτυπήματα. Ο αδερφός μου προσπαθούσε φανερά να με προστατέψει, αλλά εκείνη ήταν πολύ ανώτερή του.
+- Ως τελευταία λύση έκανε ένα spell, εμφανίστηκαν κάτι ρούνοι, και βρέθηκα με teleport σε ένα παράξενο μέρος… γεμάτο φως, με μια γιγάντια φλογερή μπάλα να αιωρείται.
+- Τα σημάδια στο στήθος μου άρχισαν να καίνε, δεν μπορούσα να πάρω ανάσα, και σε λίγο λιποθύμησα.
 
-## Caves of Chaos (not vital, just an adventure)
+## Caves of Chaos (όχι κάτι σημαντικό, απλώς μια περιπέτεια)
 
-- I woke up in a village of orcs, who turned out to be raiders.
-- After torturing me, their shaman, Bolgor, cast a powerful curse on me, binding me to be obedient to him and their clan.
-- For years I kept doing their bidding, stealing and killing merchants and snatching their loot, being literally unable to bypass his orders.
-- During a mission, the merchants were protected by cavaliers with horses, and resisted simply handing over their belongings.
-- A fight broke out, and one of the cavaliers took the merchant on the horse and started escaping.
-- Gorkak, second in command to Borgos, ordered me to follow the merchant, which I did.
-- After pursuing them for a bit, I suddenly felt an urge, as if my body was free after all this time.
-- I quickly understood I was outside of Bolgor's effect, and started running like the wind for my life.
+- Ξύπνησα σε ένα χωριό από orcs, που αποδείχτηκε ότι ήταν επιδρομείς.
+- Αφού με βασάνισαν, ο shaman τους, ο Bolgor, μου έριξε μια ισχυρή κατάρα, που με έδεσε να υπακούω σε αυτόν και στη clan τους.
+- Για χρόνια έκανα ό,τι μου έλεγαν: έκλεβα και σκότωνα εμπόρους και άρπαζα την πραμάτεια τους. Μου ήταν κυριολεκτικά αδύνατο να παρακούσω τις εντολές του.
+- Σε μια αποστολή, τους εμπόρους τους προστάτευαν καβαλάρηδες, και δεν δέχτηκαν να παραδώσουν έτσι απλά τα υπάρχοντά τους.
+- Ξέσπασε μάχη, και ένας από τους καβαλάρηδες πήρε τον έμπορο στο άλογο και άρχισε να ξεφεύγει.
+- Ο Gorkak, ο υπαρχηγός του Borgos, με διέταξε να ακολουθήσω τον έμπορο, κι αυτό έκανα.
+- Αφού τους κυνήγησα για λίγο, ένιωσα ξαφνικά μια παρόρμηση, σαν να είχε ελευθερωθεί το σώμα μου μετά από τόσο καιρό.
+- Γρήγορα κατάλαβα ότι ήμουν έξω από την επιρροή του Bolgor, και άρχισα να τρέχω σαν τον άνεμο για να σωθώ.
 
 ## Cult of the Dragon
 
-- I have joined the [[Cult of the Dragon]] to earn a living and become more capable.
-- Four nights ago, somehow Mergrim appeared in my dreams. He explained to me what happened to Elios.
-- I am of the house Sorvin'Saar, the fifth ranking house of the drow.
-- The Sorvin'Saar have a powerful lineage of female sorcerers.
-- The reason Tsunyasa, my sister, was after us, is because she wants to complete a ritual, where she devours us, consumes my dragonmark and awakens her demonic powers.
+- Μπήκα στη [[Cult of the Dragon]] για να βγάζω τα προς το ζην και να γίνω πιο ικανός.
+- Πριν από τέσσερις νύχτες, με κάποιον τρόπο ο Mergrim εμφανίστηκε στα όνειρά μου. Μου εξήγησε τι έγινε με τον Elios.
+- Ανήκω στον οίκο Sorvin'Saar, τον πέμπτο στην κατάταξη των οίκων των drow.
+- Οι Sorvin'Saar έχουν μια ισχυρή γενιά από γυναίκες sorcerers.
+- Ο λόγος που μας κυνηγούσε η Tsunyasa, η αδερφή μου, είναι ότι θέλει να ολοκληρώσει ένα ritual: να μας καταβροχθίσει, να απορροφήσει το dragonmark μου και να ξυπνήσει τις δαιμονικές της δυνάμεις.
 
-## Death
+## Ο θάνατος
 
 - Δούλευε για τη [[Η Λευκή Μάσκα|Λευκή Μάσκα]].
 - Έκαναν έρευνα μαζί με την [[Ilsa|Phaia - Ilsa Corvane]], η οποία τον σκότωσε και στη συνέχεια τον έκανε ένα από τα πετυχημένα της πειράματα…
 
-## Goals
+## Στόχοι
 
-- I want to confront Mergrim, or some other drow that might know if this is true.
-- My goal is clear. Find the truth, kill Tsunyasa, find Mergrim, and find what happened to Elios.
+- Θέλω να βρω τον Mergrim και να του ζητήσω εξηγήσεις, ή κάποιον άλλο drow που ίσως ξέρει αν όλα αυτά είναι αλήθεια.
+- Ο στόχος μου είναι ξεκάθαρος. Να μάθω την αλήθεια, να σκοτώσω την Tsunyasa, να βρω τον Mergrim, και να μάθω τι έγινε ο Elios.
 - Phaia / Λευκή Μάσκα???
 
 ## Backpack / Special items

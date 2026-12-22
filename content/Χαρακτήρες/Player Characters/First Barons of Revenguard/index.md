@@ -42,21 +42,21 @@ aliases:
 Ένα personal quest δίνει 1 Plot Point για κάθε session που προσπαθείτε να το πετύχετε, και κάποια δίνουν bonus όταν ολοκληρωθούν.
 
 **Σε εξέλιξη**
-- **Govraxas:** Build an army and return to Zyrraketh
-- **Govraxas:** Find Tensai
-- **Las:** Kill the Roc *(+5 Plot Points)*
-- **Rumi:** Find Father
-- **Rumi:** Get Rika Back
-- **Rumi:** Free Blackfoot
-- **Rumi:** Black Keep – Humblewood Alliance
-- **Son Boku:** Find the Dragon Scrolls *(πρόοδος: 2)*
-- **Αλέξ:** Make a railway to connect Black Keep – Greyfield *(πρόοδος: 1)*
-- **Baa (πεσών):** Hatch the Roc
+- **Govraxas:** Να φτιάξει στρατό και να γυρίσει στη Zyrraketh
+- **Govraxas:** Να βρει τον Tensai
+- **Las:** Να σκοτώσει το Roc *(+5 Plot Points)*
+- **Rumi:** Να βρει τον πατέρα της
+- **Rumi:** Να πάρει πίσω τη Rika
+- **Rumi:** Να ελευθερώσει τον Blackfoot
+- **Rumi:** Συμμαχία Black Keep – Humblewood
+- **Son Boku:** Να βρει τα Dragon Scrolls *(πρόοδος: 2)*
+- **Αλέξ:** Να φτιάξει σιδηρόδρομο που να ενώνει το Black Keep με τη Greyfield *(πρόοδος: 1)*
+- **Baa (πεσών):** Να εκκολάψει το Roc
 
 **Ολοκληρωμένα**
-- **Rumi:** Find fruit of life and death *(+3 Plot Points)*
-- **Rumi:** Cure Sister *(+7 Plot Points)*
-- **Zagiza:** Become a Master of the Silver Hollow *(+5 Plot Points)*
+- **Rumi:** Να βρει τον καρπό της ζωής και του θανάτου *(+3 Plot Points)*
+- **Rumi:** Να θεραπεύσει την αδερφή της *(+7 Plot Points)*
+- **Zagiza:** Να γίνει Master του Silver Hollow *(+5 Plot Points)*
 
 ## Τίτλοι
 

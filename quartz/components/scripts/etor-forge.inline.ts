@@ -2,7 +2,11 @@
 // character ideas from the world: origin, name, looks, personality, job, secret, hooks,
 // a backstory seed for the class and questions from the questionnaire.
 // The tables live in quartz/static/etor-forge.json (served at <base>/static/etor-forge.json),
-// so only the Forge page downloads them. Everything runs in the player's browser.
+// so only the Forge page downloads them, and in English in etor-forge.en.json.
+// Everything runs in the player's browser.
+
+// The English site is built from the same script: pick the text by the page's language.
+const say = (el: string, en: string) => (document.documentElement.lang === "en" ? en : el)
 
 type Gender = "m" | "f"
 type Race = {
@@ -53,7 +57,7 @@ function staticUrl(): string {
 
 function loadData(): Promise<ForgeData> {
   if (!dataPromise) {
-    dataPromise = fetch(staticUrl() + "etor-forge.json")
+    dataPromise = fetch(staticUrl() + say("etor-forge.json", "etor-forge.en.json"))
       .then((r) => {
         if (!r.ok) throw new Error("HTTP " + r.status)
         return r.json() as Promise<ForgeData>
@@ -88,23 +92,23 @@ function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: 
 
 // The fields of a character, in display order. Each can be rolled again on its own.
 const FIELDS: { key: string; label: string }[] = [
-  { key: "name", label: "Όνομα" },
-  { key: "origin", label: "Καταγωγή" },
-  { key: "looks", label: "Εμφάνιση" },
-  { key: "personality", label: "Προσωπικότητα" },
+  { key: "name", label: say("Όνομα", "Name") },
+  { key: "origin", label: say("Καταγωγή", "Origin") },
+  { key: "looks", label: say("Εμφάνιση", "Looks") },
+  { key: "personality", label: say("Προσωπικότητα", "Personality") },
   { key: "alignment", label: "Alignment" },
-  { key: "heart", label: "Στον έρωτα" },
-  { key: "speech", label: "Πώς μιλάει" },
-  { key: "job", label: "Δουλειά πριν την περιπέτεια" },
-  { key: "skills", label: "Ικανότητες" },
-  { key: "seed", label: "Ιδέα για backstory" },
-  { key: "mentor", label: "Ποιος σε εκπαίδευσε" },
-  { key: "combat", label: "Στη μάχη" },
-  { key: "secret", label: "Ένα μυστικό" },
-  { key: "hook", label: "Κάτι που άκουσες" },
-  { key: "carry", label: "Τι κουβαλάει" },
-  { key: "famous", label: "Θυμίζει λίγο" },
-  { key: "questions", label: "Ερωτήσεις για να το σκεφτείς" },
+  { key: "heart", label: say("Στον έρωτα", "In love") },
+  { key: "speech", label: say("Πώς μιλάει", "Way of speaking") },
+  { key: "job", label: say("Δουλειά πριν την περιπέτεια", "Work before adventuring") },
+  { key: "skills", label: say("Ικανότητες", "Skills") },
+  { key: "seed", label: say("Ιδέα για backstory", "Backstory idea") },
+  { key: "mentor", label: say("Ποιος σε εκπαίδευσε", "Who trained you") },
+  { key: "combat", label: say("Στη μάχη", "In battle") },
+  { key: "secret", label: say("Ένα μυστικό", "A secret") },
+  { key: "hook", label: say("Κάτι που άκουσες", "Something you heard") },
+  { key: "carry", label: say("Τι κουβαλάει", "What they carry") },
+  { key: "famous", label: say("Θυμίζει λίγο", "A bit like") },
+  { key: "questions", label: say("Ερωτήσεις για να το σκεφτείς", "Questions to think about") },
 ]
 
 function roll(d: ForgeData, c: Char, key: string): string {
@@ -124,21 +128,22 @@ function rollRaw(d: ForgeData, c: Char, key: string): string {
     case "looks": {
       const h = between(race.height[0], race.height[1])
       const w = between(race.weight[0], race.weight[1])
-      return `${pick(race.skin)}. Ύψος ${h} εκ., βάρος ${w} κιλά. ${pick(d.features)}.`
+      const size = say(`Ύψος ${h} εκ., βάρος ${w} κιλά`, `Height ${h} cm, weight ${w} kg`)
+      return `${pick(race.skin)}. ${size}. ${pick(d.features)}.`
     }
     case "personality": {
       const [a, b] = pickSome(d.traits, 2)
-      return `${a}. ${b}. Αδυναμία: ${pick(d.flaws)}.`
+      return `${a}. ${b}. ${say("Αδυναμία", "Weakness")}: ${pick(d.flaws)}.`
     }
     case "alignment":
       return pick(d.alignments)
     case "heart":
       return pick(d.orientation)
     case "speech":
-      return `«${pick(d.speech)}»`
+      return say("«", "“") + pick(d.speech) + say("»", "”")
     case "job": {
       const j = pick(d.jobs)
-      return `${j.job}. Γιατί: ${pick(j.why)}`
+      return `${j.job}. ${say("Γιατί", "Why")}: ${pick(j.why)}`
     }
     case "skills":
       return pickSome(d.skills, 3).join(" · ")
@@ -216,8 +221,8 @@ function renderResult(box: HTMLElement, d: ForgeData, c: Char) {
     dt.append(el("span", undefined, f.label))
     const again = el("button", "etor-forge-reroll", "↻")
     again.type = "button"
-    again.title = "Άλλη ιδέα"
-    again.setAttribute("aria-label", `Άλλη ιδέα: ${f.label}`)
+    again.title = say("Άλλη ιδέα", "Another idea")
+    again.setAttribute("aria-label", `${again.title}: ${f.label}`)
     again.addEventListener("click", () => {
       c.values[f.key] = roll(d, c, f.key)
       dd.textContent = c.values[f.key]
@@ -231,22 +236,22 @@ function renderResult(box: HTMLElement, d: ForgeData, c: Char) {
   box.append(dl)
 
   const bar = el("div", "etor-forge-bar")
-  const nameAgain = el("button", "etor-forge-btn ghost", "↻ Άλλο όνομα")
+  const nameAgain = el("button", "etor-forge-btn ghost", say("↻ Άλλο όνομα", "↻ Another name"))
   nameAgain.type = "button"
   nameAgain.addEventListener("click", () => {
     c.values.name = roll(d, c, "name")
     head.querySelector(".etor-forge-name")!.textContent = c.values.name
   })
-  const copy = el("button", "etor-forge-btn ghost", "Αντιγραφή")
+  const copy = el("button", "etor-forge-btn ghost", say("Αντιγραφή", "Copy"))
   copy.type = "button"
   copy.addEventListener("click", async () => {
     try {
       await navigator.clipboard.writeText(charText(d, c))
-      copy.textContent = "Αντιγράφηκε ✓"
+      copy.textContent = say("Αντιγράφηκε ✓", "Copied ✓")
     } catch {
-      copy.textContent = "Δεν έγινε αντιγραφή"
+      copy.textContent = say("Δεν έγινε αντιγραφή", "Could not copy")
     }
-    setTimeout(() => (copy.textContent = "Αντιγραφή"), 1800)
+    setTimeout(() => (copy.textContent = say("Αντιγραφή", "Copy")), 1800)
   })
   bar.append(nameAgain, copy)
   box.append(bar)
@@ -255,7 +260,7 @@ function renderResult(box: HTMLElement, d: ForgeData, c: Char) {
 function renderLibrary(root: HTMLElement, d: ForgeData) {
   const tabs: [string, () => HTMLElement][] = [
     [
-      "Πατρίδες",
+      say("Πατρίδες", "Homelands"),
       () => {
         const wrap = el("div")
         for (const o of d.origins) {
@@ -273,7 +278,7 @@ function renderLibrary(root: HTMLElement, d: ForgeData) {
       },
     ],
     [
-      "Hooks που ίσως άκουσες",
+      say("Hooks που ίσως άκουσες", "Hooks you may have heard"),
       () => {
         const ul = el("ul")
         for (const h of d.hooks) ul.append(el("li", undefined, h))
@@ -281,7 +286,7 @@ function renderLibrary(root: HTMLElement, d: ForgeData) {
       },
     ],
     [
-      "Ιδέες ανά class",
+      say("Ιδέες ανά class", "Ideas for each class"),
       () => {
         const wrap = el("div")
         for (const [name, c] of Object.entries(d.classes)) {
@@ -296,7 +301,7 @@ function renderLibrary(root: HTMLElement, d: ForgeData) {
       },
     ],
     [
-      "Ονόματα",
+      say("Ονόματα", "Names"),
       () => {
         const wrap = el("div")
         for (const [name, r] of Object.entries(d.races)) {
@@ -305,7 +310,7 @@ function renderLibrary(root: HTMLElement, d: ForgeData) {
           if (r.note) card.append(el("p", "etor-forge-note", r.note))
           card.append(el("p", undefined, `${d.genders.m}: ${r.names.m.join(", ")}`))
           card.append(el("p", undefined, `${d.genders.f}: ${r.names.f.join(", ")}`))
-          if (r.names.family && r.names.family.length) card.append(el("p", undefined, `Επώνυμα / οίκοι: ${r.names.family.join(", ")}`))
+          if (r.names.family && r.names.family.length) card.append(el("p", undefined, `${say("Επώνυμα / οίκοι", "Surnames / houses")}: ${r.names.family.join(", ")}`))
           wrap.append(card)
         }
         return wrap
@@ -330,29 +335,29 @@ function renderLibrary(root: HTMLElement, d: ForgeData) {
       panel.append(build())
     }
   })
-  root.append(el("h3", "etor-forge-lib-title", "Όλες οι ιδέες"), nav, panel)
+  root.append(el("h3", "etor-forge-lib-title", say("Όλες οι ιδέες", "All the ideas")), nav, panel)
 }
 
 async function setupForge() {
   for (const root of Array.from(document.querySelectorAll<HTMLElement>(".etor-forge"))) {
     if (root.closest(".popover") || root.dataset.ready === "1") continue
     root.dataset.ready = "1"
-    root.replaceChildren(el("p", "etor-forge-loading", "Φορτώνει…"))
+    root.replaceChildren(el("p", "etor-forge-loading", say("Φορτώνει…", "Loading…")))
     let d: ForgeData
     try {
       d = await loadData()
     } catch {
-      root.replaceChildren(el("p", "etor-forge-loading", "Δεν φόρτωσαν οι ιδέες. Ανανεώστε τη σελίδα."))
+      root.replaceChildren(el("p", "etor-forge-loading", say("Δεν φόρτωσαν οι ιδέες. Ανανεώστε τη σελίδα.", "The ideas did not load. Refresh the page.")))
       root.dataset.ready = ""
       continue
     }
     root.replaceChildren()
     const form = el("div", "etor-forge-controls")
-    const raceSel = select("Race", "race", [["", "Τυχαία"], ...Object.keys(d.races).map((r) => [r, r] as [string, string])])
-    const clsSel = select("Class", "cls", [["", "Τυχαία"], ...Object.keys(d.classes).map((c) => [c, c] as [string, string])])
-    const originSel = select("Καταγωγή", "origin", [["", "Τυχαία"], ...d.origins.map((o) => [o.id, `${o.name} (${o.world})`] as [string, string])])
-    const genderSel = select("Φύλο", "gender", [["", "Τυχαίο"], ["m", d.genders.m], ["f", d.genders.f]])
-    const go = el("button", "etor-forge-btn", "✦ Σφυρηλάτησε")
+    const raceSel = select("Race", "race", [["", say("Τυχαία", "Random")], ...Object.keys(d.races).map((r) => [r, r] as [string, string])])
+    const clsSel = select("Class", "cls", [["", say("Τυχαία", "Random")], ...Object.keys(d.classes).map((c) => [c, c] as [string, string])])
+    const originSel = select(say("Καταγωγή", "Origin"), "origin", [["", say("Τυχαία", "Random")], ...d.origins.map((o) => [o.id, `${o.name} (${o.world})`] as [string, string])])
+    const genderSel = select(say("Φύλο", "Gender"), "gender", [["", say("Τυχαίο", "Random")], ["m", d.genders.m], ["f", d.genders.f]])
+    const go = el("button", "etor-forge-btn", say("✦ Σφυρηλάτησε", "✦ Forge"))
     go.type = "button"
     form.append(raceSel, clsSel, originSel, genderSel, go)
     const result = el("div", "etor-forge-result")

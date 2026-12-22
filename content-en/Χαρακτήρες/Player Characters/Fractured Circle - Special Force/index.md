@@ -1,0 +1,36 @@
+---
+title: "Fractured Circle: Special Force"
+description: The party that works for the Fractured Circle.
+aliases:
+  - "Χαρακτήρες/Player Characters/Fractured Circle - Special Force/Plot Points - Fractured Circle"
+---
+
+The party that works for the [[Σπασμένος Κύκλος|Fractured Circle]].
+
+**Session recaps:** [[Session Recaps/Fractured Circle - Special Force Sessions/index|what has happened so far]].
+
+## Characters
+
+The second column shows each character's [[Plot Points]]. We update them after every session.
+
+*Last updated: 22 December 2026.*
+
+| Character | Plot Points | Player | At a glance |
+| --- | :---: | --- | --- |
+| [[Aldric]] | 2 | Vasilis Ster. | Squire to a lady knight of Edar. He swore to bring her back. |
+| [[Bram]] | 2 | Apostolis | A farmer from Zyrraketh, settled in Elmvale, who lost his family to the paladins of Pelor. |
+| [[Daven Vigil\|Daven Vigil “the Bloodhound”]] | 1 | Antonis | A mage hunter of the Order of the Watchful Eye. |
+| [[Nuri]] | 2 | Vasilis Tsi. | A child from Zyrraketh who hears voices. |
+| [[Severin]] | 2 | Alex | Drow elf, arcane trickster, from the Cult of the Dragon. |
+| [[Valu]] | 2 | Vasilis Al. | An old doctor from Everhope. |
+| [[Zodos]] | 0 | Alex | A former guard of the Honor Guard. Searching for his mentor, Moleth, and for the artifact that vanished with him. |
+
+## Personal quests
+
+A personal quest gives 1 Plot Point for every session in which you try to achieve it.
+
+**In progress**
+- **Aldric:** Find Ilsabet
+- **Severin:** Find Mergrim
+- **Severin:** Kill his sister
+- **Severin:** Take revenge on Phaia

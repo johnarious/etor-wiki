@@ -2,6 +2,9 @@
 // the server's icon, name and live member counts from Discord's public invite endpoint.
 // The invite lives only in the link's href. If the call fails, the plain button stays.
 
+// The English site is built from the same script: pick the text by the page's language.
+const say = (el: string, en: string) => (document.documentElement.lang === "en" ? en : el)
+
 type Invite = {
   guild?: { id: string; name: string; icon: string | null }
   approximate_member_count?: number
@@ -36,7 +39,8 @@ async function setupDiscord() {
       const counts = document.createElement("div")
       counts.className = "etor-discord-counts"
       const online = invite.approximate_presence_count ?? 0
-      counts.textContent = `${invite.approximate_member_count ?? 0} μέλη` + (online ? ` · ${online} online τώρα` : "")
+      counts.textContent =
+        `${invite.approximate_member_count ?? 0} ${say("μέλη", "members")}` + (online ? ` · ${online} ${say("online τώρα", "online now")}` : "")
       box.append(name, counts)
       head.append(box)
       root.prepend(head)

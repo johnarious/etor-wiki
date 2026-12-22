@@ -748,11 +748,15 @@ $etor-folder-icons: (
 .etor-forge-field {
   display: flex;
   flex-direction: column;
+  // a long option must not push the column wider than the phone
+  min-width: 0;
   gap: 4px;
   font-size: 0.85rem;
   color: var(--soft-text);
 }
 .etor-forge-field select {
+  width: 100%;
+  min-width: 0;
   font-family: var(--etor-body);
   font-size: 1rem;
   padding: 0.4rem 0.5rem;

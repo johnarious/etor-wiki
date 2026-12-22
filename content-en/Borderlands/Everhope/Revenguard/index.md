@@ -1,0 +1,42 @@
+---
+title: Revenguard
+description: The capital of the Kingdom of Everhope. Formerly Greyfield, a den of thieves and killers.
+aliases:
+  - Revenguard
+  - Greyfield
+---
+
+![[revenguard.jpg|Revenguard]]
+
+The capital of the [[Everhope|Kingdom of Everhope]], the newer kingdom of the otherworlders. It was once called Greyfield.
+
+It used to be a den of thieves and killers. The otherworlders held it with blood through a siege, and today it is a hard, young city that is growing fast.
+
+## The barons
+
+The [[Χαρακτήρες/Player Characters/First Barons of Revenguard/index|First Barons of Revenguard]] have lost power. Revenguard has new lords, the **Barons of Revenguard**:
+
+- **Rhazien Varkesh**: Dragonborn Warlord.
+- **Lady Seraphine Halcyra**: Human Noble Diplomat.
+- **Lady Margaret Bales**: Human priestess.
+- **Dorian Vex**: Half-Elf Arcanist / Scholar.
+
+## What people say
+
+- Kobolds attacked Revenguard and the nearby villages. Behind them was a green dragon, and behind the dragon the Cult of the Dragon. See [[Η Λευκή Μάσκα|The White Mask]].
+
+## [[Shops]]
+
+Every shop has its own catalogue, with prices and stock.
+
+- **[[The Crimson Anvil]]**: the smithy of [[Durgan Ironfist]].
+- **[[Hunters Mark|Hunter's Mark]]**: a shop for rangers and rogues, run by [[Kaelen Thornwood]].
+
+## People
+
+- [[Yibjib]]: head officer in the city guard.
+- [[Tobin Brindle|Tobin “Two-Teas” Brindle]]: the innkeeper of the Half-House Inn.
+- [[Sister Calia]]: a healer of Selûne.
+- [[Kaelen Thornwood]]: the owner of [[Hunters Mark|Hunter's Mark]].
+- [[Durgan Ironfist]]: the owner of the [[The Crimson Anvil|Crimson Anvil]].
+- [[Grashnak]]: an orc, a former cultist, who is learning to be a blacksmith.

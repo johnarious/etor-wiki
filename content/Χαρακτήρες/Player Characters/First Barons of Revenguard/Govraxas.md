@@ -12,27 +12,27 @@ description: Από το God's Edge της Zyrraketh. Ίσως το «golden chi
 
 ## Backstory
 
-- Born in an agricultural village in God's Edge. His father was the head of the village.
-- We prayed to **Odin, Freya and Freyr** for a good life, prosperity and the power to overcome our obstacles.
-- There was a **prophecy** of a tribe shaman that the golden child will bring peace, with his famous motto: **"Sun shall shine."**
-- A Zellix Phor **invasion killed almost my whole village**. People were left dead, with severed limbs, or taken to be treated as experiments.
-  - My father organized the resistance, but soon was killed as well, even though he fought back valiantly.
-- I grabbed the reins of the resistance group, but I lacked strategy and forward thinking. This is where I befriended **Tensai, a prodigal yet weak wizard**.
-  - We managed to almost completely take back God's Edge, when Zellix Phor called for backup and practically reclaimed the whole area back to his control.
-- Govraxas was devastated. Having lost all his tribe, unsure of his friend's whereabouts, with his family killed, he decided to travel to Etor, create an army, regroup, and try a different plan of action.
-- It has been about a year that he has been a member of [[Black Keep]], and his wife Inya, who he met there, is soon to give birth to their son.
-- Govraxas is currently torn. Should he go back and destroy the enemy? Should he aspire to a new beginning? Is he the Golden prophecy kid? What does the prophecy mean?
-  - Part of a strong party of Black Keep. They are currently in the [[Caves of Chaos]].
+- Γεννήθηκε σε ένα αγροτικό χωριό στο God's Edge. Ο πατέρας του ήταν ο αρχηγός του χωριού.
+- Προσευχόμασταν στον **Odin, στη Freya και στον Freyr** για μια καλή ζωή, για ευημερία και για τη δύναμη να ξεπερνάμε τα εμπόδια.
+- Υπήρχε μια **προφητεία** από έναν shaman της φυλής, ότι το golden child θα φέρει την ειρήνη, με το διάσημο μότο του: **«Sun shall shine.»**
+- Μια **εισβολή του Zellix Phor σκότωσε σχεδόν όλο μου το χωριό**. Άνθρωποι έμειναν νεκροί, με κομμένα μέλη, ή τους πήραν για πειράματα.
+  - Ο πατέρας μου οργάνωσε την αντίσταση, αλλά σύντομα σκοτώθηκε κι αυτός, παρόλο που πολέμησε γενναία.
+- Πήρα εγώ τα ηνία της αντίστασης, αλλά μου έλειπαν η στρατηγική και η πρόβλεψη. Τότε έγινα φίλος με τον **Tensai, έναν ιδιοφυή αλλά αδύναμο wizard**.
+  - Καταφέραμε να πάρουμε πίσω σχεδόν όλο το God's Edge, όταν ο Zellix Phor κάλεσε ενισχύσεις και ουσιαστικά ξαναπήρε όλη την περιοχή στον έλεγχό του.
+- Ο Govraxas συντρίφτηκε. Είχε χάσει όλη τη φυλή του, δεν ήξερε πού βρισκόταν ο φίλος του, και η οικογένειά του ήταν νεκρή. Αποφάσισε να ταξιδέψει στην Etor, να φτιάξει στρατό, να ανασυνταχθεί και να δοκιμάσει άλλο σχέδιο.
+- Εδώ και περίπου έναν χρόνο είναι μέλος του [[Black Keep]], και η γυναίκα του η Inya, που τη γνώρισε εκεί, θα γεννήσει σύντομα τον γιο τους.
+- Ο Govraxas σήμερα είναι διχασμένος. Να γυρίσει πίσω και να καταστρέψει τον εχθρό; Να ελπίσει σε μια νέα αρχή; Είναι αυτός το golden child της προφητείας; Και τι σημαίνει η προφητεία;
+  - Ανήκει σε ένα δυνατό party του Black Keep. Αυτή τη στιγμή βρίσκονται στα [[Caves of Chaos]].
 
-## Bonds
+## Δεσμοί
 
-- Son, Wife
-- Lost friend Tensai
+- Ο γιος του, η γυναίκα του
+- Ο χαμένος του φίλος, ο Tensai
 
-## Goals
+## Στόχοι
 
-- Find missing friend
-- Gather power to destroy Zellix Phor
+- Να βρει τον χαμένο του φίλο
+- Να μαζέψει δύναμη για να καταστρέψει τον Zellix Phor
 
 ## Updates
 

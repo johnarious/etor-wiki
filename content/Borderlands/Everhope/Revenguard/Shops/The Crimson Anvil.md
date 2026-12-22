@@ -17,52 +17,52 @@ aliases:
 
 ![[crimson-anvil-weapons.jpg|Όπλα]]
 
-| Item | Rarity | Price | Qty | Description |
+| Item | Rarity | Τιμή | Qty | Περιγραφή |
 |---|---|---|:-:|---|
-| Dagger | Common | 2 gp | **1** | Standard steel dagger. |
-| Shortsword | Common | 10 gp | **1** | Lightweight blade favored by quick fighters. |
-| Longsword | Common | 15 gp | **1** | Versatile one-handed or two-handed sword. |
-| Greatsword | Common | 50 gp | **1** | Heavy two-handed blade. |
-| Rapier | Common | 25 gp | **1** | Elegant piercing weapon. |
-| Scimitar | Common | 25 gp | **1** | Curved blade designed for swift strikes. |
-| Battleaxe | Common | 10 gp | **1** | Traditional single-handed axe. |
-| Greataxe | Common | 30 gp | **1** | Heavy two-handed axe. |
-| Warhammer | Common | 15 gp | **1** | Heavy-headed weapon designed to crush armor. |
-| Maul | Common | 10 gp | **1** | Massive two-handed hammer. |
-| Morningstar | Common | 15 gp | **1** | Spiked metal weapon. |
-| Glaive | Common | 20 gp | **1** | Long polearm with a curved blade. |
-| Halberd | Common | 20 gp | **1** | Polearm combining an axe and spear. |
-| Pike | Common | 5 gp | **1** | Long thrusting weapon. |
-| Spear | Common | 1 gp | **1** | Versatile melee and throwing weapon. |
-| Trident | Common | 5 gp | **1** | Three-pronged weapon. |
-| Light Crossbow | Common | 25 gp | **1** | Standard ranged weapon. |
-| Heavy Crossbow | Common | 50 gp | **1** | Powerful crossbow with greater range. |
-| Hand Crossbow | Common | 75 gp | **1** | Compact one-handed crossbow. |
-| Silvered Longsword | Common | 115 gp | **1** | Longsword coated in silver. |
+| Dagger | Common | 2 gp | **1** | Ένα κλασικό ατσάλινο μαχαίρι. |
+| Shortsword | Common | 10 gp | **1** | Ελαφριά λεπίδα, που προτιμούν οι γρήγοροι μαχητές. |
+| Longsword | Common | 15 gp | **1** | Ευέλικτο σπαθί, για ένα ή δύο χέρια. |
+| Greatsword | Common | 50 gp | **1** | Βαριά λεπίδα για δύο χέρια. |
+| Rapier | Common | 25 gp | **1** | Κομψό όπλο που τρυπάει. |
+| Scimitar | Common | 25 gp | **1** | Κυρτή λεπίδα, για γρήγορα χτυπήματα. |
+| Battleaxe | Common | 10 gp | **1** | Παραδοσιακό τσεκούρι για ένα χέρι. |
+| Greataxe | Common | 30 gp | **1** | Βαρύ τσεκούρι για δύο χέρια. |
+| Warhammer | Common | 15 gp | **1** | Όπλο με βαριά κεφαλή, για να τσακίζει πανοπλίες. |
+| Maul | Common | 10 gp | **1** | Τεράστιο σφυρί για δύο χέρια. |
+| Morningstar | Common | 15 gp | **1** | Μεταλλικό όπλο με καρφιά. |
+| Glaive | Common | 20 gp | **1** | Μακρύ κοντάρι με κυρτή λεπίδα. |
+| Halberd | Common | 20 gp | **1** | Κοντάρι που συνδυάζει τσεκούρι και δόρυ. |
+| Pike | Common | 5 gp | **1** | Μακρύ όπλο για κάρφωμα. |
+| Spear | Common | 1 gp | **1** | Ευέλικτο όπλο, για μάχη σώμα με σώμα και για πέταγμα. |
+| Trident | Common | 5 gp | **1** | Όπλο με τρεις αιχμές. |
+| Light Crossbow | Common | 25 gp | **1** | Ένα κλασικό όπλο για μακριά. |
+| Heavy Crossbow | Common | 50 gp | **1** | Ισχυρή βαλλίστρα με μεγαλύτερη εμβέλεια. |
+| Hand Crossbow | Common | 75 gp | **1** | Μικρή βαλλίστρα για ένα χέρι. |
+| Silvered Longsword | Common | 115 gp | **1** | Longsword με επίστρωση από ασήμι. |
 
 ## Ειδικά όπλα και πυρομαχικά
 
 ![[crimson-anvil-special.jpg|Ειδικά όπλα και πυρομαχικά]]
 
-| Item | Rarity | Price | Qty | Description |
+| Item | Rarity | Τιμή | Qty | Περιγραφή |
 |---|---|---|:-:|---|
-| Silvered Dagger | Common | 102 gp | **1** | Silver-coated dagger. |
-| Silvered Battleaxe | Common | 110 gp | **1** | Silver-coated battleaxe. |
-| Silvered Greatsword | Common | 150 gp | **1** | Silver-coated greatsword. |
-| Adamantine Dagger | Uncommon | 500 gp | **1** | Made of exceptionally durable adamantine. |
-| Adamantine Longsword | Uncommon | 1,000 gp | **1** | Any hit against an object is automatically a critical hit. |
-| Adamantine Greataxe | Uncommon | 1,500 gp | **1** | An exceptionally durable weapon. |
-| Cold Iron Shortsword | Uncommon | 250 gp | **1** | Homebrew weapon traditionally used against fey creatures. |
-| Barbed Throwing Knives (5) | Common | 10 gp | **3** | Small throwing blades with serrated edges. |
-| Bola | Common | 5 gp | **2** | Entangles a creature's legs on a successful hit (homebrew DC 13 Dexterity save). |
-| Heavy Javelin | Common | 2 gp | **5** | Reinforced javelin designed for throwing. |
-| Spiked Gauntlet | Common | 15 gp | **2** | Metal gauntlet with integrated spikes (homebrew 1d4 piercing damage). |
+| Silvered Dagger | Common | 102 gp | **1** | Dagger με επίστρωση από ασήμι. |
+| Silvered Battleaxe | Common | 110 gp | **1** | Battleaxe με επίστρωση από ασήμι. |
+| Silvered Greatsword | Common | 150 gp | **1** | Greatsword με επίστρωση από ασήμι. |
+| Adamantine Dagger | Uncommon | 500 gp | **1** | Από adamantine, εξαιρετικά ανθεκτικό. |
+| Adamantine Longsword | Uncommon | 1,000 gp | **1** | Κάθε χτύπημα σε αντικείμενο είναι αυτόματα critical hit. |
+| Adamantine Greataxe | Uncommon | 1,500 gp | **1** | Ένα εξαιρετικά ανθεκτικό όπλο. |
+| Cold Iron Shortsword | Uncommon | 250 gp | **1** | Homebrew όπλο, που παραδοσιακά χρησιμοποιείται ενάντια σε πλάσματα fey. |
+| Barbed Throwing Knives (5) | Common | 10 gp | **3** | Μικρές λεπίδες για πέταγμα, με οδοντωτή κόψη. |
+| Bola | Common | 5 gp | **2** | Αν πετύχει, μπλέκει τα πόδια ενός πλάσματος (homebrew, DC 13 Dexterity save). |
+| Heavy Javelin | Common | 2 gp | **5** | Ενισχυμένο javelin, φτιαγμένο για πέταγμα. |
+| Spiked Gauntlet | Common | 15 gp | **2** | Μεταλλικό γάντι με ενσωματωμένα καρφιά (homebrew, 1d4 piercing damage). |
 
 ## Πανοπλίες και ασπίδες
 
 ![[crimson-anvil-armor.jpg|Πανοπλίες και ασπίδες]]
 
-| Item | Rarity | Price | Qty | Description |
+| Item | Rarity | Τιμή | Qty | Περιγραφή |
 |---|---|---|:-:|---|
 | Padded Armor | Common | 5 gp | **2** | AC 11 + Dex. |
 | Leather Armor | Common | 10 gp | **2** | AC 11 + Dex. |
@@ -76,73 +76,73 @@ aliases:
 | Chain Mail | Common | 75 gp | **2** | AC 16. |
 | Splint Armor | Common | 200 gp | **1** | AC 17. |
 | Plate Armor | Common | 1,500 gp | **1** | AC 18. |
-| Reinforced Shield | Common | 15 gp | **2** | Standard shield with reinforced edges. |
-| Tower Shield | Common | 75 gp | **1** | Large shield offering additional protection (homebrew: +3 AC, requires Strength 15, disadvantage on Dexterity checks and saves). |
+| Reinforced Shield | Common | 15 gp | **2** | Κανονική ασπίδα με ενισχυμένες άκρες. |
+| Tower Shield | Common | 75 gp | **1** | Μεγάλη ασπίδα με επιπλέον προστασία (homebrew: +3 AC, θέλει Strength 15, disadvantage σε Dexterity checks και saves). |
 
 ## Μαγικά όπλα
 
 ![[crimson-anvil-magic-weapons.jpg|Μαγικά όπλα]]
 
-| Item | Rarity | Price | Qty | Description |
+| Item | Rarity | Τιμή | Qty | Περιγραφή |
 |---|---|---|:-:|---|
-| Moon-Touched Sword | Common | 150 gp | **1** | Emits moonlight when drawn. |
-| Dagger +1 | Uncommon | 500 gp | **1** | +1 to attack and damage rolls. |
-| Longsword +1 | Uncommon | 1,000 gp | **1** | +1 to attack and damage rolls. |
-| Battleaxe +1 | Uncommon | 1,000 gp | **1** | +1 to attack and damage rolls. |
-| Warhammer +1 | Uncommon | 1,000 gp | **1** | +1 to attack and damage rolls. |
-| Greataxe +1 | Uncommon | 1,500 gp | **1** | +1 to attack and damage rolls. |
-| Javelin of Lightning | Uncommon | 800 gp | **1** | Transforms into a lightning bolt when thrown. |
-| Sword of Vengeance | Uncommon | 1,200 gp | **1** | Cursed sword that forces its wielder to pursue revenge. |
-| Flame Tongue (Longsword) | Rare | 8,000 gp | **1** | Deals an additional 2d6 fire damage when activated. |
-| Frost Brand (Longsword) | Very Rare | 15,000 gp | **1** | Deals additional cold damage and grants fire resistance. |
-| Sun Blade | Rare | 12,000 gp | **1** | Radiant energy sword particularly effective against undead. |
-| Vorpal Sword | Legendary | 50,000 gp | **1** | Legendary blade capable of severing an enemy's head under specific conditions. |
+| Moon-Touched Sword | Common | 150 gp | **1** | Βγάζει φεγγαρόφωτο όταν το τραβάτε από τη θήκη. |
+| Dagger +1 | Uncommon | 500 gp | **1** | +1 σε attack και damage rolls. |
+| Longsword +1 | Uncommon | 1,000 gp | **1** | +1 σε attack και damage rolls. |
+| Battleaxe +1 | Uncommon | 1,000 gp | **1** | +1 σε attack και damage rolls. |
+| Warhammer +1 | Uncommon | 1,000 gp | **1** | +1 σε attack και damage rolls. |
+| Greataxe +1 | Uncommon | 1,500 gp | **1** | +1 σε attack και damage rolls. |
+| Javelin of Lightning | Uncommon | 800 gp | **1** | Γίνεται κεραυνός όταν το πετάξετε. |
+| Sword of Vengeance | Uncommon | 1,200 gp | **1** | Καταραμένο σπαθί, που αναγκάζει όποιον το κρατάει να κυνηγάει την εκδίκηση. |
+| Flame Tongue (Longsword) | Rare | 8,000 gp | **1** | Όταν ενεργοποιηθεί, κάνει επιπλέον 2d6 fire damage. |
+| Frost Brand (Longsword) | Very Rare | 15,000 gp | **1** | Κάνει επιπλέον cold damage και δίνει fire resistance. |
+| Sun Blade | Rare | 12,000 gp | **1** | Σπαθί από radiant ενέργεια, ιδιαίτερα αποτελεσματικό ενάντια σε undead. |
+| Vorpal Sword | Legendary | 50,000 gp | **1** | Θρυλική λεπίδα, που κάτω από συγκεκριμένες συνθήκες μπορεί να κόψει το κεφάλι ενός εχθρού. |
 
 ## Μαγικές πανοπλίες και ασπίδες
 
 ![[crimson-anvil-magic-armor.jpg|Μαγικές πανοπλίες και ασπίδες]]
 
-| Item | Rarity | Price | Qty | Description |
+| Item | Rarity | Τιμή | Qty | Περιγραφή |
 |---|---|---|:-:|---|
-| Shield +1 | Uncommon | 1,000 gp | **1** | +1 AC in addition to the normal shield bonus. |
-| Mithral Chain Shirt | Uncommon | 1,200 gp | **1** | No disadvantage on Stealth checks and no Strength requirement. |
-| Mithral Breastplate | Uncommon | 2,000 gp | **1** | Lightweight breastplate without Stealth disadvantage. |
-| Adamantine Chain Mail | Uncommon | 2,500 gp | **1** | Critical hits against the wearer become normal hits. |
+| Shield +1 | Uncommon | 1,000 gp | **1** | +1 AC, πέρα από το κανονικό bonus της ασπίδας. |
+| Mithral Chain Shirt | Uncommon | 1,200 gp | **1** | Χωρίς disadvantage σε Stealth checks και χωρίς απαίτηση για Strength. |
+| Mithral Breastplate | Uncommon | 2,000 gp | **1** | Ελαφρύ breastplate, χωρίς disadvantage στο Stealth. |
+| Adamantine Chain Mail | Uncommon | 2,500 gp | **1** | Τα critical hits σε όποιον τη φοράει γίνονται κανονικά hits. |
 | Armor +1 (Chain Mail) | Rare | 5,000 gp | **1** | +1 AC. |
-| Shield of Missile Attraction | Rare | 3,500 gp | **1** | Draws ranged weapon attacks toward its bearer. |
-| Sentinel Shield | Uncommon | 1,500 gp | **1** | Advantage on Initiative and Perception checks. |
-| Armor of Resistance (Plate) | Rare | 10,000 gp | **1** | Resistance to one chosen damage type. |
+| Shield of Missile Attraction | Rare | 3,500 gp | **1** | Τραβάει τις επιθέσεις με ranged όπλα πάνω σε όποιον την κρατάει. |
+| Sentinel Shield | Uncommon | 1,500 gp | **1** | Advantage σε Initiative και Perception checks. |
+| Armor of Resistance (Plate) | Rare | 10,000 gp | **1** | Resistance σε ένα είδος damage που διαλέγετε. |
 | Armor +2 (Breastplate) | Very Rare | 20,000 gp | **1** | +2 AC. |
-| Shield +3 | Very Rare | 25,000 gp | **1** | +3 AC in addition to the normal shield bonus. |
+| Shield +3 | Very Rare | 25,000 gp | **1** | +3 AC, πέρα από το κανονικό bonus της ασπίδας. |
 
 ## Εφόδια για τη μάχη
 
-| Item | Rarity | Price | Qty | Description |
+| Item | Rarity | Τιμή | Qty | Περιγραφή |
 |---|---|---|:-:|---|
-| Manacles | Common | 2 gp | **5** | Restraining metal cuffs. |
-| Caltrops (20) | Common | 1 gp | **5** | Scatter on the ground to hinder movement. |
-| Hunting Trap | Common | 5 gp | **3** | Steel trap for catching creatures. |
-| Ball Bearings (1,000) | Common | 1 gp | **5** | Can make a surface slippery. |
-| Whetstone | Common | 1 cp | **10** | Used to maintain blades. |
-| Weapon Maintenance Kit | Common | 5 gp | **4** | Oil, cloth and tools for maintaining weapons. |
-| Grappling Hook | Common | 2 gp | **3** | Iron hook for climbing. |
-| Steel Helmet | Common | 5 gp | **3** | Provides basic head protection (no mechanical AC bonus). |
-| Combat Gloves | Common | 5 gp | **3** | Reinforced gloves for protecting the hands. |
-| Potion of Healing | Common | 50 gp | **5** | Restores 2d4 + 2 HP. |
-| Potion of Greater Healing | Uncommon | 200 gp | **2** | Restores 4d4 + 4 HP. |
-| Oil of Sharpness | Very Rare | 10,000 gp | **1** | Gives a weapon +3 to attack and damage rolls for 1 hour. |
+| Manacles | Common | 2 gp | **5** | Μεταλλικές χειροπέδες. |
+| Caltrops (20) | Common | 1 gp | **5** | Τα σκορπάτε στο έδαφος, για να δυσκολέψετε την κίνηση. |
+| Hunting Trap | Common | 5 gp | **3** | Ατσάλινη παγίδα για να πιάνετε πλάσματα. |
+| Ball Bearings (1,000) | Common | 1 gp | **5** | Μπορούν να κάνουν μια επιφάνεια να γλιστράει. |
+| Whetstone | Common | 1 cp | **10** | Για τη συντήρηση των λεπίδων. |
+| Weapon Maintenance Kit | Common | 5 gp | **4** | Λάδι, πανί και εργαλεία για τη συντήρηση των όπλων. |
+| Grappling Hook | Common | 2 gp | **3** | Σιδερένιος γάντζος για σκαρφάλωμα. |
+| Steel Helmet | Common | 5 gp | **3** | Βασική προστασία για το κεφάλι (χωρίς bonus στο AC). |
+| Combat Gloves | Common | 5 gp | **3** | Ενισχυμένα γάντια που προστατεύουν τα χέρια. |
+| Potion of Healing | Common | 50 gp | **5** | Δίνει πίσω 2d4 + 2 HP. |
+| Potion of Greater Healing | Uncommon | 200 gp | **2** | Δίνει πίσω 4d4 + 4 HP. |
+| Oil of Sharpness | Very Rare | 10,000 gp | **1** | Δίνει σε ένα όπλο +3 σε attack και damage rolls για 1 ώρα. |
 
 ## Υπηρεσίες
 
 Ο Durgan κάνει και αυτές τις δουλειές:
 
 
-| Service | Price | Description |
+| Υπηρεσία | Τιμή | Περιγραφή |
 |---|---|---|
-| Weapon repair | 2–20 gp | Repairs damaged mundane weapons. |
-| Armor repair | 5–50 gp | Repairs damaged armor. |
-| Silvering a weapon | 100 gp | Applies silver coating to a weapon. |
-| Custom weapon engraving | 10 gp | Adds a personal symbol or inscription. |
-| Custom weapon crafting | 50–500 gp | Crafts a weapon to the customer's specifications. |
-| Armor fitting | 10 gp | Adjusts armor to fit its wearer. |
-| Weapon sharpening | 1 gp | Routine maintenance. |
+| Επισκευή όπλου | 2–20 gp | Επισκευή χαλασμένων όπλων που δεν είναι μαγικά. |
+| Επισκευή πανοπλίας | 5–50 gp | Επισκευή χαλασμένης πανοπλίας. |
+| Επαργύρωση όπλου | 100 gp | Επίστρωση από ασήμι σε ένα όπλο. |
+| Χάραξη σε όπλο | 10 gp | Ένα προσωπικό σύμβολο ή μια επιγραφή. |
+| Όπλο κατά παραγγελία | 50–500 gp | Φτιάχνει ένα όπλο όπως το θέλει ο πελάτης. |
+| Προσαρμογή πανοπλίας | 10 gp | Προσαρμόζει την πανοπλία σε όποιον τη φοράει. |
+| Ακόνισμα όπλου | 1 gp | Απλή συντήρηση. |

@@ -2,6 +2,9 @@
 // picks one rumour from the lists that follow it on the same page, and shows the heading
 // it sits under. The rumours stay in the markdown, so the page itself is the only source.
 
+// The English site is built from the same script: pick the text by the page's language.
+const say = (el: string, en: string) => (document.documentElement.lang === "en" ? en : el)
+
 type Rumour = { text: string; where: string }
 
 function collect(root: HTMLElement): Rumour[] {
@@ -35,7 +38,7 @@ function setupRumours() {
     const btn = document.createElement("button")
     btn.type = "button"
     btn.className = "etor-forge-btn"
-    btn.textContent = "🎲 Άκου μια φήμη"
+    btn.textContent = say("🎲 Άκου μια φήμη", "🎲 Hear a rumour")
     const card = document.createElement("div")
     card.className = "etor-rumour-card"
     card.hidden = true
@@ -53,7 +56,7 @@ function setupRumours() {
       where.textContent = pool[i].where
       text.textContent = pool[i].text
       card.hidden = false
-      btn.textContent = "🎲 Άλλη μία"
+      btn.textContent = say("🎲 Άλλη μία", "🎲 Another one")
       card.classList.remove("etor-rumour-in")
       void card.offsetWidth
       card.classList.add("etor-rumour-in")
