@@ -5,7 +5,10 @@ description: Former member of the Honor Guard. Student of the Monastery of the E
 
 <p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>0</b></a></p>
 
-![[pc-zodos.jpg|Zodos]]
+<div class="etor-forms">
+<figure><img src="pc-zodos.jpg" alt="Zodos"><figcaption>Zodos</figcaption></figure>
+<figure><img src="pc-zodos-human.jpg" alt="Zodos in his human form"><figcaption>Human form</figcaption></figure>
+</div>
 
 **Player:** Alex
 **Party:** [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]]

@@ -1130,3 +1130,37 @@ a.etor-lang:hover > span:not(.on),
 a.etor-lang:focus-visible > span:not(.on) {
   color: var(--secondary);
 }
+
+// Two portraits of the same character next to each other (Zodos and his human form).
+.etor-forms {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.etor-forms figure {
+  margin: 0;
+}
+article .etor-forms img {
+  width: 100%;
+  height: min(30rem, 60vh);
+  max-height: none;
+  margin: 0;
+  object-fit: cover;
+  object-position: center top;
+}
+.etor-forms figcaption {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--soft-text);
+}
+@media (max-width: 800px) {
+  .etor-forms {
+    gap: 0.6rem;
+  }
+  article .etor-forms img {
+    height: auto;
+    aspect-ratio: 3 / 4;
+  }
+}

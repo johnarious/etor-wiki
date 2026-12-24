@@ -22,7 +22,7 @@ aliases:
 | [[Daven Vigil\|Daven Vigil «το Κυνηγόσκυλο»]] | 1 | Αντώνης | Κυνηγός μάγων του Τάγματος του Άγρυπνου Ματιού. |
 | [[Nuri]] | 2 | Βασίλης Τσι. | Ένα παιδί από τη Zyrraketh που ακούει φωνές. |
 | [[Severin\|Sehrevin]] | 2 | Αλέξ | Drow elf, arcane trickster, από τη Cult of the Dragon. |
-| [[Valu]] | 2 | Βασίλης Αλ. | Γέρος γιατρός της Everhope. |
+| [[Valu]] | 2 | Βασίλης Αλ. | Γέρος goliath, γιατρός της Everhope και cleric του Loki. |
 | [[Zodos]] | 0 | Αλέξ | Πρώην φύλακας της Honor Guard. Ψάχνει τον μέντορά του, τον Moleth, και το artifact που χάθηκε μαζί του. |
 
 ## Personal quests

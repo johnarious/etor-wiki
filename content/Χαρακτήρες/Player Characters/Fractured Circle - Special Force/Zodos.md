@@ -5,7 +5,10 @@ description: Πρώην μέλος της Honor Guard. Μαθητής του Mon
 
 <p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>0</b></a></p>
 
-![[pc-zodos.jpg|Zodos]]
+<div class="etor-forms">
+<figure><img src="pc-zodos.jpg" alt="Zodos"><figcaption>Zodos</figcaption></figure>
+<figure><img src="pc-zodos-human.jpg" alt="Ο Zodos με ανθρώπινη μορφή"><figcaption>Human form</figcaption></figure>
+</div>
 
 **Παίκτης:** Αλέξ
 **Party:** [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]]

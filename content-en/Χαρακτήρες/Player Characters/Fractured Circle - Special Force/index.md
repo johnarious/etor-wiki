@@ -22,7 +22,7 @@ The second column shows each character's [[Plot Points]]. We update them after e
 | [[Daven Vigil\|Daven Vigil “the Bloodhound”]] | 1 | Antonis | A mage hunter of the Order of the Watchful Eye. |
 | [[Nuri]] | 2 | Vasilis Tsi. | A child from Zyrraketh who hears voices. |
 | [[Severin\|Sehrevin]] | 2 | Alex | Drow elf, arcane trickster, from the Cult of the Dragon. |
-| [[Valu]] | 2 | Vasilis Al. | An old doctor from Everhope. |
+| [[Valu]] | 2 | Vasilis Al. | An old goliath, a doctor of Everhope and a cleric of Loki. |
 | [[Zodos]] | 0 | Alex | A former guard of the Honor Guard. Searching for his mentor, Moleth, and for the artifact that vanished with him. |
 
 ## Personal quests

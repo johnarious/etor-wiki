@@ -15,12 +15,19 @@ type Race = {
   height: [number, number]
   weight: [number, number]
   note?: string
+  group: string
+  lore?: string
 }
+// Races come in groups. odds: how often one comes up at random; explain: the text of the group
+// also goes on the character (where the Awakened and the elemental races come from); home: the
+// only world they come from at random, unless an origin names the race.
+type RaceGroup = { id: string; name: string; text: string; odds: number; explain?: boolean; home?: string }
 type Origin = { id: string; name: string; world: string; text: string; races: string[]; hooks: string[]; keepsakes?: string[] }
 type ClassInfo = { seeds: string[]; mentors: string[]; combat: string[]; famous: string[] }
 type Question = { cat: string; q: string; hint?: string }
 type Job = { job: string; why: string[] }
 type ForgeData = {
+  raceGroups: RaceGroup[]
   races: Record<string, Race>
   origins: Origin[]
   classes: Record<string, ClassInfo>
@@ -94,6 +101,7 @@ function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: 
 const FIELDS: { key: string; label: string }[] = [
   { key: "name", label: say("Όνομα", "Name") },
   { key: "origin", label: say("Καταγωγή", "Origin") },
+  { key: "lore", label: say("Το race στον κόσμο", "The race in the world") },
   { key: "looks", label: say("Εμφάνιση", "Looks") },
   { key: "personality", label: say("Προσωπικότητα", "Personality") },
   { key: "alignment", label: "Alignment" },
@@ -111,6 +119,28 @@ const FIELDS: { key: string; label: string }[] = [
   { key: "questions", label: say("Ερωτήσεις για να το σκεφτείς", "Questions to think about") },
 ]
 
+const groupOf = (d: ForgeData, race: string) => d.raceGroups.find((g) => g.id === d.races[race].group)
+
+// What the world says about a race; empty for the well-known ones.
+function raceLore(d: ForgeData, race: string): string {
+  const group = groupOf(d, race)
+  return [d.races[race].lore, group?.explain ? group.text : ""].filter(Boolean).join(" ")
+}
+
+// Whether a race can come from an origin, when the player leaves it to chance.
+function livesIn(d: ForgeData, o: Origin, race: string): boolean {
+  const home = groupOf(d, race)?.home
+  return o.races.includes(race) || (o.races.includes("*") && (!home || home === o.world))
+}
+
+// At random, the rare races come up less often than the well-known ones.
+function randomRace(d: ForgeData, among: string[]): string {
+  const odds = among.map((race) => groupOf(d, race)?.odds ?? 1)
+  let left = Math.random() * odds.reduce((a, b) => a + b, 0)
+  for (let i = 0; i < among.length; i++) if ((left -= odds[i]) < 0) return among[i]
+  return among[among.length - 1]
+}
+
 function roll(d: ForgeData, c: Char, key: string): string {
   return gx(rollRaw(d, c, key), c.gender)
 }
@@ -125,6 +155,8 @@ function rollRaw(d: ForgeData, c: Char, key: string): string {
     }
     case "origin":
       return `${c.origin.name} (${c.origin.world}). ${c.origin.text}`
+    case "lore":
+      return raceLore(d, c.race)
     case "looks": {
       const h = between(race.height[0], race.height[1])
       const w = between(race.weight[0], race.weight[1])
@@ -173,13 +205,17 @@ function rollRaw(d: ForgeData, c: Char, key: string): string {
 }
 
 function newChar(d: ForgeData, opts: { race: string; cls: string; origin: string; gender: string }): Char {
-  const race = opts.race || pick(Object.keys(d.races))
+  const chosen = d.origins.find((o) => o.id === opts.origin)
+  const locals = Object.keys(d.races).filter((name) => !chosen || livesIn(d, chosen, name))
+  const race = opts.race || randomRace(d, locals)
   const cls = opts.cls || pick(Object.keys(d.classes))
   const gender: Gender = opts.gender === "m" || opts.gender === "f" ? opts.gender : pick(["m", "f"] as Gender[])
-  let origin = d.origins.find((o) => o.id === opts.origin)
+  let origin = chosen
   if (!origin) {
-    const fits = d.origins.filter((o) => o.races.includes("*") || o.races.includes(race))
-    origin = pick(fits.length ? fits : d.origins)
+    const fits = d.origins.filter((o) => livesIn(d, o, race))
+    // A less common race comes from its own homeland half of the time.
+    const homes = d.races[race].group === "common" ? [] : fits.filter((o) => o.races.includes(race))
+    origin = homes.length && Math.random() < 0.5 ? pick(homes) : pick(fits.length ? fits : d.origins)
   }
   const c: Char = { race, gender, cls, origin, values: {} }
   for (const f of FIELDS) c.values[f.key] = roll(d, c, f.key)
@@ -188,7 +224,7 @@ function newChar(d: ForgeData, opts: { race: string; cls: string; origin: string
 
 function charText(d: ForgeData, c: Char): string {
   const lines = [`${c.values.name}: ${c.race} ${c.cls}, ${d.genders[c.gender]}`]
-  for (const f of FIELDS) if (f.key !== "name") lines.push(`${f.label}: ${c.values[f.key]}`)
+  for (const f of FIELDS) if (f.key !== "name" && c.values[f.key]) lines.push(`${f.label}: ${c.values[f.key]}`)
   return lines.join("\n")
 }
 
@@ -206,6 +242,19 @@ function select(label: string, name: string, options: [string, string][]): HTMLL
   return wrap
 }
 
+// The races, in the groups of the data.
+function raceSelect(d: ForgeData): HTMLLabelElement {
+  const wrap = select("Race", "race", [["", say("Τυχαία", "Random")]])
+  const s = wrap.querySelector("select")!
+  for (const g of d.raceGroups) {
+    const group = el("optgroup")
+    group.label = g.name
+    for (const [name, r] of Object.entries(d.races)) if (r.group === g.id) group.append(el("option", undefined, name))
+    s.append(group)
+  }
+  return wrap
+}
+
 function renderResult(box: HTMLElement, d: ForgeData, c: Char) {
   box.replaceChildren()
   const head = el("div", "etor-forge-head")
@@ -215,7 +264,7 @@ function renderResult(box: HTMLElement, d: ForgeData, c: Char) {
 
   const dl = el("dl", "etor-forge-list")
   for (const f of FIELDS) {
-    if (f.key === "name") continue
+    if (f.key === "name" || !c.values[f.key]) continue
     const row = el("div", "etor-forge-row")
     const dt = el("dt")
     dt.append(el("span", undefined, f.label))
@@ -228,7 +277,7 @@ function renderResult(box: HTMLElement, d: ForgeData, c: Char) {
       dd.textContent = c.values[f.key]
       if (f.key === "name") head.querySelector(".etor-forge-name")!.textContent = c.values.name
     })
-    dt.append(again)
+    if (f.key !== "lore") dt.append(again)
     const dd = el("dd", undefined, c.values[f.key])
     row.append(dt, dd)
     dl.append(row)
@@ -272,6 +321,29 @@ function renderLibrary(root: HTMLElement, d: ForgeData) {
             for (const h of o.hooks) ul.append(el("li", undefined, gx(h, "m")))
             card.append(ul)
           }
+          wrap.append(card)
+        }
+        return wrap
+      },
+    ],
+    [
+      "Races",
+      () => {
+        const wrap = el("div")
+        for (const g of d.raceGroups) {
+          const card = el("div", "etor-forge-lib-item")
+          card.append(el("h4", undefined, g.name), el("p", undefined, g.text))
+          const races = Object.entries(d.races).filter(([, r]) => r.group === g.id)
+          const known = races.filter(([, r]) => !r.lore).map(([name]) => name)
+          if (known.length) card.append(el("p", undefined, known.join(" · ")))
+          const ul = el("ul")
+          for (const [name, r] of races) {
+            if (!r.lore) continue
+            const li = el("li")
+            li.append(el("strong", undefined, name + ". "), r.lore)
+            ul.append(li)
+          }
+          if (ul.childElementCount) card.append(ul)
           wrap.append(card)
         }
         return wrap
@@ -353,7 +425,7 @@ async function setupForge() {
     }
     root.replaceChildren()
     const form = el("div", "etor-forge-controls")
-    const raceSel = select("Race", "race", [["", say("Τυχαία", "Random")], ...Object.keys(d.races).map((r) => [r, r] as [string, string])])
+    const raceSel = raceSelect(d)
     const clsSel = select("Class", "cls", [["", say("Τυχαία", "Random")], ...Object.keys(d.classes).map((c) => [c, c] as [string, string])])
     const originSel = select(say("Καταγωγή", "Origin"), "origin", [["", say("Τυχαία", "Random")], ...d.origins.map((o) => [o.id, `${o.name} (${o.world})`] as [string, string])])
     const genderSel = select(say("Φύλο", "Gender"), "gender", [["", say("Τυχαίο", "Random")], ["m", d.genders.m], ["f", d.genders.f]])
