@@ -14,7 +14,7 @@ A word you will see often: **Kaer** is the name for the shelters of Zyrraketh's 
 
 **How it works:** pick a race, a class and an origin, or leave them to chance, and press **Forge**. The ↻ next to each field brings a new idea for that field only. **Copy** copies the whole character, so you can paste it into your notes.
 
-The **Races** tab, further down, says where each race comes from: which ones are Awakened, which came from the elemental planes and which are subraces.
+The **Races** tab, further down, says where each race comes from: which ones are Awakened, which came from the elemental planes and which are subraces. For those that came from other worlds, it also says how they reached Etor. They cannot come from Zyrraketh.
 
 These are ideas, not rules. Keep what you like, change the rest, and settle the backstory together with the DM.
 

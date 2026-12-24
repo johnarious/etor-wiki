@@ -17,16 +17,18 @@ type Race = {
   note?: string
   group: string
   lore?: string
+  arrival?: string // only races from other worlds: how they reached Etor
 }
 // Races come in groups. odds: how often one comes up at random; explain: the text of the group
 // also goes on the character (where the Awakened and the elemental races come from); home: the
 // only world they come from at random, unless an origin names the race.
 type RaceGroup = { id: string; name: string; text: string; odds: number; explain?: boolean; home?: string }
-type Origin = { id: string; name: string; world: string; text: string; races: string[]; hooks: string[]; keepsakes?: string[] }
+type Origin = { id: string; name: string; world: string; text: string; races: string[]; hooks: string[]; keepsakes?: string[]; strict?: boolean }
 type ClassInfo = { seeds: string[]; mentors: string[]; combat: string[]; famous: string[] }
 type Question = { cat: string; q: string; hint?: string }
 type Job = { job: string; why: string[] }
 type ForgeData = {
+  oldWorld: Record<string, number[]> // positions of the texts that only fit someone from Zyrraketh
   raceGroups: RaceGroup[]
   races: Record<string, Race>
   origins: Origin[]
@@ -102,6 +104,7 @@ const FIELDS: { key: string; label: string }[] = [
   { key: "name", label: say("Όνομα", "Name") },
   { key: "origin", label: say("Καταγωγή", "Origin") },
   { key: "lore", label: say("Το race στον κόσμο", "The race in the world") },
+  { key: "arrival", label: say("Πώς έφτασαν στην Etor", "How they reached Etor") },
   { key: "looks", label: say("Εμφάνιση", "Looks") },
   { key: "personality", label: say("Προσωπικότητα", "Personality") },
   { key: "alignment", label: "Alignment" },
@@ -127,8 +130,21 @@ function raceLore(d: ForgeData, race: string): string {
   return [d.races[race].lore, group?.explain ? group.text : ""].filter(Boolean).join(" ")
 }
 
+// Races from other worlds never come from Zyrraketh, and a strict origin is only for its own races.
+function canBeFrom(d: ForgeData, o: Origin, race: string): boolean {
+  if (o.strict) return o.races.includes(race)
+  return !(d.races[race].arrival && o.world === "Zyrraketh")
+}
+
+// The texts of a list that fit where the character comes from.
+function fitting<T>(d: ForgeData, c: Char, key: string, list: T[]): T[] {
+  const skip = c.origin.world === "Zyrraketh" ? [] : d.oldWorld[key] || []
+  return list.filter((_, i) => !skip.includes(i))
+}
+
 // Whether a race can come from an origin, when the player leaves it to chance.
 function livesIn(d: ForgeData, o: Origin, race: string): boolean {
+  if (!canBeFrom(d, o, race)) return false
   const home = groupOf(d, race)?.home
   return o.races.includes(race) || (o.races.includes("*") && (!home || home === o.world))
 }
@@ -157,11 +173,13 @@ function rollRaw(d: ForgeData, c: Char, key: string): string {
       return `${c.origin.name} (${c.origin.world}). ${c.origin.text}`
     case "lore":
       return raceLore(d, c.race)
+    case "arrival":
+      return race.arrival || ""
     case "looks": {
       const h = between(race.height[0], race.height[1])
       const w = between(race.weight[0], race.weight[1])
       const size = say(`Ύψος ${h} εκ., βάρος ${w} κιλά`, `Height ${h} cm, weight ${w} kg`)
-      return `${pick(race.skin)}. ${size}. ${pick(d.features)}.`
+      return `${pick(race.skin)}. ${size}. ${pick(fitting(d, c, "features", d.features))}.`
     }
     case "personality": {
       const [a, b] = pickSome(d.traits, 2)
@@ -170,23 +188,24 @@ function rollRaw(d: ForgeData, c: Char, key: string): string {
     case "alignment":
       return pick(d.alignments)
     case "heart":
-      return pick(d.orientation)
+      return pick(fitting(d, c, "orientation", d.orientation))
     case "speech":
-      return say("«", "“") + pick(d.speech) + say("»", "”")
+      return say("«", "“") + pick(fitting(d, c, "speech", d.speech)) + say("»", "”")
     case "job": {
-      const j = pick(d.jobs)
-      return `${j.job}. ${say("Γιατί", "Why")}: ${pick(j.why)}`
+      const j = pick(fitting(d, c, "jobs", d.jobs))
+      const why = pick(fitting(d, c, `jobs.${d.jobs.indexOf(j)}.why`, j.why))
+      return `${j.job}. ${say("Γιατί", "Why")}: ${why}`
     }
     case "skills":
       return pickSome(d.skills, 3).join(" · ")
     case "seed":
-      return pick(cls.seeds)
+      return pick(fitting(d, c, `seeds.${c.cls}`, cls.seeds))
     case "mentor":
-      return pick(cls.mentors)
+      return pick(fitting(d, c, `mentors.${c.cls}`, cls.mentors))
     case "combat":
       return pick(cls.combat)
     case "secret":
-      return pick(d.secrets)
+      return pick(fitting(d, c, "secrets", d.secrets))
     case "hook":
       return pick(c.origin.hooks.concat(d.hooks))
     case "carry": {
@@ -196,10 +215,12 @@ function rollRaw(d: ForgeData, c: Char, key: string): string {
     }
     case "famous":
       return pick(cls.famous)
-    case "questions":
+    case "questions": {
+      const hinted = fitting(d, c, "hints", d.questions)
       return pickSome(d.questions, 3)
-        .map((q) => `${q.cat}: ${q.q}${q.hint ? ` (${q.hint})` : ""}`)
+        .map((q) => `${q.cat}: ${q.q}${q.hint && hinted.includes(q) ? ` (${q.hint})` : ""}`)
         .join("\n")
+    }
   }
   return ""
 }
@@ -277,7 +298,7 @@ function renderResult(box: HTMLElement, d: ForgeData, c: Char) {
       dd.textContent = c.values[f.key]
       if (f.key === "name") head.querySelector(".etor-forge-name")!.textContent = c.values.name
     })
-    if (f.key !== "lore") dt.append(again)
+    if (f.key !== "lore" && f.key !== "arrival") dt.append(again)
     const dd = el("dd", undefined, c.values[f.key])
     row.append(dt, dd)
     dl.append(row)
@@ -341,6 +362,7 @@ function renderLibrary(root: HTMLElement, d: ForgeData) {
             if (!r.lore) continue
             const li = el("li")
             li.append(el("strong", undefined, name + ". "), r.lore)
+            if (r.arrival) li.append(el("span", "etor-forge-arrival", r.arrival))
             ul.append(li)
           }
           if (ul.childElementCount) card.append(ul)
@@ -438,6 +460,16 @@ async function setupForge() {
       const c = newChar(d, { race: value(raceSel), cls: value(clsSel), origin: value(originSel), gender: value(genderSel) })
       renderResult(result, d, c)
     }
+    // The race decides which homelands are open; one that no longer fits goes back to random.
+    raceSel.addEventListener("change", () => {
+      const origins = originSel.querySelector("select")!
+      const race = value(raceSel)
+      for (const option of Array.from(origins.options)) {
+        const o = d.origins.find((x) => x.id === option.value)
+        option.disabled = !!o && !!race && !canBeFrom(d, o, race)
+      }
+      if (origins.selectedOptions[0]?.disabled) origins.value = ""
+    })
     go.addEventListener("click", forge)
     root.append(form, result)
     forge()
