@@ -12,7 +12,7 @@ aliases:
 
 Τα γεγονότα που διαμόρφωσαν τον κόσμο, με τη σειρά που έγιναν. Κάτω από κάθε γεγονός θα βρείτε links για να διαβάσετε περισσότερα.
 
-Για τις μικρότερες ιστορίες υπάρχουν ξεχωριστά [[Timelines]]: [[Obelisks of Mystra Timeline|Obelisks of Mystra]], [[Doomvault Timeline|Doomvault]] και [[Ashardalon Timeline|Ashardalon]].
+Για τις μικρότερες ιστορίες υπάρχουν τα [[Arc Timelines]]: [[Ashardalon Timeline|Ashardalon]], [[Obelisks of Mystra Timeline|Obelisks of Mystra]] και [[Doomvault Timeline|Doomvault]].
 
 Τα χρόνια **WL** (Weatherlight Landing) μετράνε από την πτώση του Weatherlight, που είναι το έτος μηδέν. Τα χρόνια **AE** (After Exile) είναι το ημερολόγιο του κόσμου που χάσατε.
 

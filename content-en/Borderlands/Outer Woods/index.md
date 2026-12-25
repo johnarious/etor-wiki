@@ -42,7 +42,6 @@ The Outer Woods stretch north of [[Black Keep]], as far as the [[Caves of Chaos]
 Some hexes have two codes, e.g. O3 (H15). They are the same place.
 
 <div class="etor-cards">
-<a class="etor-card" href="Borderlands/Outer Woods/Kingdoms/index" data-no-popover="true"><img src="black-keep-map.jpg" alt=""><span class="etor-card-label">Kingdoms<span class="etor-card-text">Kingdom of Black Keep.</span></span></a>
 <a class="etor-card" href="Borderlands/Outer Woods/Dungeons/index" data-no-popover="true"><img src="doomvault-map.webp" alt=""><span class="etor-card-label">Dungeons<span class="etor-card-text">The Doomvault and others.</span></span></a>
 </div>
 

@@ -1,6 +1,6 @@
 ---
 title: "Borderlands (Maps and Areas)"
-description: The zone where the wilderness begins, at the edge of Etor. Maps, hexes, kingdoms and places.
+description: The zone where the wilderness begins, at the edge of Etor. Maps, hexes and places.
 aliases:
   - Borderlands
   - "Borderlands/Lost Lands"
@@ -21,20 +21,18 @@ The otherworlders named the zone where the wilderness begins the Borderlands. He
 <a class="etor-card" href="Borderlands/Other/index" data-no-popover="true"><img src="shadow-market.jpg" alt=""><span class="etor-card-label">Other Areas<span class="etor-card-text">The Shadow Market.</span></span></a>
 </div>
 
-Each hex on the maps is 24 miles (39 km). Click a hex to see what is there.
+Each hex on the maps is 24 miles (39 km). Click a hex to see what is there. For Black Keep, Everhope and the Caves of Chaos, see the [[Kingdoms]].
 
 ## Outer Woods
 
-The forests, the hills and the swamps between Black Keep and the Caves of Chaos. **[[Borderlands/Outer Woods/index|The map]]**
+The forests, the hills and the swamps between [[Black Keep]] and the [[Caves of Chaos]]. **[[Borderlands/Outer Woods/index|The map]]**
 
-- **[[Borderlands/Outer Woods/Kingdoms/index|Kingdoms]]**: the [[Black Keep|Kingdom of Black Keep]], the first home of the otherworlders.
 - **[[Borderlands/Outer Woods/Dungeons/index|Dungeons]]**: the [[Doomvault]], [[H3|The Sunless Citadel]], [[H4|Ember Forge]], [[H7|Whispering Cairn]] and others.
 
 ## Stolen Lands
 
-The land around Revenguard, as far as [[Breakwater]] and the [[Titanwilds]]. **[[Borderlands/Stolen Lands/index|The map]]**
+The land around [[Revenguard]], as far as [[Breakwater]] and the [[Titanwilds]]. **[[Borderlands/Stolen Lands/index|The map]]**
 
-- **[[Borderlands/Stolen Lands/Kingdoms/index|Kingdoms]]**: the [[Everhope|Kingdom of Everhope]], the newer kingdom, with [[Revenguard]] as its capital.
 - **[[Borderlands/Stolen Lands/Dungeons/index|Dungeons]]**: the [[E10|Temple of Nethys]].
 
 ## Other Areas

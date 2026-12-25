@@ -13,11 +13,12 @@ Welcome to the Borderlands. This is where everything your heroes know about Etor
 Every coloured name is a link. Click it, or hover over it for a quick look.
 
 <div class="etor-cards">
-<a class="etor-card" href="Major Events Timeline" data-no-popover="true"><img src="sec-player-characters.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Major Events Timeline<span class="etor-card-text">The story so far. Start here.</span></span></a>
+<a class="etor-card etor-card-wide" href="Major Events Timeline" data-no-popover="true"><img src="sec-player-characters.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Major Events Timeline<span class="etor-card-text">The story so far. Start here.</span></span></a>
+<a class="etor-card" href="Borderlands/index" data-no-popover="true"><img src="sec-borderlands.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Borderlands<span class="etor-card-text">Maps and places.</span></span></a>
+<a class="etor-card" href="Kingdoms/index" data-no-popover="true"><img src="revenguard.jpg" alt=""><span class="etor-card-label">Kingdoms<span class="etor-card-text">Black Keep, Everhope and the Caves of Chaos.</span></span></a>
 <a class="etor-card" href="Φήμες/index" data-no-popover="true"><img src="sec-rumours.jpg" alt=""><span class="etor-card-label">Rumours<span class="etor-card-text">What people whisper in the Borderlands.</span></span></a>
 <a class="etor-card" href="Φατρίες/index" data-no-popover="true"><img src="sec-factions.jpg" alt=""><span class="etor-card-label">Factions<span class="etor-card-text">The powers at play, region by region.</span></span></a>
 <a class="etor-card" href="Χαρακτήρες/index" data-no-popover="true"><img src="sec-characters.jpg" alt=""><span class="etor-card-label">Characters<span class="etor-card-text">NPCs and heroes.</span></span></a>
-<a class="etor-card" href="Borderlands/index" data-no-popover="true"><img src="sec-borderlands.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Borderlands<span class="etor-card-text">Maps and places.</span></span></a>
 <a class="etor-card" href="Session Recaps/index" data-no-popover="true"><img src="sec-session-recaps.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Session Recaps<span class="etor-card-text">What happened in each session.</span></span></a>
 <a class="etor-card etor-card-wide" href="Character Forge/index" data-no-popover="true"><img src="sec-forge.jpg" alt="" style="--pos: center 18%"><span class="etor-card-label">Character Forge<span class="etor-card-text">Making a new character? Take ideas from the world.</span></span></a>
 </div>
@@ -26,7 +27,7 @@ Every coloured name is a link. Click it, or hover over it for a quick look.
 
 **[[Major Events Timeline]]**: the story so far. A [[Major Events Timeline#Timeline|timeline]] of all the great events, how your world was lost, how Etor was found again, and how you reached its edge.
 
-**[[Timelines]]**: the smaller timelines, one for each story: [[Obelisks of Mystra Timeline|Obelisks of Mystra]], [[Doomvault Timeline|Doomvault]] and [[Ashardalon Timeline|Ashardalon]].
+**[[Arc Timelines]]**: the smaller timelines, one for each story: [[Ashardalon Timeline|Ashardalon]], [[Obelisks of Mystra Timeline|Obelisks of Mystra]] and [[Doomvault Timeline|Doomvault]].
 
 ## The world at a glance
 
@@ -35,7 +36,7 @@ Every coloured name is a link. Click it, or hover over it for a quick look.
 - **Otherworlders.** What the locals call those who came from your lost world, ever since the day the Weatherlight fell. Six years have passed since then.
 - **[[Borderlands/index|Lost Lands]].** The edge of Etor, where the Weatherlight fell. The otherworlders call the zone where the wilderness begins the Borderlands.
 - **[[Borderlands/index|Maps of the Borderlands]].** The [[Borderlands/Outer Woods/index|Outer Woods]] and the [[Borderlands/Stolen Lands/index|Stolen Lands]], hex by hex. Click a hex to see what is there.
-- **The two kingdoms.** The [[Black Keep|Kingdom of Black Keep]] and the [[Everhope|Kingdom of Everhope]]. The capital of Everhope is [[Revenguard]].
+- **[[Kingdoms|The two kingdoms]].** The [[Black Keep|Kingdom of Black Keep]] and the [[Everhope|Kingdom of Everhope]]. The capital of Everhope is [[Revenguard]].
 
 ## Whispers of the Borderlands
 

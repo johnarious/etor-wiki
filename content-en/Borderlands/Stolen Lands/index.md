@@ -35,7 +35,6 @@ The Stolen Lands are the land around [[Revenguard]], which belongs to the [[Ever
 The hexes at the bottom of the map (O1–O11 and H21) are the same as the hexes of the [[Borderlands/Outer Woods/index|Outer Woods]].
 
 <div class="etor-cards">
-<a class="etor-card" href="Borderlands/Stolen Lands/Kingdoms/index" data-no-popover="true"><img src="sec-everhope.jpg" alt=""><span class="etor-card-label">Kingdoms<span class="etor-card-text">Kingdom of Everhope.</span></span></a>
 <a class="etor-card" href="Borderlands/Stolen Lands/Dungeons/index" data-no-popover="true"><img src="e10-temple-of-nethys.jpg" alt=""><span class="etor-card-label">Dungeons<span class="etor-card-text">The Temple of Nethys.</span></span></a>
 </div>
 

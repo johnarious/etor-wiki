@@ -13,11 +13,12 @@ socialImage: images/etor-banner.jpg
 Κάθε χρωματιστό όνομα είναι link. Πατήστε το, ή αφήστε το ποντίκι από πάνω για μια γρήγορη ματιά.
 
 <div class="etor-cards">
-<a class="etor-card" href="Major Events Timeline" data-no-popover="true"><img src="sec-player-characters.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Major Events Timeline<span class="etor-card-text">Η ιστορία ως τώρα. Από εδώ ξεκινάτε.</span></span></a>
+<a class="etor-card etor-card-wide" href="Major Events Timeline" data-no-popover="true"><img src="sec-player-characters.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Major Events Timeline<span class="etor-card-text">Η ιστορία ως τώρα. Από εδώ ξεκινάτε.</span></span></a>
+<a class="etor-card" href="Borderlands/index" data-no-popover="true"><img src="sec-borderlands.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Borderlands<span class="etor-card-text">Χάρτες και τόποι.</span></span></a>
+<a class="etor-card" href="Kingdoms/index" data-no-popover="true"><img src="revenguard.jpg" alt=""><span class="etor-card-label">Kingdoms<span class="etor-card-text">Black Keep, Everhope και Caves of Chaos.</span></span></a>
 <a class="etor-card" href="Φήμες/index" data-no-popover="true"><img src="sec-rumours.jpg" alt=""><span class="etor-card-label">Φήμες<span class="etor-card-text">Ό,τι ψιθυρίζεται στα Borderlands.</span></span></a>
 <a class="etor-card" href="Φατρίες/index" data-no-popover="true"><img src="sec-factions.jpg" alt=""><span class="etor-card-label">Φατρίες<span class="etor-card-text">Οι δυνάμεις, ανά περιοχή.</span></span></a>
 <a class="etor-card" href="Χαρακτήρες/index" data-no-popover="true"><img src="sec-characters.jpg" alt=""><span class="etor-card-label">Χαρακτήρες<span class="etor-card-text">NPCs και ήρωες.</span></span></a>
-<a class="etor-card" href="Borderlands/index" data-no-popover="true"><img src="sec-borderlands.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Borderlands<span class="etor-card-text">Χάρτες και τόποι.</span></span></a>
 <a class="etor-card" href="Session Recaps/index" data-no-popover="true"><img src="sec-session-recaps.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Session Recaps<span class="etor-card-text">Τι έγινε σε κάθε session.</span></span></a>
 <a class="etor-card etor-card-wide" href="Character Forge/index" data-no-popover="true"><img src="sec-forge.jpg" alt="" style="--pos: center 18%"><span class="etor-card-label">Character Forge<span class="etor-card-text">Φτιάχνετε νέο χαρακτήρα; Πάρτε ιδέες από τον κόσμο.</span></span></a>
 </div>
@@ -26,7 +27,7 @@ socialImage: images/etor-banner.jpg
 
 **[[Major Events Timeline]]**: η ιστορία ως τώρα. Ένα [[Major Events Timeline#Timeline|timeline]] με όλα τα μεγάλα γεγονότα, πώς χάθηκε ο κόσμος σας, πώς ξαναβρέθηκε η Etor και πώς φτάσατε στην άκρη της.
 
-**[[Timelines]]**: τα μικρότερα timelines, ένα για κάθε ιστορία: [[Obelisks of Mystra Timeline|Obelisks of Mystra]], [[Doomvault Timeline|Doomvault]] και [[Ashardalon Timeline|Ashardalon]].
+**[[Arc Timelines]]**: τα μικρότερα timelines, ένα για κάθε ιστορία: [[Ashardalon Timeline|Ashardalon]], [[Obelisks of Mystra Timeline|Obelisks of Mystra]] και [[Doomvault Timeline|Doomvault]].
 
 ## Ο κόσμος με μια ματιά
 
@@ -35,7 +36,7 @@ socialImage: images/etor-banner.jpg
 - **Otherworlders.** Έτσι λένε οι ντόπιοι όσους ήρθαν από τον χαμένο σας κόσμο, από τη μέρα που έπεσε το Weatherlight. Από τότε έχουν περάσει έξι χρόνια.
 - **[[Borderlands/index|Lost Lands]].** Η άκρη της Etor, όπου έπεσε το Weatherlight. Τη ζώνη όπου ξεκινάει η ερημιά οι otherworlders τη λένε Borderlands.
 - **[[Borderlands/index|Χάρτες των Borderlands]].** Τα [[Borderlands/Outer Woods/index|Outer Woods]] και τα [[Borderlands/Stolen Lands/index|Stolen Lands]], hex προς hex. Πατήστε ένα hex για να δείτε τι υπάρχει εκεί.
-- **Τα δύο βασίλεια.** Το [[Black Keep|Kingdom of Black Keep]] και το [[Everhope|Kingdom of Everhope]]. Πρωτεύουσα του Everhope είναι η [[Revenguard]].
+- **[[Kingdoms|Τα δύο βασίλεια]].** Το [[Black Keep|Kingdom of Black Keep]] και το [[Everhope|Kingdom of Everhope]]. Πρωτεύουσα του Everhope είναι η [[Revenguard]].
 
 ## Ό,τι ψιθυρίζεται στα Borderlands
 

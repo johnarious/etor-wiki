@@ -3,6 +3,8 @@ title: Breakwater
 description: Η πόλη των κυνηγών τεράτων, στα σύνορα των Titanwilds.
 ---
 
+<div class="etor-hexmini" data-hex="Breakwater"></div>
+
 Η πόλη των κυνηγών τεράτων. Εδώ ζουν dragonborn και goliaths, που κυνηγούν τα θηρία των [[Titanwilds]] και πουλάνε τα κομμάτια τους.
 
 - Τα δάση και τα βουνά γύρω της είναι από τα πιο επικίνδυνα μέρη της Etor, γιατί εκεί ζουν τα megafauna.

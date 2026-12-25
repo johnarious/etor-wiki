@@ -3,7 +3,9 @@ title: Questboard
 description: Adventuring jobs in the Borderlands. Each one came from a rumour, or from a place that was left half explored.
 ---
 
-The board with the notices. Every sheet came from a [[Φήμες της ταβέρνας|rumour]], or from a place that somebody found and left half explored.
+The board with the notices. Every sheet came from a [[Φήμες της ταβέρνας|rumour]], or from a place that somebody found and left half explored. If you cannot decide, [[Φήμες της ταβέρνας|hear a random rumour]] and follow it.
+
+%% The line ^q-… under each notice ties it to its rumour, on the page «Tavern Rumours». Keep it. %%
 
 > [!warning] A notice is not a promise
 > No rumour is certain. You may find what the sheet says, something worse, or nothing at all.
@@ -28,8 +30,10 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > - **Danger:** unknown. All we know is the size.
 > - **Taken by:** nobody yet.
 
+^q-tracks
+
 > [!quest] The well that talks
-> *“Voices can be heard in the old well when the wind blows from the north.”*
+> *“You can hear voices in the old well when the wind blows from the north.”*
 >
 > - **Where:** at the old well.
 > - **The job:** climb down on a day with a north wind and listen to what they say.
@@ -37,14 +41,18 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > - **Danger:** nobody has gone down to tell us.
 > - **Taken by:** nobody yet.
 
-> [!quest] Locked storerooms
-> *“Someone is stealing food from the storerooms, but the doors stay locked.”*
+^q-well
+
+> [!quest] Locked storehouses
+> *“Someone is stealing food from the storehouses, but the doors stay locked.”*
 >
-> - **Where:** in the storerooms of [[Black Keep]].
+> - **Where:** in the storehouses of [[Black Keep]].
 > - **The job:** find out who is taking the food, and how they get in.
 > - **What you need:** patience for a night watch, someone who knows locks, and detect magic.
 > - **Danger:** small, as far as we know. A good first job.
 > - **Taken by:** nobody yet.
+
+^q-storehouses
 
 > [!quest] The hourglass that turned over
 > *“The hourglass in the castle turned upside down for a moment, all by itself.”*
@@ -55,8 +63,21 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > - **Danger:** none, as long as you are only asking questions.
 > - **Taken by:** nobody yet.
 
+^q-hourglass
+
+> [!quest] The beat in the dreams
+> *“The heart of Ashardalon still beats. Some people feel it in their dreams.”*
+>
+> - **Where:** in [[Black Keep]], and wherever else people have the same dream.
+> - **The job:** find the people who feel it in their sleep. Write down what they saw and on which night, and look for what they have in common.
+> - **What you need:** someone who knows how to listen, and someone who knows magic. Read about the [[Η καρδιά που χτυπάει ακόμα|heart]] first.
+> - **Danger:** small, as long as they stay dreams.
+> - **Taken by:** nobody yet.
+
+^q-heart-dreams
+
 > [!quest] Tickets for the circus
-> *“The circus outside the city is an ancient order that believes in dragons, and it came to help us.”*
+> *“The circus outside the city is an ancient organisation that believes in dragons, and it came to help us.”*
 > *“The Cult of the Dragon is back… They have a circus.”*
 >
 > - **Where:** wherever it has pitched its tent. Ask around.
@@ -64,6 +85,8 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > - **What you need:** someone who lies well, someone who can spot a lie, and no faction symbols on you.
 > - **Danger:** if it is the [[Cult of the Dragon]], you will be inside its tent.
 > - **Taken by:** nobody yet.
+
+^q-circus
 
 > [!quest] Meat and herbs
 > An old notice that never leaves the board.
@@ -74,16 +97,20 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > - **Danger:** the boars around [[H4]] are on fire.
 > - **Taken by:** open to everyone. Ask the DM if the prices still stand.
 
+^q-materials
+
 ## In the Outer Woods
 
 > [!quest] Full moon at the Ember Oak
-> *“The duergar send men to the Ember Oak every full moon.”*
+> *“The duergar send men to Ember Oak every full moon.”*
 >
 > - **Where:** [[H4]], at the burnt oak.
 > - **The job:** hide there before the moon rises. Find out how many come, what they bring and what they take.
 > - **What you need:** silence, resistance to fire, and the right night. Someone who speaks Dwarvish helps.
 > - **Danger:** bears and boars on fire have been seen in the forest.
 > - **Taken by:** nobody yet.
+
+^q-ember-oak
 
 > [!quest] The children who vanish at night
 > *“Little green monsters with spider eyes steal children at night to feed them to the ‘Mother’.”*
@@ -94,6 +121,8 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > - **Danger:** great. The hex is held by forces of chaos. Read about the [[Spider-Eye Tribe]].
 > - **Taken by:** nobody yet.
 
+^q-children
+
 > [!quest] Open the pass
 > Two manticores have been seen in the Manticore Caverns. As long as they are there, nobody gets through to the western mountains.
 >
@@ -102,6 +131,8 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > - **What you need:** weapons that reach far, because manticores fly. Once a day the statue helps whoever prays to it.
 > - **Danger:** known. Two manticores, on their own ground.
 > - **Taken by:** nobody yet.
+
+^q-manticores
 
 > [!quest] The lift that goes too deep
 > Next to the Hollow Echo there is a broken wooden lift. The shaft goes on much deeper than it should.
@@ -112,6 +143,8 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > - **Danger:** unknown. If the lift breaks, it is a long way back.
 > - **Taken by:** nobody yet.
 
+^q-lift
+
 > [!quest] The gates of Zosiel
 > Teleportation gates were found in the tomb of Zosiel, inactive. They say there is still loot in the dungeon too.
 >
@@ -120,6 +153,8 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > - **What you need:** someone who knows magic well, someone for the traps, and [[Session 8 - The Tomb of Wind and Law|Session 8]] read beforehand.
 > - **Danger:** great. The last party came within a breath of death many times, and today the hex is held by forces of chaos.
 > - **Taken by:** nobody yet.
+
+^q-zosiel
 
 > [!quest] The tomb that never sinks
 > *“In the Flooded Catacombs there is a tomb that never sinks.”*
@@ -130,8 +165,10 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > - **Danger:** unknown.
 > - **Taken by:** nobody yet.
 
+^q-dry-tomb
+
 > [!quest] The sickness of the necropolis
-> *“The necropolis is not cursed. It is sick. And it is contagious.”*
+> *“The necropolis is not cursed. It is sick. And it's contagious.”*
 >
 > - **Where:** Ruins of Eldarion, [[H14]].
 > - **The job:** find out how the arcane blight spreads, and whether it can be cured. Anyone who went there and fell ill has something to tell.
@@ -139,14 +176,30 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > - **Danger:** nothics live in the ruins, and the crystal makes people sick.
 > - **Taken by:** nobody yet.
 
+^q-blight
+
+> [!quest] Stones that live
+> *“The blue crystals are not stones. They are something… alive.”*
+>
+> - **Where:** Ruins of Eldarion, [[H14]], where the veilstones are.
+> - **The job:** stay a whole night next to a crystal, without touching it. Write down whether it changes, moves, or makes a sound.
+> - **What you need:** a mage, and guards for the night.
+> - **Danger:** the arcane blight, and the nothics that live in the ruins.
+> - **Taken by:** nobody yet.
+
+^q-crystals
+
 > [!quest] The other obelisks
-> *“There are other obelisks like this one. If they all wake up, the world changes.”*
+> *“There are other obelisks like this one. If they all wake, the world changes.”*
+> *“One of the Obelisks of Mystra has already broken.”*
 >
 > - **Where:** one is in [[H10]]. The rest are somewhere in the world.
 > - **The job:** find one more and mark it on the map.
 > - **What you need:** a Cartographer, and someone who knows the history. Start from the [[Obelisks of Mystra Timeline|timeline]].
 > - **Danger:** the first one is protected by a powerful magical field. Expect something similar.
 > - **Taken by:** nobody yet.
+
+^q-obelisks
 
 > [!quest] Moonless nights
 > On moonless nights the moon elves of Shar come closer and closer to the roads.
@@ -157,6 +210,8 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > - **Danger:** the [[Moon Elves of Shar]] attack humans and elves, and they grow stronger every day.
 > - **Taken by:** nobody yet.
 
+^q-moonless
+
 > [!quest] The roc: beast or guardian?
 > *“The roc is not a beast. It is a guardian.”*
 >
@@ -166,6 +221,8 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > - **Danger:** great. It can lift a horse into the air. It has already been hunted once ([[Session 14 - Roc Hunt|Session 14]]).
 > - **Taken by:** nobody yet. [[Las]] wants to kill it.
 
+^q-roc
+
 > [!quest] The shepherd and the dragon
 > *“A shepherd says he saw a dragon burning its own eggs.”*
 >
@@ -174,6 +231,19 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > - **What you need:** someone who can talk to frightened people, and someone who knows dragons.
 > - **Danger:** a dragon that may have lost its mind.
 > - **Taken by:** nobody yet.
+
+^q-shepherd
+
+> [!quest] Trees that see
+> *“The green dragons control the forest itself. If you go in, the trees watch you.”*
+>
+> - **Where:** in the [[Borderlands/Outer Woods/index|Outer Woods]]. In [[H5]] the heroes once fought a green dragon, inside its own domain ([[Session 5 - The Blood of a Goddess|Session 5]]).
+> - **The job:** find out if the trees really see, and whom they tell.
+> - **What you need:** a druid or a ranger, and someone who speaks with plants. Leave the axes in the city.
+> - **Danger:** if the rumour is true, they have already seen you.
+> - **Taken by:** nobody yet.
+
+^q-watching-trees
 
 ## Around the Caves of Chaos
 
@@ -186,6 +256,8 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > - **Danger:** the tribes of the caves are around you the whole time.
 > - **Taken by:** nobody yet.
 
+^q-hunter
+
 > [!quest] What the Forsaken Forge know
 > *“The Forsaken Forge know where the real Cinder Heart is.”*
 >
@@ -195,8 +267,11 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > - **Danger:** great. They are at home. You are not.
 > - **Taken by:** nobody yet.
 
+^q-cinder-heart
+
 > [!quest] Swords that do not go out
-> *“The Ashblood Orcs have already found a dragon for the sacrifice. It is not red… it is something worse.”*
+> *“There are orcs in the forest whose swords burn like coals, and not even the rain puts them out.”*
+> *“The Ashblood Orcs have already found a dragon for the sacrifice. It isn't red… it's something worse.”*
 >
 > - **Where:** their patrols pass through [[H1]].
 > - **The job:** follow a patrol to its camp. Find out if they have a dragon.
@@ -204,16 +279,98 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > - **Danger:** great. Read about the [[Ashblood Orcs]].
 > - **Taken by:** nobody yet.
 
+^q-burning-swords
+
+> [!quest] Stones that burn elves
+> *“The Ashblood Orcs have Moonstones that burn the flesh of elves.”*
+>
+> - **Where:** the patrols of the [[Ashblood Orcs]] pass through [[H1]].
+> - **The job:** take a Moonstone from them and find out if it really burns.
+> - **What you need:** someone who is not an elf to carry it, a strong box, and someone who knows magic.
+> - **Danger:** great. First you have to take it from orcs with burning swords.
+> - **Taken by:** nobody yet.
+
+^q-moonstones
+
+> [!quest] Five dragons
+> *“Some say the orcs worship not one, but five dragons.”*
+> *“Tiamat needs no summoning. She is already watching.”*
+>
+> - **Where:** wherever orcs pray. If you would rather not go as far as the [[Caves of Chaos]], ask a prisoner.
+> - **The job:** find out which five dragons they worship, what they ask of them, and whether anyone answers.
+> - **What you need:** someone who speaks Orcish, and someone who knows religions.
+> - **Danger:** great, if they find you in the middle of a ceremony.
+> - **Taken by:** nobody yet.
+
+^q-five-dragons
+
+> [!quest] Not a leader, something worse
+> *“There is something beneath the caves that unites them all. Not a leader… something worse.”*
+>
+> - **Where:** in the [[Caves of Chaos]] and around them.
+> - **The job:** catch prisoners from two different tribes and ask them the same question separately: what keeps you together? Then compare the answers.
+> - **What you need:** someone who speaks Goblin and Orcish, and someone who can spot a lie.
+> - **Danger:** great. Two tribes will be looking for their own.
+> - **Taken by:** nobody yet.
+
+^q-what-unites
+
+> [!quest] Who crosses the bridge
+> *“The orcs and the goblins are at war with each other. Anyone who enters the caves now will go unnoticed.”*
+>
+> - **Where:** [[O11|The Iron Bridge]], on the road to the [[Caves of Chaos]].
+> - **The job:** before anyone enters the caves, we need to know if it holds. Hide near the bridge for a night and write down who crosses, and how many.
+> - **What you need:** silence, eyes that see in the dark, and two people to guard the way back.
+> - **Danger:** great. The bridge is the war road of the tribes.
+> - **Taken by:** nobody yet.
+
+^q-tribes-at-war
+
+> [!quest] The dead who wait
+> *“The dead walk near the caves. Not like zombies… as if they were waiting for orders.”*
+>
+> - **Where:** near the [[Caves of Chaos]].
+> - **The job:** follow them from a distance and find out if anyone gives them orders.
+> - **What you need:** a cleric or a paladin, and a lot of silence.
+> - **Danger:** great. The tribes of the caves are right next to you.
+> - **Taken by:** nobody yet.
+
+^q-waiting-dead
+
+> [!quest] Drums in the deep
+> *“Anyone who goes deep into the caves hears drums… even when they are alone.”*
+>
+> - **Where:** deep in the [[Caves of Chaos]].
+> - **The job:** go as far as the place where you can hear them, write down the rhythm, and come back. Do not look for who is drumming.
+> - **What you need:** someone with a good ear, marks for the way back, and an escape plan.
+> - **Danger:** very great. For experienced parties.
+> - **Taken by:** nobody yet.
+
+^q-drums
+
 ## In Revenguard and the Stolen Lands
 
 > [!quest] The names under the city
-> *“Under Greyfield, the dead whisper the name of Iriolarthas.”*
+> *“Beneath Greyfield, the dead whisper the name of Iriolarthas.”*
 >
 > - **Where:** under [[Revenguard]].
 > - **The job:** find where the whisper can be heard and write down what it says, word for word.
 > - **What you need:** a cleric or someone with speak with dead, and someone who knows Elvish.
 > - **Danger:** the dead who do not rest.
 > - **Taken by:** nobody yet.
+
+^q-whisper
+
+> [!quest] The vampire of Greyfield
+> *“A vampire is going around Greyfield and knows things about the necropolis.”*
+>
+> - **Where:** in [[Revenguard]], the old Greyfield, once the sun has set.
+> - **The job:** find him and learn what he knows about the [[H14|necropolis]]. Ask what he wants in return, too.
+> - **What you need:** someone who knows how to bargain, and a holy symbol. Do not invite anyone into the house.
+> - **Danger:** great, if he is hungry.
+> - **Taken by:** nobody yet.
+
+^q-vampire
 
 > [!quest] The armour that sings
 > Dozens of empty suits of armour from Zyrraketh, driven into the ground in a circle. When the wind blows, whoever hears them dances to exhaustion.
@@ -224,6 +381,8 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > - **Danger:** the wind.
 > - **Taken by:** nobody yet.
 
+^q-husks
+
 > [!quest] Water from the sky
 > An oasis where the water flows upwards. The clean water is high above, and Sky-Piranhas live there.
 >
@@ -232,6 +391,8 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > - **What you need:** good swimmers, a rope tied to the ground, and a way to survive the fall.
 > - **Danger:** known. The Sky-Piranhas and the height.
 > - **Taken by:** nobody yet.
+
+^q-oasis
 
 > [!quest] Books of stone
 > Hills of petrified books, words that form sentences in the air, and a stone harp with invisible strings.
@@ -242,6 +403,8 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > - **Danger:** there is no gravity at the centre. What the harp does, nobody knows.
 > - **Taken by:** nobody yet.
 
+^q-stone-books
+
 > [!quest] A hunt in the Titanwilds
 > There is always work for hunters in [[Breakwater]], and monster parts are worth a lot of money.
 >
@@ -251,13 +414,87 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > - **Danger:** very great. Few have gone, fewer came back.
 > - **Taken by:** open to everyone.
 
-## Rumours that never became a notice
+^q-titan-hunt
 
-For these, nobody even knows where to start. If you find a thread to pull, tell the DM and it will go on the board.
+> [!quest] The plans of Gulthias
+> *“Gulthias wants to become a Dragon Priest.”*
+>
+> - **Where:** start from [[Revenguard]], which was once his.
+> - **The job:** find out where he is today, whom he talks to, and what he still needs to succeed.
+> - **What you need:** someone who listens without being noticed, and the page about [[Gulthias]] read beforehand.
+> - **Danger:** great. He is a vampire, and for now an ally. Keep him that way.
+> - **Taken by:** nobody yet.
 
-- The Mother Kraken has given birth again.
-- The Grail is not an object. It is a creature.
-- The dragons once tried to kill a star.
-- A comet can be seen in the sky again.
-- If you kill a Leviathan, the world changes.
-- Anyone who goes deep into the caves hears drums, even when they are alone.
+^q-gulthias
+
+## Somewhere in Etor
+
+For these, nobody knows exactly where to look. Finding out is half the job.
+
+> [!quest] The comet is back
+> *“A comet can be seen in the sky again. Whenever it appears, bad things happen.”*
+> *“The old folk say the dragons once tried to kill a star.”*
+>
+> - **Where:** wherever the sky is clear, and wherever there are old books.
+> - **The job:** mark where the comet is every night. Find out when it last appeared before now, and what happened then.
+> - **What you need:** someone who knows the stars, and someone who knows history.
+> - **Danger:** you are not the only ones watching it.
+> - **Taken by:** nobody yet.
+
+^q-comet
+
+> [!quest] The list of dragons
+> *“If the dragons unite, the world is finished. Luckily, they hate each other.”*
+> *“Whirlreader is not the smallest dragon in the family.”*
+>
+> - **Where:** wherever a dragon has been seen. Start with the people who come and go in [[Black Keep]].
+> - **The job:** write down every dragon that has been seen: where, what colour, who its relatives are and who its enemies are. Then tell us if they really hate each other.
+> - **What you need:** a Cartographer, and someone who knows dragons. In [[Session 12 - Whirlreader|Session 12]] you will find the start of a family.
+> - **Danger:** none, as long as you ask people. Great, if you ask a dragon.
+> - **Taken by:** nobody yet.
+
+^q-dragon-map
+
+> [!quest] The mother in the deep
+> *“The Mother Kraken has given birth again.”*
+>
+> - **Where:** wherever there are sailors and fishermen. On the map, the water begins right south of [[Black Keep]].
+> - **The job:** find someone who saw her with their own eyes. Learn where, when, and whether she was alone.
+> - **What you need:** someone who can tell the truth from sailors’ stories. For the water, a boat and a way to breathe below.
+> - **Danger:** none, as long as you ask on dry land. In the water, unknown.
+> - **Taken by:** nobody yet.
+
+^q-kraken
+
+> [!quest] A Grail that breathes
+> *“The Grail is not an object. It is a creature.”*
+>
+> - **Where:** we do not know. Start with the taverns where people say it.
+> - **The job:** find out who said it first, and which Grail they mean.
+> - **What you need:** someone who knows old legends, and patience.
+> - **Danger:** unknown.
+> - **Taken by:** nobody yet.
+
+^q-grail
+
+> [!quest] Power for those who bleed
+> *“Ojer Axonil gives power only to those who bleed for it.”*
+>
+> - **Where:** we do not know. Ask scholars, priests, and people who have travelled far.
+> - **The job:** find out who Ojer Axonil is, what power he gives, and whether anyone has received it.
+> - **What you need:** someone who knows old legends, and someone who knows when to leave.
+> - **Danger:** unknown. Do not promise blood to anyone before you know what they want.
+> - **Taken by:** nobody yet.
+
+^q-ojer-axonil
+
+> [!quest] If a Leviathan falls
+> *“If you kill a Leviathan, the world changes.”*
+>
+> - **Where:** we do not know. Start with libraries, and with old people who have a good memory.
+> - **The job:** find out what people mean when they say Leviathan, whether anyone ever killed one, and what happened afterwards.
+> - **What you need:** someone who knows history, and someone who knows monsters.
+> - **Danger:** none, as long as you search in books. Do not go and try it.
+> - **Taken by:** nobody yet.
+
+^q-leviathan

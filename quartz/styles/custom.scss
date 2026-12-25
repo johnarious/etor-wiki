@@ -134,6 +134,61 @@ article img {
   content: none !important;
 }
 
+// Small map of a hex and its neighbours (quartz/components/scripts/etor-hexmini.inline.ts)
+.etor-hexmini {
+  float: right;
+  clear: right;
+  width: var(--w, 250px);
+  max-width: 48%;
+  margin: 0.3rem 0 1rem 1.5rem;
+}
+.hexmap.etor-hexmini-map {
+  margin: 0;
+  border-radius: 14px;
+  box-shadow: 0 0 0 1px var(--etor-card-border), 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+.hexmap.etor-hexmini-map img {
+  position: absolute;
+  max-width: none !important;
+  box-shadow: none !important;
+  cursor: default;
+}
+.etor-hexmini-ring {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.etor-hexmini-ring svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.etor-hexmini-ring .dim { fill: rgba(16, 8, 34, 0.3); }
+.etor-hexmini-ring .ring {
+  fill: none;
+  stroke: #ffd76a;
+  stroke-width: 3;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 4px rgba(255, 200, 80, 0.9));
+}
+article p.etor-hexmini-note {
+  margin: 0.4rem 0 0;
+  font-size: 0.85rem;
+  line-height: 1.3;
+  text-align: center;
+}
+article:has(.etor-hexmini) { display: flow-root; }
+article:has(.etor-hexmini) h2,
+article:has(.etor-hexmini) h3 { clear: right; }
+.popover .etor-hexmini { display: none; }
+@media (max-width: 600px) {
+  .etor-hexmini {
+    float: none;
+    max-width: 100%;
+    margin: 0.75rem auto 1.25rem;
+  }
+}
+
 // Player Characters: the two note boxes (saved in the player's own browser, localStorage)
 .pc-box { margin: 0.5rem 0 1rem; }
 textarea.pc-note { display: block; width: 100%; box-sizing: border-box; min-height: 9rem; padding: 0.6rem 0.75rem; font-family: inherit; font-size: 1rem; line-height: 1.5; color: var(--dark); background: var(--light); border: 1px solid var(--lightgray); border-radius: 6px; resize: vertical; }
@@ -701,26 +756,27 @@ $etor-folder-icons: (
   "Borderlands": "borderlands",
   "Borderlands/Outer Woods": "outer-woods",
   "Borderlands/Stolen Lands": "stolen-lands",
-  "Borderlands/Outer Woods/Kingdoms": "kingdoms",
-  "Borderlands/Outer Woods/Kingdoms/Black Keep": "black-keep",
-  "Borderlands/Outer Woods/Kingdoms/Black Keep/Shops": "shops",
   "Borderlands/Outer Woods/Dungeons": "dungeons",
   "Borderlands/Outer Woods/Dungeons/Doomvault": "doomvault",
-  "Borderlands/Stolen Lands/Kingdoms": "kingdoms-stolen",
-  "Borderlands/Stolen Lands/Kingdoms/Everhope": "everhope",
-  "Borderlands/Stolen Lands/Kingdoms/Everhope/Revenguard": "revenguard",
-  "Borderlands/Stolen Lands/Kingdoms/Everhope/Revenguard/Shops": "shops",
   "Borderlands/Stolen Lands/Dungeons": "dungeons",
   "Borderlands/Other": "other",
+  "Kingdoms": "all-kingdoms",
+  "Kingdoms/Black Keep": "black-keep",
+  "Kingdoms/Black Keep/Shops": "shops",
+  "Kingdoms/Everhope": "everhope",
+  "Kingdoms/Everhope/Revenguard": "revenguard",
+  "Kingdoms/Everhope/Revenguard/Shops": "shops",
+  "Kingdoms/Caves of Chaos": "caves-of-chaos",
   "Session Recaps": "session-recaps",
   "Session Recaps/First Barons of Revenguard Sessions": "first-barons",
   "Session Recaps/Fractured Circle - Special Force Sessions": "fractured-circle",
   "Character Forge": "forge",
   "Timelines": "timelines",
   "Timelines/Major Events Timeline": "major-events",
-  "Timelines/Obelisks of Mystra Timeline": "obelisks",
-  "Timelines/Doomvault Timeline": "doomvault",
-  "Timelines/Ashardalon Timeline": "ashardalon",
+  "Timelines/Arc Timelines": "arc-timelines",
+  "Timelines/Arc Timelines/Obelisks of Mystra Timeline": "obelisks",
+  "Timelines/Arc Timelines/Doomvault Timeline": "doomvault",
+  "Timelines/Arc Timelines/Ashardalon Timeline": "ashardalon",
 );
 @each $path, $icon in $etor-folder-icons {
   .explorer .folder-container[data-path="#{$path}"] .nav-folder-title-content::before {
@@ -1048,6 +1104,27 @@ article a.etor-pp-badge:hover {
   font-family: var(--etor-display);
   font-size: 1.3rem;
   line-height: 1.45;
+}
+.etor-rumour-ask {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  margin-top: 1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--etor-line);
+}
+.etor-rumour-ask[hidden] { display: none; }
+.etor-rumour-ask p { margin: 0; }
+.etor-rumour-next { margin: 0.5rem 0 0; }
+article li a[href*="questboard#"] {
+  font-size: 0.85em;
+  white-space: nowrap;
+}
+// the notice a link points to
+article .callout.callout[data-callout="quest"]:target {
+  box-shadow: 0 0 0 2px #e0a526, 0 0 30px rgba(224, 165, 38, 0.45);
+  scroll-margin-top: 1.5rem;
 }
 .etor-rumour-in {
   animation: etor-rumour-in 0.35s ease;

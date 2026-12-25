@@ -1,6 +1,6 @@
 ---
 title: "Borderlands (Maps and Areas)"
-description: Η ζώνη όπου ξεκινάει η ερημιά, στην άκρη της Etor. Χάρτες, hexes, βασίλεια και τόποι.
+description: Η ζώνη όπου ξεκινάει η ερημιά, στην άκρη της Etor. Χάρτες, hexes και τόποι.
 aliases:
   - Borderlands
   - "Borderlands/Lost Lands"
@@ -21,20 +21,18 @@ aliases:
 <a class="etor-card" href="Borderlands/Other/index" data-no-popover="true"><img src="shadow-market.jpg" alt=""><span class="etor-card-label">Άλλες περιοχές<span class="etor-card-text">Το Shadow Market.</span></span></a>
 </div>
 
-Κάθε hex στους χάρτες είναι 24 μίλια (39 km). Πατήστε ένα hex για να δείτε τι υπάρχει εκεί.
+Κάθε hex στους χάρτες είναι 24 μίλια (39 km). Πατήστε ένα hex για να δείτε τι υπάρχει εκεί. Για το Black Keep, το Everhope και τα Caves of Chaos δείτε τα [[Kingdoms]].
 
 ## Outer Woods
 
-Τα δάση, οι λόφοι και τα βάλτα ανάμεσα στο Black Keep και στα Caves of Chaos. **[[Borderlands/Outer Woods/index|Ο χάρτης]]**
+Τα δάση, οι λόφοι και οι βάλτοι ανάμεσα στο [[Black Keep]] και στα [[Caves of Chaos]]. **[[Borderlands/Outer Woods/index|Ο χάρτης]]**
 
-- **[[Borderlands/Outer Woods/Kingdoms/index|Βασίλεια]]**: [[Black Keep|Kingdom of Black Keep]], το πρώτο σπίτι των otherworlders.
 - **[[Borderlands/Outer Woods/Dungeons/index|Dungeons]]**: [[Doomvault]], [[H3|The Sunless Citadel]], [[H4|Ember Forge]], [[H7|Whispering Cairn]] και άλλα.
 
 ## Stolen Lands
 
-Η γη γύρω από τη Revenguard, ως το [[Breakwater]] και τα [[Titanwilds]]. **[[Borderlands/Stolen Lands/index|Ο χάρτης]]**
+Η γη γύρω από τη [[Revenguard]], ως το [[Breakwater]] και τα [[Titanwilds]]. **[[Borderlands/Stolen Lands/index|Ο χάρτης]]**
 
-- **[[Borderlands/Stolen Lands/Kingdoms/index|Βασίλεια]]**: [[Everhope|Kingdom of Everhope]], το νεότερο βασίλειο, με πρωτεύουσα τη [[Revenguard]].
 - **[[Borderlands/Stolen Lands/Dungeons/index|Dungeons]]**: [[E10|Temple of Nethys]].
 
 ## Άλλες περιοχές

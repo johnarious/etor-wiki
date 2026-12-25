@@ -73,12 +73,16 @@ The Leader, the Lorekeeper and the Cartographer earn [[Plot Points]].
 
 ### H9 · The forest
 
+<div class="etor-hexmini" data-hex="H9"></div>
+
 - **How to get there:** [[H1]] → [[H4]] → [[H9]]. Two days.
 - **What can be seen:** the map shows a dead body and a hidden reward.
 - **What you need:** someone who reads tracks, and someone who can tell what a person died of. For the road, resistance to fire: animals in flames have been seen in [[H4]].
 - **Who it is for:** the unexplored hex closest to [[Black Keep]]. A good place to start.
 
 ### H8 · The swamp
+
+<div class="etor-hexmini" data-hex="H8"></div>
 
 - **How to get there:** [[H6]] → [[H7]] → [[H8]]. Two days. There is no other known road, and [[H7]] is held by forces of chaos.
 - **What can be seen:** nothing on the map. [[H8]] itself is held by forces of chaos.
@@ -87,12 +91,16 @@ The Leader, the Lorekeeper and the Cartographer earn [[Plot Points]].
 
 ### H13 · The hills of the Diamond Sands
 
+<div class="etor-hexmini" data-hex="H13"></div>
+
 - **How to get there:** from [[H14]] or [[O6]]. From [[Black Keep]] it is 5 hexes, three days. There is also a road of 4, through [[H5]] and [[H11]], which chaos holds.
 - **What can be seen:** the map shows a dungeon and a lake.
 - **What you need:** water for the desert, someone for the traps, and dungeon gear. On the way you pass the [[H14|Necropolis]]: do not touch the crystals.
 - **Who it is for:** those who want a dungeon that none of us has opened.
 
 ### O3 · The forest on the river
+
+<div class="etor-hexmini" data-hex="O3"></div>
 
 - **How to get there:** [[H4]] → [[H9]] or [[H10]] → [[O3]]. Two days.
 - **What can be seen:** the map shows a dead body and a supernatural phenomenon.
@@ -101,12 +109,16 @@ The Leader, the Lorekeeper and the Cartographer earn [[Plot Points]].
 
 ### O2 · The hills west of the river
 
+<div class="etor-hexmini" data-hex="O2"></div>
+
 - **How to get there:** from [[H9]] or [[O3]], or from the bridge in [[O11]]. Two days, from either city.
 - **What can be seen:** the map shows a supernatural phenomenon and castle or dungeon ruins.
 - **What you need:** someone who knows magic, someone for the ruins, and a good night watch. The [[Caves of Chaos]] are close.
 - **Who it is for:** a party that wants both open country and ruins.
 
 ### O1 · The slopes of the western mountains
+
+<div class="etor-hexmini" data-hex="O1"></div>
 
 - **How to get there:** only from [[O2]] or [[O7]]. Three days.
 - **What can be seen:** the map shows ruins and caverns.
@@ -117,12 +129,16 @@ The Leader, the Lorekeeper and the Cartographer earn [[Plot Points]].
 
 ### H21 · The hills on the river
 
+<div class="etor-hexmini" data-hex="H21"></div>
+
 - **How to get there:** right to the south of [[Revenguard]]. Half a day on the road.
 - **What can be seen:** nothing on the map.
 - **What you need:** the basics. The [[Caves of Chaos]] are next door, so keep a watch.
 - **Who it is for:** the first expedition of a new party from [[Revenguard]].
 
 ### O5 · The delta
+
+<div class="etor-hexmini" data-hex="O5"></div>
 
 - **How to get there:** [[H21]] → [[O5]]. One day.
 - **What can be seen:** the map shows a tent. Perhaps someone lives there, or used to.
@@ -131,6 +147,8 @@ The Leader, the Lorekeeper and the Cartographer earn [[Plot Points]].
 
 ### O9 · The heart of the forest
 
+<div class="etor-hexmini" data-hex="O9"></div>
+
 - **How to get there:** [[H21]] → [[O5]] or [[O8]] → [[O9]]. Two days.
 - **What can be seen:** dense forest, and nothing we know for certain.
 - **What you need:** the best scout you have, and marks on the trees for the way back.
@@ -138,12 +156,16 @@ The Leader, the Lorekeeper and the Cartographer earn [[Plot Points]].
 
 ### O7 · Below the Caves of Chaos
 
+<div class="etor-hexmini" data-hex="O7"></div>
+
 - **How to get there:** from the bridge in [[O11]]: [[H21]] → [[O8]] → [[O11]] → [[O7]]. Two days. The road through the mountain is shorter, but it goes through the [[Caves of Chaos]].
 - **What can be seen:** the map shows a supernatural phenomenon.
 - **What you need:** silence, someone who knows magic, and an escape plan.
 - **Who it is for:** the experienced. The tribes of the caves are right above.
 
 ### E3, E7, E8 and E4 · The eastern hills
+
+<div class="etor-hexmini" data-hex="E3, E7, E8, E4"></div>
 
 - **How to get there:** from [[E2]], east of the lake. E3 and E7 are 2 hexes away, one day. E8 and E4 are 3 hexes away, two days.
 - **What can be seen:** dry hills, greener in E4. There are no signs on the map.

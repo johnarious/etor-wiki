@@ -1,11 +1,12 @@
 // Etor: random rumour. A page with <div class="etor-rumour-roll"></div> gets a button that
 // picks one rumour from the lists that follow it on the same page, and shows the heading
 // it sits under. The rumours stay in the markdown, so the page itself is the only source.
+// A rumour that ends in a link to a notice ([[Questboard#^q-roc|→ …]]) can be followed: the
+// notice is read from the Questboard page and shown under the rumour, as it is there today.
+import { button, el, say } from "./etor-ui"
 
-// The English site is built from the same script: pick the text by the page's language.
-const say = (el: string, en: string) => (document.documentElement.lang === "en" ? en : el)
-
-type Rumour = { text: string; where: string }
+const NOTICE = 'a[href*="questboard#"]'
+type Rumour = { text: string; where: string; notice: string }
 
 function collect(root: HTMLElement): Rumour[] {
   const article = root.closest("article")
@@ -21,11 +22,37 @@ function collect(root: HTMLElement): Rumour[] {
     if (!after) continue
     if (node.tagName === "H2") where = (node.textContent ?? "").trim()
     else if (node.tagName === "LI") {
-      const text = (node.textContent ?? "").trim()
-      if (text) pool.push({ text, where })
+      const copy = node.cloneNode(true) as HTMLElement
+      copy.querySelector(NOTICE)?.remove()
+      const text = (copy.textContent ?? "").trim()
+      if (text) pool.push({ text, where, notice: node.querySelector<HTMLAnchorElement>(NOTICE)?.href ?? "" })
     }
   }
   return pool
+}
+
+// The Questboard page, downloaded once per visit.
+const boards = new Map<string, Promise<Document>>()
+async function readNotice(address: string): Promise<HTMLElement> {
+  const url = new URL(address)
+  const id = decodeURIComponent(url.hash.slice(1)) // "^q-roc", as Quartz writes the id of a block
+  const page = url.origin + url.pathname
+  let board = boards.get(page)
+  if (!board) {
+    board = fetch(page).then(async (r) => {
+      if (!r.ok) throw new Error("HTTP " + r.status)
+      return new DOMParser().parseFromString(await r.text(), "text/html")
+    })
+    board.catch(() => boards.delete(page))
+    boards.set(page, board)
+  }
+  const found = (await board).getElementById(id)
+  if (!found) throw new Error("no notice " + id)
+  const notice = document.importNode(found, true)
+  notice.removeAttribute("id")
+  // the links are written for the Questboard's own address
+  for (const a of Array.from(notice.querySelectorAll("a[href]"))) a.setAttribute("href", new URL(a.getAttribute("href")!, page).href)
+  return notice
 }
 
 function setupRumours() {
@@ -35,39 +62,64 @@ function setupRumours() {
     if (!pool.length) continue
     root.dataset.ready = "1"
 
-    const btn = document.createElement("button")
-    btn.type = "button"
-    btn.className = "etor-forge-btn"
-    btn.textContent = say("🎲 Άκου μια φήμη", "🎲 Hear a rumour")
-    const card = document.createElement("div")
-    card.className = "etor-rumour-card"
+    const card = el("div", "etor-rumour-card")
     card.hidden = true
-    const where = document.createElement("p")
-    where.className = "etor-rumour-where"
-    const text = document.createElement("p")
-    text.className = "etor-rumour-text"
-    card.append(where, text)
+    const where = el("p", "etor-rumour-where")
+    const text = el("p", "etor-rumour-text")
+    const ask = el("div", "etor-rumour-ask")
+    const result = el("div", "etor-rumour-notice")
+    result.setAttribute("aria-live", "polite")
 
     let last = -1
-    btn.addEventListener("click", () => {
+    const follow = button(say("🧭 Ναι, δείξε μου την αγγελία", "🧭 Yes, show me the notice"), "etor-forge-btn", async () => {
+      const turn = last
+      const { notice: address } = pool[turn]
+      follow.disabled = true
+      let shown: HTMLElement[]
+      try {
+        const board = el("a", "internal", say("Όλες οι αγγελίες →", "All the notices →"))
+        board.href = address.split("#")[0]
+        const next = el("p", "etor-rumour-next", say("Για να την πάρετε, πείτε το στον DM. ", "To take it, tell the DM. "))
+        next.append(board)
+        shown = [await readNotice(address), next]
+      } catch {
+        const p = el("p", "etor-rumour-next", say("Η αγγελία δεν φόρτωσε. ", "The notice did not load. "))
+        const a = el("a", "internal", say("Δείτε τη στο Questboard →", "See it on the Questboard →"))
+        a.href = address
+        p.append(a)
+        shown = [p]
+      }
+      follow.disabled = false
+      if (turn !== last) return // another rumour came up in the meantime
+      ask.hidden = true
+      result.replaceChildren(...shown)
+      show(result)
+    })
+    ask.append(el("p", undefined, say("Θέλετε να την ακολουθήσετε;", "Do you want to follow it?")), follow)
+    card.append(where, text, ask)
+
+    const show = (box: HTMLElement) => {
+      box.classList.remove("etor-rumour-in")
+      void box.offsetWidth
+      box.classList.add("etor-rumour-in")
+    }
+    const roll = button(say("🎲 Άκου μια φήμη", "🎲 Hear a rumour"), "etor-forge-btn", () => {
       let i = Math.floor(Math.random() * pool.length)
       if (pool.length > 1 && i === last) i = (i + 1) % pool.length
       last = i
       where.textContent = pool[i].where
       text.textContent = pool[i].text
+      ask.hidden = !pool[i].notice
+      result.replaceChildren()
       card.hidden = false
-      btn.textContent = say("🎲 Άλλη μία", "🎲 Another one")
-      card.classList.remove("etor-rumour-in")
-      void card.offsetWidth
-      card.classList.add("etor-rumour-in")
+      roll.textContent = say("🎲 Άλλη μία", "🎲 Another one")
+      show(card)
     })
-    root.replaceChildren(btn, card)
+    root.replaceChildren(roll, card, result)
   }
 }
 
-document.addEventListener("nav", () => {
-  setupRumours()
-})
+document.addEventListener("nav", setupRumours)
 setupRumours()
 
 // For tsc only: componentResources imports this file as the script text (a string).

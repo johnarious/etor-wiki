@@ -15,3 +15,5 @@ description: Οι φήμες που κυκλοφορούν στα Borderlands.
 <a class="etor-card" href="Φήμες/Ανεξερεύνητα hexes" data-no-popover="true"><img src="outer-woods-map.jpg" alt=""><span class="etor-card-label">Ανεξερεύνητα hexes<span class="etor-card-text">Πού δεν έχει πάει κανείς, και τι χρειάζεται για να πάτε.</span></span></a>
 <a class="etor-card" href="Φήμες/Φήμες της ταβέρνας" data-no-popover="true"><img src="sec-rumours.jpg" alt=""><span class="etor-card-label">Φήμες της ταβέρνας<span class="etor-card-text">Σύντομες φήμες, και ένα κουμπί που σας λέει μία στην τύχη.</span></span></a>
 </div>
+
+Ό,τι ξέρουν οι ήρωές σας για τα [[Caves of Chaos]] είναι στα [[Kingdoms]].

@@ -16,6 +16,7 @@ import etorForgeScript from "../../components/scripts/etor-forge.inline"
 import etorEnchantScript from "../../components/scripts/etor-enchant.inline"
 import etorRumoursScript from "../../components/scripts/etor-rumours.inline"
 import etorDiscordScript from "../../components/scripts/etor-discord.inline"
+import etorHexminiScript from "../../components/scripts/etor-hexmini.inline"
 import etorLangScript from "../../components/scripts/etor-lang.inline"
 import baseStyles from "../../styles/base.scss"
 import customStyles from "../../styles/custom.scss"
@@ -130,6 +131,7 @@ function addGlobalPageResources(ctx: BuildCtx, componentResources: ComponentReso
   componentResources.afterDOMLoaded.push(etorEnchantScript)
   componentResources.afterDOMLoaded.push(etorRumoursScript)
   componentResources.afterDOMLoaded.push(etorDiscordScript)
+  componentResources.afterDOMLoaded.push(etorHexminiScript)
   // Etor: Greek / English, before the page is drawn
   componentResources.beforeDOMLoaded.push(etorLangScript)
 

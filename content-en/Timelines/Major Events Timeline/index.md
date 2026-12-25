@@ -12,7 +12,7 @@ aliases:
 
 The events that shaped the world, in the order they happened. Under each event you will find links to read more.
 
-The smaller stories have their own [[Timelines]]: [[Obelisks of Mystra Timeline|Obelisks of Mystra]], [[Doomvault Timeline|Doomvault]] and [[Ashardalon Timeline|Ashardalon]].
+The smaller stories have the [[Arc Timelines]]: [[Ashardalon Timeline|Ashardalon]], [[Obelisks of Mystra Timeline|Obelisks of Mystra]] and [[Doomvault Timeline|Doomvault]].
 
 **WL** years (Weatherlight Landing) are counted from the fall of the Weatherlight, which is year zero. **AE** years (After Exile) are the calendar of the world you lost.
 
