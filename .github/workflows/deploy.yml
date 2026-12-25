@@ -55,8 +55,17 @@ jobs:
         run: npm ci
       - name: Install Quartz plugins
         run: npx quartz plugin install
+      # tries three times, because a build can fail for a passing reason such as a slow download.
+      # Each failure leaves its last lines as a warning on the run's page
       - name: Build Quartz
-        run: npx quartz build
+        shell: bash
+        run: |
+          for i in 1 2 3; do
+            npx quartz build 2>&1 | tee /tmp/build.log && exit 0
+            echo "::warning title=Build attempt $i failed::$(tail -n 20 /tmp/build.log | tr '\n' ' ' | cut -c1-1500)"
+            sleep 15
+          done
+          exit 1
       # the English site, in public/en. If it fails, the Greek one is still published
       - name: Build the English site
         run: node etor/en.mjs build
