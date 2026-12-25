@@ -27,13 +27,13 @@ aliases:
 
 Τα δάση, οι λόφοι και οι βάλτοι ανάμεσα στο [[Black Keep]] και στα [[Caves of Chaos]]. **[[Borderlands/Outer Woods/index|Ο χάρτης]]**
 
-- **[[Borderlands/Outer Woods/Dungeons/index|Dungeons]]**: [[Doomvault]], [[H3|The Sunless Citadel]], [[H4|Ember Forge]], [[H7|Whispering Cairn]] και άλλα.
+- **[[Borderlands/Outer Woods/Dungeons/index|Dungeons]]**: [[Doomvault]], [[The Sunless Citadel]], [[Ember Forge]], [[Whispering Cairn]] και άλλα.
 
 ## Stolen Lands
 
 Η γη γύρω από τη [[Revenguard]], ως το [[Breakwater]] και τα [[Titanwilds]]. **[[Borderlands/Stolen Lands/index|Ο χάρτης]]**
 
-- **[[Borderlands/Stolen Lands/Dungeons/index|Dungeons]]**: [[E10|Temple of Nethys]].
+- **[[Borderlands/Stolen Lands/Dungeons/index|Dungeons]]**: [[Temple of Nethys]].
 
 ## Άλλες περιοχές
 

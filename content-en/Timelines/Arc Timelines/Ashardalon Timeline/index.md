@@ -43,10 +43,10 @@ Everything that has happened around [[Ashardalon]], his heart and his cult, in o
 
 ### The Stake and the Tree
 
-- Orog betrays Gulthias a second time. He drives a stake through his heart and buries him beneath a ruined fortress, today's [[H3|Sunless Citadel]]. Orog is now the Dragon Priest.
+- Orog betrays Gulthias a second time. He drives a stake through his heart and buries him beneath a ruined fortress, today's [[The Sunless Citadel|Sunless Citadel]]. Orog is now the Dragon Priest.
 - From the blood of Gulthias and the flame of the dragon grows the Gulthias Tree.
 
-→ [[Major Events Timeline#The Betrayal of the Dragon Priest|Main timeline]] · [[H3|The Sunless Citadel]]
+→ [[Major Events Timeline#The Betrayal of the Dragon Priest|Main timeline]] · [[The Sunless Citadel]]
 
 <p class="etor-when"><span>🛡️</span>–198 WL · 551 AE</p>
 

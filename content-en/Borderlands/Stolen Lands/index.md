@@ -49,7 +49,7 @@ Nobody has explored E3, E4, E7 and E8: see [[Ανεξερεύνητα hexes|what
 | [[E5]] | **Upside-Down Oasis.** An oasis where the water flows towards the sky. |
 | [[E6]] | **The Library of Standing Dust.** Hills of petrified books and a 15-metre stone harp. |
 | [[E9]] | **Scalehollow.** A village of dragonborn and kobolds. |
-| [[E10]] | **Temple of Nethys.** A temple in a tower, which guarded the Disk of the Eclipse. |
+| [[E10]] | **[[Temple of Nethys]].** A temple in a tower, which guarded the Disk of the Eclipse. |
 
 ## Places
 

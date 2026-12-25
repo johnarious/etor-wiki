@@ -128,6 +128,13 @@ function restoreScroll() {
   else window.scrollTo({ top: 0, behavior: "instant" })
 }
 
+// Etor: the scripts keep running from page to page, so a tab left open during an update of the
+// site would show new pages with old scripts. Their file name carries a hash of their contents:
+// when a page asks for other ones, the browser loads it whole.
+const scriptsOf = (doc: Document) =>
+  doc.querySelector('script[src*="postscript"]')?.getAttribute("src")?.split("/").pop()
+const runningScripts = scriptsOf(document)
+
 let isNavigating = false
 let p: DOMParser
 async function _navigate(url: URL, isBack: boolean = false) {
@@ -170,6 +177,17 @@ async function _navigate(url: URL, isBack: boolean = false) {
 
   if (!contents) return
 
+  const html = p.parseFromString(contents, "text/html")
+  if (scriptsOf(html) !== runningScripts) {
+    if (isBack) {
+      window.location.reload() // the address bar already shows the page
+    } else {
+      saveScroll()
+      window.location.assign(finalUrl)
+    }
+    return
+  }
+
   // Keep the position of the page being left, for Back. (On Back, the entry has
   // already changed: what's on screen belongs to another entry.)
   if (!isBack) saveScroll()
@@ -182,7 +200,6 @@ async function _navigate(url: URL, isBack: boolean = false) {
   cleanupFns.forEach((fn) => fn())
   cleanupFns.clear()
 
-  const html = p.parseFromString(contents, "text/html")
   normalizeRelativeURLs(html, finalUrl)
 
   let title = html.querySelector("title")?.textContent

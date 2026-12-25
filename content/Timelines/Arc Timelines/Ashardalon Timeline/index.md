@@ -43,10 +43,10 @@ aliases:
 
 ### The Stake and the Tree
 
-- Ο Orog προδίδει τον Gulthias για δεύτερη φορά. Τον καρφώνει στην καρδιά με ένα παλούκι και τον θάβει κάτω από ένα ερειπωμένο φρούριο, το σημερινό [[H3|Sunless Citadel]]. Τώρα Dragon Priest είναι ο Orog.
+- Ο Orog προδίδει τον Gulthias για δεύτερη φορά. Τον καρφώνει στην καρδιά με ένα παλούκι και τον θάβει κάτω από ένα ερειπωμένο φρούριο, το σημερινό [[The Sunless Citadel|Sunless Citadel]]. Τώρα Dragon Priest είναι ο Orog.
 - Από το αίμα του Gulthias και τη φλόγα του δράκου φυτρώνει το Gulthias Tree.
 
-→ [[Major Events Timeline#The Betrayal of the Dragon Priest|Κεντρικό timeline]] · [[H3|The Sunless Citadel]]
+→ [[Major Events Timeline#The Betrayal of the Dragon Priest|Κεντρικό timeline]] · [[The Sunless Citadel]]
 
 <p class="etor-when"><span>🛡️</span>–198 WL · 551 AE</p>
 

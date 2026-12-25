@@ -148,7 +148,7 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > [!quest] The gates of Zosiel
 > Teleportation gates were found in the tomb of Zosiel, inactive. They say there is still loot in the dungeon too.
 >
-> - **Where:** Whispering Cairn, [[H7]].
+> - **Where:** [[Whispering Cairn]], [[H7]].
 > - **The job:** find a conduit of magical energy, fit it to the gates, and see where they lead.
 > - **What you need:** someone who knows magic well, someone for the traps, and [[Session 8 - The Tomb of Wind and Law|Session 8]] read beforehand.
 > - **Danger:** great. The last party came within a breath of death many times, and today the hex is held by forces of chaos.
@@ -170,7 +170,7 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > [!quest] The sickness of the necropolis
 > *“The necropolis is not cursed. It is sick. And it's contagious.”*
 >
-> - **Where:** Ruins of Eldarion, [[H14]].
+> - **Where:** [[Ruins of Eldarion]], [[H14]].
 > - **The job:** find out how the arcane blight spreads, and whether it can be cured. Anyone who went there and fell ill has something to tell.
 > - **What you need:** a healer or a cleric, gloves, and hands kept off the crystal.
 > - **Danger:** nothics live in the ruins, and the crystal makes people sick.
@@ -181,7 +181,7 @@ The board with the notices. Every sheet came from a [[Φήμες της ταβέ
 > [!quest] Stones that live
 > *“The blue crystals are not stones. They are something… alive.”*
 >
-> - **Where:** Ruins of Eldarion, [[H14]], where the veilstones are.
+> - **Where:** [[Ruins of Eldarion]], [[H14]], where the veilstones are.
 > - **The job:** stay a whole night next to a crystal, without touching it. Write down whether it changes, moves, or makes a sound.
 > - **What you need:** a mage, and guards for the night.
 > - **Danger:** the arcane blight, and the nothics that live in the ruins.

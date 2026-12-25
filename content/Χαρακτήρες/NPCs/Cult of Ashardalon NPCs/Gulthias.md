@@ -51,7 +51,7 @@ description: Ο high priest του Ashardalon, που πέθανε άνθρωπ�
 
 ## Τι ξέρουμε
 
-- **Η προδοσία.** Ο [[Orog]] τον πρόδωσε δύο φορές: την πρώτη με δηλητήριο, τη δεύτερη με ένα παλούκι στην καρδιά. Τον έθαψε κάτω από το [[H3|Sunless Citadel]], και πήρε τη θέση του.
+- **Η προδοσία.** Ο [[Orog]] τον πρόδωσε δύο φορές: την πρώτη με δηλητήριο, τη δεύτερη με ένα παλούκι στην καρδιά. Τον έθαψε κάτω από το [[The Sunless Citadel|Sunless Citadel]], και πήρε τη θέση του.
 - **Η επιστροφή.** Από το αίμα του φύτρωσε το Gulthias Tree. Όταν οι ήρωες το κατέστρεψαν, τον ελευθέρωσαν χωρίς να το ξέρουν. Λίγες εβδομάδες αργότερα τους πλησίασε στη [[H14|Νεκρόπολη]].
 - **Η Greyfield.** Έγινε αρχηγός της πόλης των εγκληματιών. Εκεί δέχτηκε τον [[Zagiza]], του είπε την ιστορία του και του ζήτησε το Staff of Power του [[Iriolarthas]], για να χτυπήσουν μαζί τον Orog.
 - **Τι θέλει.** Να πάρει από τον Orog τη μάσκα και το Orb of Red Dragonkind, που ελέγχει όσους κόκκινους δράκους βρίσκονται στην εμβέλειά του. Έτσι θα ξαναγίνει dragon priest του αφέντη του.
@@ -59,4 +59,4 @@ description: Ο high priest του Ashardalon, που πέθανε άνθρωπ�
 
 
 
-→ [[Ashardalon Timeline|Timeline: Ashardalon]] · [[H3|The Sunless Citadel]] · [[Session 8-5 - Greyfield|Session 8.5]] · [[Session 16 - The Siege of Greyfield|Session 16]]
+→ [[Ashardalon Timeline|Timeline: Ashardalon]] · [[The Sunless Citadel]] · [[Session 8-5 - Greyfield|Session 8.5]] · [[Session 16 - The Siege of Greyfield|Session 16]]

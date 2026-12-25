@@ -96,7 +96,7 @@ aliases:
 
 - Στο Ember Forge οι ήρωες σπάνε άλλη μία από τις σφραγίδες.
 
-→ [[H4|Ember Forge]] · [[Session 13 - Seal of the Ember Forge|Session 13]]
+→ [[Ember Forge]] · [[Session 13 - Seal of the Ember Forge|Session 13]]
 
 <p class="etor-when"><span>📜</span>Ιανουάριος 0006 WL</p>
 

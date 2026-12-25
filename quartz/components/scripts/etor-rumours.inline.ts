@@ -33,20 +33,23 @@ function collect(root: HTMLElement): Rumour[] {
 
 // The Questboard page, downloaded once per visit.
 const boards = new Map<string, Promise<Document>>()
+function readBoard(page: string, cache: RequestCache): Promise<Document> {
+  const board = fetch(page, { cache }).then(async (r) => {
+    if (!r.ok) throw new Error("HTTP " + r.status)
+    return new DOMParser().parseFromString(await r.text(), "text/html")
+  })
+  board.catch(() => boards.delete(page))
+  boards.set(page, board)
+  return board
+}
+
 async function readNotice(address: string): Promise<HTMLElement> {
   const url = new URL(address)
   const id = decodeURIComponent(url.hash.slice(1)) // "^q-roc", as Quartz writes the id of a block
   const page = url.origin + url.pathname
-  let board = boards.get(page)
-  if (!board) {
-    board = fetch(page).then(async (r) => {
-      if (!r.ok) throw new Error("HTTP " + r.status)
-      return new DOMParser().parseFromString(await r.text(), "text/html")
-    })
-    board.catch(() => boards.delete(page))
-    boards.set(page, board)
-  }
-  const found = (await board).getElementById(id)
+  const kept = await (boards.get(page) ?? readBoard(page, "default")).catch(() => undefined)
+  // The browser may still hold a copy from before the notice was posted: ask the site once more.
+  const found = kept?.getElementById(id) ?? (await readBoard(page, "reload")).getElementById(id)
   if (!found) throw new Error("no notice " + id)
   const notice = document.importNode(found, true)
   notice.removeAttribute("id")

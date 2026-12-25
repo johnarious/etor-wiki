@@ -443,16 +443,19 @@ export const ComponentResources: QuartzEmitterPlugin = () => {
 
         // Generate orchestrator: import all component scripts in parallel,
         // then import SPA router last (it dispatches the initial nav event)
+        // Etor: a script that doesn't arrive (a 503, a lost connection) is asked for once more, at
+        // another address because the browser remembers the failure of the first. If it still
+        // doesn't come, only its own feature is missing, not the rest of the page's.
         const componentImports = scriptFilenames
           .slice(0, -1)
-          .map((f) => `import("./${f}")`)
+          .map((f) => `load("./${f}")`)
           .join(",\n  ")
 
-        const spaImport = `await import("./${scriptFilenames[scriptFilenames.length - 1]}");`
-
-        postscript = [`await Promise.all([\n  ${componentImports}\n]);`, spaImport]
-          .filter(Boolean)
-          .join("\n")
+        postscript = [
+          `const load = (f) => import(f).catch(() => new Promise((r) => setTimeout(r, 1000)).then(() => import(f + "?again")));`,
+          `await Promise.allSettled([\n  ${componentImports}\n]);`,
+          `await load("./${scriptFilenames[scriptFilenames.length - 1]}");`,
+        ].join("\n")
       }
 
       const lightningTargets = {

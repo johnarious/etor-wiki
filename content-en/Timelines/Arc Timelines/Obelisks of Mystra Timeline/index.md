@@ -96,7 +96,7 @@ Everything that has happened around the Obelisks of Mystra, in order. For the gr
 
 - In the Ember Forge the heroes break one more of the seals.
 
-→ [[H4|Ember Forge]] · [[Session 13 - Seal of the Ember Forge|Session 13]]
+→ [[Ember Forge]] · [[Session 13 - Seal of the Ember Forge|Session 13]]
 
 <p class="etor-when"><span>📜</span>January 0006 WL</p>
 

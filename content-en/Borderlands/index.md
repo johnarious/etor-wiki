@@ -27,13 +27,13 @@ Each hex on the maps is 24 miles (39 km). Click a hex to see what is there. For 
 
 The forests, the hills and the swamps between [[Black Keep]] and the [[Caves of Chaos]]. **[[Borderlands/Outer Woods/index|The map]]**
 
-- **[[Borderlands/Outer Woods/Dungeons/index|Dungeons]]**: the [[Doomvault]], [[H3|The Sunless Citadel]], [[H4|Ember Forge]], [[H7|Whispering Cairn]] and others.
+- **[[Borderlands/Outer Woods/Dungeons/index|Dungeons]]**: the [[Doomvault]], [[The Sunless Citadel]], [[Ember Forge]], [[Whispering Cairn]] and others.
 
 ## Stolen Lands
 
 The land around [[Revenguard]], as far as [[Breakwater]] and the [[Titanwilds]]. **[[Borderlands/Stolen Lands/index|The map]]**
 
-- **[[Borderlands/Stolen Lands/Dungeons/index|Dungeons]]**: the [[E10|Temple of Nethys]].
+- **[[Borderlands/Stolen Lands/Dungeons/index|Dungeons]]**: the [[Temple of Nethys]].
 
 ## Other Areas
 

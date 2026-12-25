@@ -49,7 +49,7 @@ description: Η γη γύρω από τη Revenguard, που ανήκει στο
 | [[E5]] | **Upside-Down Oasis.** Μια όαση όπου το νερό ρέει προς τον ουρανό. |
 | [[E6]] | **The Library of Standing Dust.** Λόφοι από απολιθωμένα βιβλία και μια πέτρινη άρπα 15 μέτρων. |
 | [[E9]] | **Scalehollow.** Ένα χωριό από dragonborn και kobolds. |
-| [[E10]] | **Temple of Nethys.** Ένας ναός σε πύργο, που φύλαγε τον Disk of the Eclipse. |
+| [[E10]] | **[[Temple of Nethys]].** Ένας ναός σε πύργο, που φύλαγε τον Disk of the Eclipse. |
 
 ## Τόποι
 

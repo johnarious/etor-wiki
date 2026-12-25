@@ -71,18 +71,18 @@ aliases:
 - Ο Orog ζηλεύει τον Gulthias και δηλητηριάζει το δισκοπότηρο. Οι περισσότεροι της cult πεθαίνουν.
 - Το σώμα του Gulthias απορροφά μέρος της φλόγας της Cinder Heart, και γίνεται vampire.
 
-→ [[H3|The Sunless Citadel]] · [[Session 8-5 - Greyfield|Session 8.5]]
+→ [[The Sunless Citadel]] · [[Session 8-5 - Greyfield|Session 8.5]]
 
 <p class="etor-when"><span>🌑</span>–198 WL · 551 AE</p>
 
 ### The Betrayal of the Dragon Priest
 
-- Ο Orog προδίδει ξανά τον Gulthias και τον καρφώνει κάτω από ένα ερειπωμένο φρούριο, που αργότερα θα το πουν [[H3|Sunless Citadel]].
+- Ο Orog προδίδει ξανά τον Gulthias και τον καρφώνει κάτω από ένα ερειπωμένο φρούριο, που αργότερα θα το πουν [[The Sunless Citadel|Sunless Citadel]].
 - Από το αίμα του Gulthias και τη φλόγα του Ashardalon φυτρώνει το Gulthias Tree, ένα βαμπιρικό φυτό.
 - Οι paladins του Order of the Dragonslayers, το τάγμα του Bahamut, κλείνουν τον Orog σε έναν τάφο και τον σφραγίζουν κάτω από το φρούριο. Η cult διαλύεται.
 - Την ίδια χρονιά ο Zellix Phor εισβάλλει στην Ashe. H Ashe γίνεται η Zyrraketh.
 
-→ [[#Ο κόσμος που χάσατε]] · [[H3|The Sunless Citadel]]
+→ [[#Ο κόσμος που χάσατε]] · [[The Sunless Citadel]]
 
 <p class="etor-when"><span>🌲</span>–30 WL · 719 AE</p>
 
@@ -117,7 +117,7 @@ aliases:
 
 - Το Sunless Citadel ξαναβρίσκεται. Οι ήρωες καταστρέφουν το Gulthias Tree, και έτσι ελευθερώνουν από τις φυλακές τους και τον Orog και τον Gulthias.
 
-→ [[H3|The Sunless Citadel]] · [[Session 1 - The Sunless Truth|Session 1]]
+→ [[The Sunless Citadel]] · [[Session 1 - The Sunless Truth|Session 1]]
 
 <p class="etor-when"><span>👑</span>1/12/0005 WL</p>
 

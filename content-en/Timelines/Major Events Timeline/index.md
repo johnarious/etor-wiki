@@ -71,18 +71,18 @@ The smaller stories have the [[Arc Timelines]]: [[Ashardalon Timeline|Ashardalon
 - Orog envies Gulthias and poisons the chalice. Most of the cult die.
 - Gulthias's body absorbs part of the flame of the Cinder Heart, and he becomes a vampire.
 
-→ [[H3|The Sunless Citadel]] · [[Session 8-5 - Greyfield|Session 8.5]]
+→ [[The Sunless Citadel]] · [[Session 8-5 - Greyfield|Session 8.5]]
 
 <p class="etor-when"><span>🌑</span>–198 WL · 551 AE</p>
 
 ### The Betrayal of the Dragon Priest
 
-- Orog betrays Gulthias again and stakes him beneath a ruined fortress, later to be called the [[H3|Sunless Citadel]].
+- Orog betrays Gulthias again and stakes him beneath a ruined fortress, later to be called the [[The Sunless Citadel|Sunless Citadel]].
 - From the blood of Gulthias and the flame of Ashardalon grows the Gulthias Tree, a vampiric plant.
 - The paladins of the Order of the Dragonslayers, the order of Bahamut, shut Orog in a tomb and seal him beneath the fortress. The cult falls apart.
 - In the same year, Zellix Phor invades Ashe. Ashe now turns into Zyrraketh.
 
-→ [[#The World You Lost]] · [[H3|The Sunless Citadel]]
+→ [[#The World You Lost]] · [[The Sunless Citadel]]
 
 <p class="etor-when"><span>🌲</span>–30 WL · 719 AE</p>
 
@@ -117,7 +117,7 @@ The smaller stories have the [[Arc Timelines]]: [[Ashardalon Timeline|Ashardalon
 
 - The Sunless Citadel is found again. The heroes destroy the Gulthias Tree, and by doing so free both Orog and Gulthias from their prisons.
 
-→ [[H3|The Sunless Citadel]] · [[Session 1 - The Sunless Truth|Session 1]]
+→ [[The Sunless Citadel]] · [[Session 1 - The Sunless Truth|Session 1]]
 
 <p class="etor-when"><span>👑</span>1/12/0005 WL</p>
 

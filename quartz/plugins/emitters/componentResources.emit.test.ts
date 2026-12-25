@@ -25,7 +25,7 @@ registerHooks({
       }
     }
     if (/\.inline\.ts$/.test(url)) {
-      const js = `window.__stub_${name} = 1`
+      const js = `window.__stub_${name.replace(/\W/g, "_")} = 1`
       return {
         format: "module",
         source: `export default ${JSON.stringify(js)}`,
@@ -114,8 +114,11 @@ async function emit(
 
 /** The script files postscript.js imports, in its order, with whether each is awaited alone. */
 function importedScripts(postscript: string) {
-  return [...postscript.matchAll(/import\("\.\/([^"]+)"\)/g)].map((m) => m[1])
+  return [...postscript.matchAll(/load\("\.\/([^"]+)"\)/g)].map((m) => m[1])
 }
+
+/** The wiki's own scripts (etor-*.inline.ts), which the tests of Quartz don't know about. */
+const isEtor = (content: string) => content.includes("__stub_etor")
 
 describe("ComponentResources emitter", () => {
   test("production: content-hashed index.css / prescript / postscript, named in ctx.hashedResourceNames", async () => {
@@ -134,7 +137,7 @@ describe("ComponentResources emitter", () => {
   test("production: postscript loads component scripts in parallel and the SPA router last", async () => {
     const { ctx, written, read } = await emit({ prefetch: "hover" })
     const postscript = read(ctx.hashedResourceNames!["postscript.js"])
-    const scripts = importedScripts(postscript)
+    const scripts = importedScripts(postscript).filter((s) => !isEtor(read(s)))
     for (const s of scripts) {
       assert.match(s, /^static\/scripts\/script-\d+-[0-9a-f]{8}\.js$/)
       assert.ok(written.includes(s), s)
@@ -164,10 +167,10 @@ describe("ComponentResources emitter", () => {
     // all but the router are imported together; the router (which dispatches the first `nav`)
     // only after they all registered their listeners
     const last = scripts[scripts.length - 1]
-    const [parallel, rest] = postscript.split(`await import("./${last}")`)
-    assert.ok(parallel.startsWith("await Promise.all(["), postscript)
+    const [parallel, rest] = postscript.split(`await load("./${last}")`)
+    assert.ok(parallel.includes("\nawait Promise.allSettled(["), postscript)
     assert.ok(!parallel.includes("__stub_spa") && !parallel.includes(last), postscript)
-    for (const s of scripts.slice(0, -1)) assert.ok(parallel.includes(`import("./${s}")`), s)
+    for (const s of scripts.slice(0, -1)) assert.ok(parallel.includes(`load("./${s}")`), s)
     assert.equal(rest.trim(), ";")
   })
 
@@ -285,7 +288,7 @@ describe("ComponentResources emitter", () => {
     const postscript = read(ctx.hashedResourceNames!["postscript.js"])
     const AsyncFunction = (async () => {}).constructor as new (code: string) => unknown
     assert.doesNotThrow(() => new AsyncFunction(postscript), postscript)
-    assert.equal(importedScripts(postscript).length, 5)
+    assert.equal(importedScripts(postscript).filter((s) => !isEtor(read(s))).length, 5)
   })
 
   test("without component CSS no component stylesheet is emitted", async () => {
@@ -308,7 +311,7 @@ describe("analytics scripts", () => {
     )
     const scripts = importedScripts(read(ctx.hashedResourceNames!["postscript.js"])).map(read)
     // the analytics script(s), before the router
-    const ours = scripts.slice(0, -1)
+    const ours = scripts.slice(0, -1).filter((s) => !isEtor(s))
     const loaded: { src: string; attributes: Record<string, string> }[] = []
     const element = () => ({
       attributes: {} as Record<string, string>,

@@ -53,17 +53,17 @@ For the ones nobody has explored, see [[Ανεξερεύνητα hexes|what it t
 | --- | --- |
 | [[H1]] | **Sacrificial Pedestal.** A rock with runes, a stone golem, a shrine of Chauntea. |
 | [[H2]] | **Silver Statue.** A silver statue, a waterfall with harpies, manticores. |
-| [[H3]] | **The Sunless Citadel.** A fortress buried in a rift in the earth. |
-| [[H4]] | **Old Battle-Scarred Oak.** A burned oak that never stops smoking. The entrance to the Ember Forge. |
-| [[H5]] | **Temple of Chauntea.** Spider webs and a temple in the swamp. Forces of chaos. |
+| [[H3]] | **[[The Sunless Citadel]].** A fortress buried in a rift in the earth. |
+| [[H4]] | **Old Battle-Scarred Oak.** A burned oak that never stops smoking. The entrance to the [[Ember Forge]] was found there. |
+| [[H5]] | **[[The Swamp Temple of Chauntea\|Temple of Chauntea]].** Spider webs and a temple in the swamp. Forces of chaos. |
 | [[H6]] | **Collapsed Mine.** A mine and the tomb of Elishar. |
-| [[H7]] | **Whispering Cairn.** An abandoned village and a dungeon. Forces of chaos. |
+| [[H7]] | **[[Whispering Cairn]].** An abandoned village and a dungeon. Forces of chaos. |
 | [[H8]] | Swamp. Unexplored. Forces of chaos. |
 | [[H9]] | Forest. Unexplored. |
 | [[H10]] | **The Shattered Obelisk.** The black obelisk. |
 | [[H11]] | **The Needle.** A structure that reaches the sky. Forces of chaos. |
 | [[H13]] | Hills. Unexplored. |
-| [[H14]] | **Ruins of Eldarion.** The Necropolis of Eldarion and Illfelin. |
+| [[H14]] | **[[Ruins of Eldarion]].** The Necropolis of Eldarion and Illfelin. |
 | [[H21]] | Hills south of Revenguard. Unexplored. |
 | [[O1]] | Wooded slopes. Unexplored. |
 | [[O2]] | Hills. Unexplored. |
