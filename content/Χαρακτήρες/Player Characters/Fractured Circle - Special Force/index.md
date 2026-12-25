@@ -25,6 +25,16 @@ aliases:
 | [[Valu]] | 2 | Βασίλης Αλ. | Γέρος goliath, γιατρός της Everhope και cleric του Loki. |
 | [[Zodos]] | 0 | Αλέξ | Πρώην φύλακας της Honor Guard. Ψάχνει τον μέντορά του, τον Moleth, και το artifact που χάθηκε μαζί του. |
 
+## Shared inventory
+
+Ό,τι ανήκει σε όλη την ομάδα. Αν βρείτε, δώσετε ή ξοδέψετε κάτι, πείτε το στον DM για να αλλάξει εδώ.
+
+| Αντικείμενο | Πόσα | Ποιος το κρατάει | Σημειώσεις |
+| --- | :---: | --- | --- |
+| Glyph key | 1 | – | Από τον [[Severin Hale]]. Ανοίγει τις πύλες του [[Doomvault]] στις ζώνες όπου είναι attuned ([[Session 29 - Η Αίθουσα των Πυλών\|Session 29]]). |
+| Glyph key της troll | 1 | – | Δώρο από τη troll των [[Forests of Slaughter]], όταν έγινε η συμμαχία ([[Session 30 - Masters Domain\|Session 30]]). |
+| Ο χάρτης του Κύκλου | 1 | – | Ο χάρτης του [[Doomvault]] που τους έδωσε ο [[Severin Hale]]. |
+
 ## Personal quests
 
 Ένα personal quest δίνει 1 Plot Point για κάθε session που προσπαθείτε να το πετύχετε.

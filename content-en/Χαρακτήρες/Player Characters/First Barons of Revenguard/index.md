@@ -37,6 +37,14 @@ The second column shows each character's [[Plot Points]]. We update them after e
 | Kujo | Alex | Level 3 Fighter, Level 10 Bladesinger | [[Session 18 - Save Kujo\|Session 18]] |
 | Majin | Alex | Level 9 Wood Elf Warlock | [[Session 9 - Spire of Iriolarthas\|Session 9]] |
 
+## Shared inventory
+
+What belongs to the whole party. If you find, give away or use up something, tell the DM so that it changes here.
+
+| Item | Qty | Who holds it | Notes |
+| --- | :---: | --- | --- |
+| *Nothing written down yet* | – | – | – |
+
 ## Personal quests
 
 A personal quest gives 1 Plot Point for every session in which you try to achieve it, and some give a bonus when they are completed.

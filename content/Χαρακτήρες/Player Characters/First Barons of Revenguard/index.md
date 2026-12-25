@@ -37,6 +37,14 @@ aliases:
 | Kujo | Αλέξ | Level 3 Fighter, Level 10 Bladesinger | [[Session 18 - Save Kujo\|Session 18]] |
 | Majin | Αλέξ | Level 9 Wood Elf Warlock | [[Session 9 - Spire of Iriolarthas\|Session 9]] |
 
+## Shared inventory
+
+Ό,τι ανήκει σε όλη την ομάδα. Αν βρείτε, δώσετε ή ξοδέψετε κάτι, πείτε το στον DM για να αλλάξει εδώ.
+
+| Αντικείμενο | Πόσα | Ποιος το κρατάει | Σημειώσεις |
+| --- | :---: | --- | --- |
+| *Δεν έχει γραφτεί τίποτα ακόμα* | – | – | – |
+
 ## Personal quests
 
 Ένα personal quest δίνει 1 Plot Point για κάθε session που προσπαθείτε να το πετύχετε, και κάποια δίνουν bonus όταν ολοκληρωθούν.

@@ -39,6 +39,8 @@ Every coloured name is a link. Click it, or hover over it for a quick look.
 
 ## Whispers of the Borderlands
 
+- **[[Questboard]]**: adventuring jobs that came from the rumours.
+- **[[Ανεξερεύνητα hexes|Unexplored Hexes]]**: where nobody has been yet, and what it takes to go there.
 - **[[Φήμες της ταβέρνας|Tavern Rumours]]**: what people say in the taverns. Some rumours are true and some are lies.
 - **[[Η πόλη του κρυστάλλου|The Crystal City]]**: “Everyone is looking for the crystal city. Nobody asks why it was lost.”
 - **[[Η καρδιά που χτυπάει ακόμα|The Heart That Still Beats]]**: “Every so often, the ground beneath Black Keep trembles. Like a pulse.”

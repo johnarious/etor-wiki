@@ -41,6 +41,8 @@ The hexes at the bottom of the map (O1–O11 and H21) are the same as the hexes 
 
 ## The hexes
 
+Nobody has explored E3, E4, E7 and E8: see [[Ανεξερεύνητα hexes|what it takes to go there]]. For jobs, see the [[Questboard]].
+
 | Hex | What is there |
 | --- | --- |
 | [[E1]] | **Farmlands.** Farmland north of Revenguard. It has been cleared. |

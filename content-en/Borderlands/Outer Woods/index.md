@@ -48,6 +48,8 @@ Some hexes have two codes, e.g. O3 (H15). They are the same place.
 
 ## The hexes
 
+For the ones nobody has explored, see [[Ανεξερεύνητα hexes|what it takes to go there]]. For jobs, see the [[Questboard]].
+
 | Hex | What is there |
 | --- | --- |
 | [[H1]] | **Sacrificial Pedestal.** A rock with runes, a stone golem, a shrine of Chauntea. |

@@ -61,6 +61,20 @@ Drow elf, 250 χρονών, arcane trickster (mark of handling).
 - Ο στόχος μου είναι ξεκάθαρος. Να μάθω την αλήθεια, να σκοτώσω την Tsunyasa, να βρω τον Mergrim, και να μάθω τι έγινε ο Elios.
 - Phaia / Λευκή Μάσκα???
 
+## Inventory
+
+> [!item] Tome of the Stilled Tongue
+> *Wondrous item, legendary. Θέλει attunement από wizard. 5 lb.*
+>
+> Ένας χοντρός δερματόδετος τόμος, με μια ξεραμένη γλώσσα καρφωμένη στο εξώφυλλο. Υπάρχουν πέντε τέτοιοι τόμοι, και κανείς δεν ξέρει ποιος είναι ο πρώτος. Λένε ότι η γλώσσα του πρώτου ήταν ενός υπηρέτη που πρόδωσε τον Vecna, τον lich-θεό των μυστικών. Οι άλλες τέσσερις ήταν μάγων που τα έβαλαν μαζί του. Οι πρώτες σελίδες είναι γεμάτες γράμματα που δεν διαβάζονται. Οι υπόλοιπες είναι λευκές.
+>
+> - **Spellbook και focus.** Με attunement, ο τόμος γίνεται spellbook και arcane focus.
+> - **Βουβό spell.** Όσο τον κρατάτε, κάνετε με bonus action ένα spell που είναι γραμμένο μέσα, χωρίς spell slot και χωρίς verbal ή somatic components. Μία φορά, ως την επόμενη αυγή.
+> - **Η γλώσσα βγαίνει.** Όποιος έχει attunement μπορεί να την αφαιρέσει. Τότε σβήνονται για πάντα όλα τα spells του τόμου.
+> - **Κάποιος κοιτάζει.** Ο Vecna βλέπει όποιον χρησιμοποιεί τον τόμο. Μερικές φορές τα μεσάνυχτα εμφανίζεται μέσα ένα αινιγματικό μήνυμα, και σβήνει μόλις το διαβάσετε.
+>
+> *Dungeon Master's Guide (2014), σελ. 208.*
+
 ## Backpack / Special items
 
 <div class="pc-box"><textarea class="pc-note" data-key="severin-backpack" rows="8" aria-label="Backpack / Special items: Sehrevin" placeholder="Εξοπλισμός, special items, χρυσός..."></textarea></div>

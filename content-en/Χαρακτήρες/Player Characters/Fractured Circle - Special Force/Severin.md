@@ -61,6 +61,20 @@ Drow elf, 250 years old, arcane trickster (mark of handling).
 - My goal is clear. Find the truth, kill Tsunyasa, find Mergrim, and find what happened to Elios.
 - Phaia / White Mask???
 
+## Inventory
+
+> [!item] Tome of the Stilled Tongue
+> *Wondrous item, legendary. Requires attunement by a wizard. 5 lb.*
+>
+> A heavy leather volume with a dried tongue pinned to its cover. There are five such tomes, and nobody knows which one came first. They say the first tongue belonged to a servant who betrayed Vecna, the lich-god of secrets. The other four came from mages who stood against him. The first pages are full of writing that nobody can read. The rest are blank.
+>
+> - **Spellbook and focus.** With attunement, the tome becomes your spellbook and arcane focus.
+> - **Silent spell.** While you hold it, you can use a bonus action to cast a spell written inside, with no spell slot and no verbal or somatic components. Once, until the next dawn.
+> - **The tongue comes off.** Whoever is attuned can remove it. All the spells in the tome are then gone forever.
+> - **Someone is watching.** Vecna sees whoever uses the tome. Sometimes, at midnight, a cryptic message appears inside, and fades once you have read it.
+>
+> *Dungeon Master's Guide (2014), p. 208.*
+
 ## Backpack / Special items
 
 <div class="pc-box"><textarea class="pc-note" data-key="severin-backpack" rows="8" aria-label="Backpack / Special items: Sehrevin" placeholder="Equipment, special items, gold..."></textarea></div>

@@ -20,6 +20,14 @@ The second column shows each character's [[Plot Points]]. We update them after e
 | [[Rhinar]] | 2 | Alex | A barbarian who grew up among the megafauna of the Titanwilds. |
 | [[Sir Godric]] | 2 | Giorgos | Paladin, Swordlord of Bratia, a husband and a father. |
 
+## Shared inventory
+
+What belongs to the whole party. If you find, give away or use up something, tell the DM so that it changes here.
+
+| Item | Qty | Who holds it | Notes |
+| --- | :---: | --- | --- |
+| *Nothing written down yet* | – | – | – |
+
 ## Personal quests
 
 A personal quest gives 1 Plot Point for every session in which you try to achieve it.

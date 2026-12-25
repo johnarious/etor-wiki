@@ -20,6 +20,14 @@ description: Το party της Adventurer Guild of Revenguard.
 | [[Rhinar]] | 2 | Αλέξ | Barbarian που μεγάλωσε ανάμεσα στη megafauna των Titanwilds. |
 | [[Sir Godric]] | 2 | Γιώργος | Paladin, Swordlord of Bratia, σύζυγος και πατέρας. |
 
+## Shared inventory
+
+Ό,τι ανήκει σε όλη την ομάδα. Αν βρείτε, δώσετε ή ξοδέψετε κάτι, πείτε το στον DM για να αλλάξει εδώ.
+
+| Αντικείμενο | Πόσα | Ποιος το κρατάει | Σημειώσεις |
+| --- | :---: | --- | --- |
+| *Δεν έχει γραφτεί τίποτα ακόμα* | – | – | – |
+
 ## Personal quests
 
 Ένα personal quest δίνει 1 Plot Point για κάθε session που προσπαθείτε να το πετύχετε.

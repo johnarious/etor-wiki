@@ -859,6 +859,64 @@ $etor-folder-icons: (
   color: #fff;
   background: color-mix(in srgb, var(--accent) 45%, transparent);
 }
+article .callout.callout[data-callout="quest"],
+article .callout.callout[data-callout="item"] {
+  margin: 1.1rem 0;
+  border: 1px solid var(--etor-line);
+}
+article .callout.callout[data-callout="quest"] {
+  --callout-color: #e0a526;
+  --callout-icon: var(--callout-icon-abstract);
+}
+article .callout.callout[data-callout="item"] {
+  --callout-color: #e07842;
+  --callout-icon: var(--callout-icon-tip);
+}
+article .callout.callout[data-callout="quest"] .callout-title,
+article .callout.callout[data-callout="item"] .callout-title {
+  font-family: var(--etor-display);
+  font-size: 1.2rem;
+}
+article .callout.callout[data-callout="quest"] ul {
+  list-style: none;
+  padding-left: 0;
+}
+article .callout.callout[data-callout="quest"] li {
+  margin: 0.25rem 0;
+}
+.etor-forge-section {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 1.5rem 0 0 !important;
+  font-size: 1.25rem;
+  white-space: nowrap;
+  color: var(--h2-color) !important;
+}
+.etor-forge-section + .etor-forge-list {
+  margin-top: 0.5rem;
+}
+.etor-forge-fold {
+  border-top: 1px solid var(--etor-line);
+}
+.etor-forge-fold summary {
+  padding: 0.55rem 0;
+  font-weight: 700;
+  color: var(--h3-color);
+  cursor: pointer;
+}
+.etor-forge-fold ul {
+  margin: 0 0 1rem;
+}
+.etor-forge-names {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 0.4rem 1rem;
+  margin: 1.1rem 0 !important;
+  font-family: var(--etor-display);
+  font-size: 1.15rem;
+  color: var(--h1-color);
+}
 .etor-forge-bar {
   display: flex;
   flex-wrap: wrap;
