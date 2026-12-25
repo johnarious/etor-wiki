@@ -1,5 +1,5 @@
 ---
-title: Cult of Ashardalon
+title: Cult of Ashardalon (Διαλυμένη)
 description: Ο κόκκινος δράκος Ashardalon, και οι δύο ιερείς της cult του.
 ---
 
