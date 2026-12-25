@@ -41,6 +41,11 @@ description: Τα δάση, οι λόφοι και οι βάλτοι ανάμε�
 
 Μερικά hexes έχουν δύο κωδικούς, π.χ. O3 (H15). Είναι το ίδιο μέρος.
 
+<div class="etor-cards">
+<a class="etor-card" href="Borderlands/Outer Woods/Kingdoms/index" data-no-popover="true"><img src="black-keep-map.jpg" alt=""><span class="etor-card-label">Βασίλεια<span class="etor-card-text">Kingdom of Black Keep.</span></span></a>
+<a class="etor-card" href="Borderlands/Outer Woods/Dungeons/index" data-no-popover="true"><img src="doomvault-map.webp" alt=""><span class="etor-card-label">Dungeons<span class="etor-card-text">Το Doomvault και άλλα.</span></span></a>
+</div>
+
 ## Τα hexes
 
 | Hex | Τι υπάρχει |

@@ -5,7 +5,7 @@ aliases:
   - Doomvault Timeline
 ---
 
-Everything that has happened around the [[Doomvault]], in order. For the great events of the world, see the [[Η ιστορία ως τώρα#Timeline|main timeline]].
+Everything that has happened around the [[Doomvault]], in order. For the great events of the world, see the [[Major Events Timeline#Timeline|main timeline]].
 
 <div class="etor-timeline">
 
@@ -25,7 +25,7 @@ Everything that has happened around the [[Doomvault]], in order. For the great e
 - The elves kill Mystra, and the experiments inside the stronghold grow wilder. The place takes the name it has today: [[Doomvault]].
 - Kazit Gul never truly dies. He becomes a demilich.
 
-→ [[Η ιστορία ως τώρα#The War of the Magi|Main timeline]] · [[Session 29 - Η Αίθουσα των Πυλών|Session 29]]
+→ [[Major Events Timeline#The War of the Magi|Main timeline]] · [[Session 29 - Η Αίθουσα των Πυλών|Session 29]]
 
 <p class="etor-when"><span>🎭</span>Recent years</p>
 

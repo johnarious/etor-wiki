@@ -13,6 +13,7 @@ import prefetchScript from "../../components/scripts/prefetch.inline"
 // @ts-ignore
 import etorNotesScript from "../../components/scripts/etor-notes.inline"
 import etorForgeScript from "../../components/scripts/etor-forge.inline"
+import etorEnchantScript from "../../components/scripts/etor-enchant.inline"
 import etorRumoursScript from "../../components/scripts/etor-rumours.inline"
 import etorDiscordScript from "../../components/scripts/etor-discord.inline"
 import etorLangScript from "../../components/scripts/etor-lang.inline"
@@ -126,6 +127,7 @@ function addGlobalPageResources(ctx: BuildCtx, componentResources: ComponentReso
   // Etor: the note boxes of the Player Characters pages (before the router dispatches `nav`)
   componentResources.afterDOMLoaded.push(etorNotesScript)
   componentResources.afterDOMLoaded.push(etorForgeScript)
+  componentResources.afterDOMLoaded.push(etorEnchantScript)
   componentResources.afterDOMLoaded.push(etorRumoursScript)
   componentResources.afterDOMLoaded.push(etorDiscordScript)
   // Etor: Greek / English, before the page is drawn

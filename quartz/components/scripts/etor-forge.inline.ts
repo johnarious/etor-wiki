@@ -5,8 +5,7 @@
 // so only the Forge page downloads them, and in English in etor-forge.en.json.
 // Everything runs in the player's browser.
 
-// The English site is built from the same script: pick the text by the page's language.
-const say = (el: string, en: string) => (document.documentElement.lang === "en" ? en : el)
+import { copyButton, el, mount, say, select, tabbed } from "./etor-ui"
 
 type Gender = "m" | "f"
 type Race = {
@@ -56,29 +55,6 @@ type Char = {
   values: Record<string, string>
 }
 
-let dataPromise: Promise<ForgeData> | null = null
-
-// data-basepath is "" at the site root, else e.g. "/etor-wiki" (no trailing slash).
-function staticUrl(): string {
-  const base = document.body.dataset.basepath ?? ""
-  return new URL(base.replace(/\/+$/, "") + "/static/", location.href).href
-}
-
-function loadData(): Promise<ForgeData> {
-  if (!dataPromise) {
-    dataPromise = fetch(staticUrl() + say("etor-forge.json", "etor-forge.en.json"))
-      .then((r) => {
-        if (!r.ok) throw new Error("HTTP " + r.status)
-        return r.json() as Promise<ForgeData>
-      })
-      .catch((e) => {
-        dataPromise = null
-        throw e
-      })
-  }
-  return dataPromise
-}
-
 const rnd = (n: number) => Math.floor(Math.random() * n)
 const pick = <T,>(a: T[]): T => a[rnd(a.length)]
 const between = (lo: number, hi: number) => lo + rnd(hi - lo + 1)
@@ -91,13 +67,6 @@ function pickSome<T>(a: T[], n: number): T[] {
 
 // Texts carry {masculine|feminine} word pairs; pick the one that fits the character.
 const gx = (text: string, g: Gender) => text.replace(/\{([^{}|]+)\|([^{}|]+)\}/g, (_m, a: string, b: string) => (g === "f" ? b : a))
-
-function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: string): HTMLElementTagNameMap[K] {
-  const e = document.createElement(tag)
-  if (cls) e.className = cls
-  if (text !== undefined) e.textContent = text
-  return e
-}
 
 // The fields of a character, in display order. Each can be rolled again on its own.
 const FIELDS: { key: string; label: string }[] = [
@@ -249,20 +218,6 @@ function charText(d: ForgeData, c: Char): string {
   return lines.join("\n")
 }
 
-function select(label: string, name: string, options: [string, string][]): HTMLLabelElement {
-  const wrap = el("label", "etor-forge-field")
-  wrap.append(el("span", "etor-forge-field-label", label))
-  const s = el("select")
-  s.name = name
-  for (const [value, text] of options) {
-    const o = el("option", undefined, text)
-    o.value = value
-    s.append(o)
-  }
-  wrap.append(s)
-  return wrap
-}
-
 // The races, in the groups of the data.
 function raceSelect(d: ForgeData): HTMLLabelElement {
   const wrap = select("Race", "race", [["", say("Τυχαία", "Random")]])
@@ -312,18 +267,7 @@ function renderResult(box: HTMLElement, d: ForgeData, c: Char) {
     c.values.name = roll(d, c, "name")
     head.querySelector(".etor-forge-name")!.textContent = c.values.name
   })
-  const copy = el("button", "etor-forge-btn ghost", say("Αντιγραφή", "Copy"))
-  copy.type = "button"
-  copy.addEventListener("click", async () => {
-    try {
-      await navigator.clipboard.writeText(charText(d, c))
-      copy.textContent = say("Αντιγράφηκε ✓", "Copied ✓")
-    } catch {
-      copy.textContent = say("Δεν έγινε αντιγραφή", "Could not copy")
-    }
-    setTimeout(() => (copy.textContent = say("Αντιγραφή", "Copy")), 1800)
-  })
-  bar.append(nameAgain, copy)
+  bar.append(nameAgain, copyButton(() => charText(d, c)))
   box.append(bar)
 }
 
@@ -411,75 +355,42 @@ function renderLibrary(root: HTMLElement, d: ForgeData) {
       },
     ],
   ]
-  const nav = el("div", "etor-forge-tabs")
-  nav.setAttribute("role", "tablist")
-  const panel = el("div", "etor-forge-panel")
-  tabs.forEach(([label, build], i) => {
-    const b = el("button", "etor-forge-tab", label)
-    b.type = "button"
-    b.setAttribute("role", "tab")
-    b.addEventListener("click", () => {
-      nav.querySelectorAll(".etor-forge-tab").forEach((t) => t.classList.remove("active"))
-      b.classList.add("active")
-      panel.replaceChildren(build())
-    })
-    nav.append(b)
-    if (i === 0) {
-      b.classList.add("active")
-      panel.append(build())
-    }
-  })
-  root.append(el("h3", "etor-forge-lib-title", say("Όλες οι ιδέες", "All the ideas")), nav, panel)
+  root.append(el("h3", "etor-forge-lib-title", say("Όλες οι ιδέες", "All the ideas")), ...tabbed(tabs))
 }
 
-async function setupForge() {
-  for (const root of Array.from(document.querySelectorAll<HTMLElement>(".etor-forge"))) {
-    if (root.closest(".popover") || root.dataset.ready === "1") continue
-    root.dataset.ready = "1"
-    root.replaceChildren(el("p", "etor-forge-loading", say("Φορτώνει…", "Loading…")))
-    let d: ForgeData
-    try {
-      d = await loadData()
-    } catch {
-      root.replaceChildren(el("p", "etor-forge-loading", say("Δεν φόρτωσαν οι ιδέες. Ανανεώστε τη σελίδα.", "The ideas did not load. Refresh the page.")))
-      root.dataset.ready = ""
-      continue
-    }
-    root.replaceChildren()
-    const form = el("div", "etor-forge-controls")
-    const raceSel = raceSelect(d)
-    const clsSel = select("Class", "cls", [["", say("Τυχαία", "Random")], ...Object.keys(d.classes).map((c) => [c, c] as [string, string])])
-    const originSel = select(say("Καταγωγή", "Origin"), "origin", [["", say("Τυχαία", "Random")], ...d.origins.map((o) => [o.id, `${o.name} (${o.world})`] as [string, string])])
-    const genderSel = select(say("Φύλο", "Gender"), "gender", [["", say("Τυχαίο", "Random")], ["m", d.genders.m], ["f", d.genders.f]])
-    const go = el("button", "etor-forge-btn", say("✦ Σφυρηλάτησε", "✦ Forge"))
-    go.type = "button"
-    form.append(raceSel, clsSel, originSel, genderSel, go)
-    const result = el("div", "etor-forge-result")
-    const value = (w: HTMLLabelElement) => w.querySelector("select")!.value
-    const forge = () => {
-      const c = newChar(d, { race: value(raceSel), cls: value(clsSel), origin: value(originSel), gender: value(genderSel) })
-      renderResult(result, d, c)
-    }
-    // The race decides which homelands are open; one that no longer fits goes back to random.
-    raceSel.addEventListener("change", () => {
-      const origins = originSel.querySelector("select")!
-      const race = value(raceSel)
-      for (const option of Array.from(origins.options)) {
-        const o = d.origins.find((x) => x.id === option.value)
-        option.disabled = !!o && !!race && !canBeFrom(d, o, race)
-      }
-      if (origins.selectedOptions[0]?.disabled) origins.value = ""
-    })
-    go.addEventListener("click", forge)
-    root.append(form, result)
-    forge()
-    renderLibrary(root, d)
+function render(root: HTMLElement, d: ForgeData) {
+  const form = el("div", "etor-forge-controls")
+  const raceSel = raceSelect(d)
+  const clsSel = select("Class", "cls", [["", say("Τυχαία", "Random")], ...Object.keys(d.classes).map((c) => [c, c] as [string, string])])
+  const originSel = select(say("Καταγωγή", "Origin"), "origin", [["", say("Τυχαία", "Random")], ...d.origins.map((o) => [o.id, `${o.name} (${o.world})`] as [string, string])])
+  const genderSel = select(say("Φύλο", "Gender"), "gender", [["", say("Τυχαίο", "Random")], ["m", d.genders.m], ["f", d.genders.f]])
+  const go = el("button", "etor-forge-btn", say("✦ Σφυρηλάτησε", "✦ Forge"))
+  go.type = "button"
+  form.append(raceSel, clsSel, originSel, genderSel, go)
+  const result = el("div", "etor-forge-result")
+  const value = (w: HTMLLabelElement) => w.querySelector("select")!.value
+  const forge = () => {
+    const c = newChar(d, { race: value(raceSel), cls: value(clsSel), origin: value(originSel), gender: value(genderSel) })
+    renderResult(result, d, c)
   }
+  // The race decides which homelands are open; one that no longer fits goes back to random.
+  raceSel.addEventListener("change", () => {
+    const origins = originSel.querySelector("select")!
+    const race = value(raceSel)
+    for (const option of Array.from(origins.options)) {
+      const o = d.origins.find((x) => x.id === option.value)
+      option.disabled = !!o && !!race && !canBeFrom(d, o, race)
+    }
+    if (origins.selectedOptions[0]?.disabled) origins.value = ""
+  })
+  go.addEventListener("click", forge)
+  root.append(form, result)
+  forge()
+  renderLibrary(root, d)
 }
 
-document.addEventListener("nav", () => {
-  setupForge()
-})
+const setupForge = () => mount<ForgeData>("etor-forge", "etor-forge", render)
+document.addEventListener("nav", setupForge)
 setupForge()
 
 // For tsc only: componentResources imports this file as the script text (a string).

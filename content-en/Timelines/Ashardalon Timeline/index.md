@@ -5,7 +5,7 @@ aliases:
   - Ashardalon Timeline
 ---
 
-Everything that has happened around [[Ashardalon]], his heart and his cult, in order. For the great events of the world, see the [[Η ιστορία ως τώρα#Timeline|main timeline]].
+Everything that has happened around [[Ashardalon]], his heart and his cult, in order. For the great events of the world, see the [[Major Events Timeline#Timeline|main timeline]].
 
 <div class="etor-timeline">
 
@@ -17,7 +17,7 @@ Everything that has happened around [[Ashardalon]], his heart and his cult, in o
 - [[Gulthias]], his most faithful human follower, becomes his high priest. Together with [[Orog]] he founds the Cult of Ashardalon.
 - The druids and the spirits of nature unite around the green dragon Inis Mona, his old rival.
 
-→ [[Η ιστορία ως τώρα#The Rise of Ashardalon|Main timeline]] · [[Session 7 - Stolen Stars|Session 7]]
+→ [[Major Events Timeline#The Rise of Ashardalon|Main timeline]] · [[Session 7 - Stolen Stars|Session 7]]
 
 <p class="etor-when"><span>🔥</span>–215 WL · 534 AE</p>
 
@@ -26,7 +26,7 @@ Everything that has happened around [[Ashardalon]], his heart and his cult, in o
 - Ashardalon and Inis Mona clash above the Worldroot Tree. Her druids pierce the dragon's heart with the giant tree.
 - His fire has been burning the tree ever since. Today it is called the Eternal Pyre.
 
-→ [[Η ιστορία ως τώρα#The Battle of the Burning Sky|Main timeline]] · [[H4|Battle-Scarred Oak]] · [[Session 7 - Stolen Stars|Session 7]]
+→ [[Major Events Timeline#The Battle of the Burning Sky|Main timeline]] · [[H4|Battle-Scarred Oak]] · [[Session 7 - Stolen Stars|Session 7]]
 
 <p class="etor-when"><span>🩸</span>–200 WL · 549 AE</p>
 
@@ -36,7 +36,7 @@ Everything that has happened around [[Ashardalon]], his heart and his cult, in o
 - Orog is jealous. On the night before the ritual he swaps the potion for poison, and most of the cult die.
 - Gulthias wakes among the corpses. He has become a vampire, and he does not know he was betrayed.
 
-→ [[Η ιστορία ως τώρα#The Cult of Ashardalon|Main timeline]] · [[Gulthias#The Story of Gulthias, the First Blood|The story of Gulthias]]
+→ [[Major Events Timeline#The Cult of Ashardalon|Main timeline]] · [[Gulthias#The Story of Gulthias, the First Blood|The story of Gulthias]]
 
 <p class="etor-when"><span>🌑</span>–198 WL · 551 AE</p>
 
@@ -45,7 +45,7 @@ Everything that has happened around [[Ashardalon]], his heart and his cult, in o
 - Orog betrays Gulthias a second time. He drives a stake through his heart and buries him beneath a ruined fortress, today's [[H3|Sunless Citadel]]. Orog is now the Dragon Priest.
 - From the blood of Gulthias and the flame of the dragon grows the Gulthias Tree.
 
-→ [[Η ιστορία ως τώρα#The Betrayal of the Dragon Priest|Main timeline]] · [[H3|The Sunless Citadel]]
+→ [[Major Events Timeline#The Betrayal of the Dragon Priest|Main timeline]] · [[H3|The Sunless Citadel]]
 
 <p class="etor-when"><span>🛡️</span>–198 WL · 551 AE</p>
 
@@ -63,7 +63,7 @@ Everything that has happened around [[Ashardalon]], his heart and his cult, in o
 - The first expedition from [[Black Keep]] reaches the Sunless Citadel. The heroes find the tomb of Orog and destroy the Gulthias Tree.
 - Without realising it, they have set both of them free.
 
-→ [[Η ιστορία ως τώρα#The Sunless Citadel|Main timeline]] · [[Session 1 - The Sunless Truth|Session 1]]
+→ [[Major Events Timeline#The Sunless Citadel|Main timeline]] · [[Session 1 - The Sunless Truth|Session 1]]
 
 <p class="etor-when"><span>🧛</span>Late July 0005 WL</p>
 
@@ -133,7 +133,7 @@ Everything that has happened around [[Ashardalon]], his heart and his cult, in o
 - Gulthias warns Black Keep that the orcs are heading for Greyfield. The heroes barely hold the city.
 - Gulthias cedes it to them. Today it is [[Revenguard]].
 
-→ [[Η ιστορία ως τώρα#The Siege of Greyfield|Main timeline]] · [[Session 16 - The Siege of Greyfield|Session 16]]
+→ [[Major Events Timeline#The Siege of Greyfield|Main timeline]] · [[Session 16 - The Siege of Greyfield|Session 16]]
 
 <p class="etor-when"><span>💀</span>Early 0006 WL</p>
 

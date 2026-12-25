@@ -18,25 +18,25 @@ aliases:
 <div class="etor-cards">
 <a class="etor-card" href="Borderlands/Outer Woods/index" data-no-popover="true"><img src="outer-woods-map.jpg" alt=""><span class="etor-card-label">Outer Woods<span class="etor-card-text">Ο χάρτης με τα hexes, ως τα Caves of Chaos.</span></span></a>
 <a class="etor-card" href="Borderlands/Stolen Lands/index" data-no-popover="true"><img src="stolen-lands-hexmap.jpg" alt=""><span class="etor-card-label">Stolen Lands<span class="etor-card-text">Η γη γύρω από τη Revenguard.</span></span></a>
-<a class="etor-card" href="Borderlands/Black Keep/index" data-no-popover="true"><img src="black-keep-map.jpg" alt=""><span class="etor-card-label">Kingdom of Black Keep<span class="etor-card-text">Το πρώτο σπίτι των otherworlders.</span></span></a>
-<a class="etor-card" href="Borderlands/Everhope/index" data-no-popover="true"><img src="sec-everhope.jpg" alt=""><span class="etor-card-label">Kingdom of Everhope<span class="etor-card-text">Το νεότερο βασίλειο.</span></span></a>
-<a class="etor-card" href="Borderlands/Doomvault/index" data-no-popover="true"><img src="doomvault-map.webp" alt=""><span class="etor-card-label">Doomvault<span class="etor-card-text">Ένα αρχαίο οχυρό στα Outer Woods.</span></span></a>
-<a class="etor-card" href="Shadow Market" data-no-popover="true"><img src="shadow-market.jpg" alt=""><span class="etor-card-label">Shadow Market<span class="etor-card-text">Μια αγορά ανάμεσα στους κόσμους.</span></span></a>
+<a class="etor-card" href="Borderlands/Other/index" data-no-popover="true"><img src="shadow-market.jpg" alt=""><span class="etor-card-label">Άλλες περιοχές<span class="etor-card-text">Το Shadow Market.</span></span></a>
 </div>
 
-## Οι χάρτες
+Κάθε hex στους χάρτες είναι 24 μίλια (39 km). Πατήστε ένα hex για να δείτε τι υπάρχει εκεί.
 
-Κάθε hex είναι 24 μίλια (39 km). Πατήστε ένα hex στον χάρτη για να δείτε τι υπάρχει εκεί.
+## Outer Woods
 
-- **[[Borderlands/Outer Woods/index|Borderlands - Outer Woods]]**: τα δάση, οι λόφοι και τα βάλτα ανάμεσα στο Black Keep και στα Caves of Chaos.
-- **[[Borderlands/Stolen Lands/index|Borderlands - Stolen Lands]]**: η γη γύρω από τη Revenguard, ως το Breakwater και τα Titanwilds.
+Τα δάση, οι λόφοι και τα βάλτα ανάμεσα στο Black Keep και στα Caves of Chaos. **[[Borderlands/Outer Woods/index|Ο χάρτης]]**
 
-## Τα βασίλεια
+- **[[Borderlands/Outer Woods/Kingdoms/index|Βασίλεια]]**: [[Black Keep|Kingdom of Black Keep]], το πρώτο σπίτι των otherworlders.
+- **[[Borderlands/Outer Woods/Dungeons/index|Dungeons]]**: [[Doomvault]], [[H3|The Sunless Citadel]], [[H4|Ember Forge]], [[H7|Whispering Cairn]] και άλλα.
 
-- **[[Black Keep|Kingdom of Black Keep]]**: το πρώτο σπίτι των otherworlders.
-- **[[Everhope|Kingdom of Everhope]]**: το νεότερο βασίλειο, με πρωτεύουσα τη [[Revenguard]].
+## Stolen Lands
 
-## Άλλοι τόποι
+Η γη γύρω από τη Revenguard, ως το [[Breakwater]] και τα [[Titanwilds]]. **[[Borderlands/Stolen Lands/index|Ο χάρτης]]**
 
-- **[[Doomvault]]**: ένα αρχαίο οχυρό στα Outer Woods.
+- **[[Borderlands/Stolen Lands/Kingdoms/index|Βασίλεια]]**: [[Everhope|Kingdom of Everhope]], το νεότερο βασίλειο, με πρωτεύουσα τη [[Revenguard]].
+- **[[Borderlands/Stolen Lands/Dungeons/index|Dungeons]]**: [[E10|Temple of Nethys]].
+
+## Άλλες περιοχές
+
 - **[[Shadow Market]]**: μια αγορά ανάμεσα στους κόσμους.

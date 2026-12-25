@@ -34,6 +34,11 @@ description: Η γη γύρω από τη Revenguard, που ανήκει στο
 
 Τα hexes στο κάτω μέρος του χάρτη (O1–O11 και H21) είναι τα ίδια με τα hexes του [[Borderlands/Outer Woods/index|Outer Woods]].
 
+<div class="etor-cards">
+<a class="etor-card" href="Borderlands/Stolen Lands/Kingdoms/index" data-no-popover="true"><img src="sec-everhope.jpg" alt=""><span class="etor-card-label">Βασίλεια<span class="etor-card-text">Kingdom of Everhope.</span></span></a>
+<a class="etor-card" href="Borderlands/Stolen Lands/Dungeons/index" data-no-popover="true"><img src="e10-temple-of-nethys.jpg" alt=""><span class="etor-card-label">Dungeons<span class="etor-card-text">Ο Temple of Nethys.</span></span></a>
+</div>
+
 ## Τα hexes
 
 | Hex | Τι υπάρχει |

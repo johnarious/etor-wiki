@@ -5,7 +5,7 @@ aliases:
   - Ashardalon Timeline
 ---
 
-Όλα όσα έγιναν γύρω από τον [[Ashardalon]], την καρδιά του και την cult του, με τη σειρά. Για τα μεγάλα γεγονότα του κόσμου δείτε το [[Η ιστορία ως τώρα#Timeline|κεντρικό timeline]].
+Όλα όσα έγιναν γύρω από τον [[Ashardalon]], την καρδιά του και την cult του, με τη σειρά. Για τα μεγάλα γεγονότα του κόσμου δείτε το [[Major Events Timeline#Timeline|κεντρικό timeline]].
 
 <div class="etor-timeline">
 
@@ -17,7 +17,7 @@ aliases:
 - Ο [[Gulthias]], ο πιο πιστός του άνθρωπος, γίνεται high priest του. Μαζί με τον [[Orog]] ιδρύουν την Cult of Ashardalon.
 - Οι druids και τα πνεύματα της φύσης ενώνονται γύρω από την πράσινη δράκαινα Inis Mona, την παλιά του αντίπαλο.
 
-→ [[Η ιστορία ως τώρα#The Rise of Ashardalon|Κεντρικό timeline]] · [[Session 7 - Stolen Stars|Session 7]]
+→ [[Major Events Timeline#The Rise of Ashardalon|Κεντρικό timeline]] · [[Session 7 - Stolen Stars|Session 7]]
 
 <p class="etor-when"><span>🔥</span>–215 WL · 534 AE</p>
 
@@ -26,7 +26,7 @@ aliases:
 - Ο Ashardalon και η Inis Mona συγκρούονται πάνω από το Worldroot Tree. Οι druids της τρυπούν την καρδιά του δράκου με το γιγάντιο δέντρο.
 - Η φωτιά του καίει από τότε το δέντρο. Σήμερα το λένε Eternal Pyre.
 
-→ [[Η ιστορία ως τώρα#The Battle of the Burning Sky|Κεντρικό timeline]] · [[H4|Battle-Scarred Oak]] · [[Session 7 - Stolen Stars|Session 7]]
+→ [[Major Events Timeline#The Battle of the Burning Sky|Κεντρικό timeline]] · [[H4|Battle-Scarred Oak]] · [[Session 7 - Stolen Stars|Session 7]]
 
 <p class="etor-when"><span>🩸</span>–200 WL · 549 AE</p>
 
@@ -36,7 +36,7 @@ aliases:
 - Ο Orog ζηλεύει. Τη νύχτα πριν από το ritual αλλάζει το φίλτρο με δηλητήριο, και οι περισσότεροι της cult πεθαίνουν.
 - Ο Gulthias ξυπνάει ανάμεσα στα πτώματα. Έχει γίνει vampire, και δεν ξέρει ότι τον πρόδωσαν.
 
-→ [[Η ιστορία ως τώρα#The Cult of Ashardalon|Κεντρικό timeline]] · [[Gulthias#Η Ιστορία του Gulthias, του Πρώτου Αίματος|Η ιστορία του Gulthias]]
+→ [[Major Events Timeline#The Cult of Ashardalon|Κεντρικό timeline]] · [[Gulthias#Η Ιστορία του Gulthias, του Πρώτου Αίματος|Η ιστορία του Gulthias]]
 
 <p class="etor-when"><span>🌑</span>–198 WL · 551 AE</p>
 
@@ -45,7 +45,7 @@ aliases:
 - Ο Orog προδίδει τον Gulthias για δεύτερη φορά. Τον καρφώνει στην καρδιά με ένα παλούκι και τον θάβει κάτω από ένα ερειπωμένο φρούριο, το σημερινό [[H3|Sunless Citadel]]. Τώρα Dragon Priest είναι ο Orog.
 - Από το αίμα του Gulthias και τη φλόγα του δράκου φυτρώνει το Gulthias Tree.
 
-→ [[Η ιστορία ως τώρα#The Betrayal of the Dragon Priest|Κεντρικό timeline]] · [[H3|The Sunless Citadel]]
+→ [[Major Events Timeline#The Betrayal of the Dragon Priest|Κεντρικό timeline]] · [[H3|The Sunless Citadel]]
 
 <p class="etor-when"><span>🛡️</span>–198 WL · 551 AE</p>
 
@@ -63,7 +63,7 @@ aliases:
 - Το πρώτο expedition του [[Black Keep]] φτάνει στο Sunless Citadel. Οι ήρωες βρίσκουν τον τάφο του Orog και καταστρέφουν το Gulthias Tree.
 - Χωρίς να το καταλάβουν, έχουν ελευθερώσει και τους δύο.
 
-→ [[Η ιστορία ως τώρα#The Sunless Citadel|Κεντρικό timeline]] · [[Session 1 - The Sunless Truth|Session 1]]
+→ [[Major Events Timeline#The Sunless Citadel|Κεντρικό timeline]] · [[Session 1 - The Sunless Truth|Session 1]]
 
 <p class="etor-when"><span>🧛</span>Τέλη Ιουλίου 0005 WL</p>
 
@@ -133,7 +133,7 @@ aliases:
 - Ο Gulthias ειδοποιεί το Black Keep ότι τα orcs πηγαίνουν προς τη Greyfield. Οι ήρωες κρατούν την πόλη οριακά.
 - Ο Gulthias τους την παραχωρεί. Σήμερα είναι η [[Revenguard]].
 
-→ [[Η ιστορία ως τώρα#The Siege of Greyfield|Κεντρικό timeline]] · [[Session 16 - The Siege of Greyfield|Session 16]]
+→ [[Major Events Timeline#The Siege of Greyfield|Κεντρικό timeline]] · [[Session 16 - The Siege of Greyfield|Session 16]]
 
 <p class="etor-when"><span>💀</span>Αρχές 0006 WL</p>
 

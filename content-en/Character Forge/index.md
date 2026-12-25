@@ -23,5 +23,5 @@ These are ideas, not rules. Keep what you like, change the rest, and settle the 
 ## And then
 
 - **[[Character Forge/Ερωτηματολόγιο|The questionnaire]]**: questions to tie the backstory together, from the family to what your character does in the evenings.
-- **[[Η ιστορία ως τώρα|The Story So Far]]**: how your world was lost and how you reached Etor.
+- **[[Major Events Timeline]]**: how your world was lost and how you reached Etor.
 - **[[Χαρακτήρες/Player Characters/index|Player Characters]]**: the heroes that already exist, to see how they tie in with the world.

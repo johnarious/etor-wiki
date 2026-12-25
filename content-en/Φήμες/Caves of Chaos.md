@@ -15,7 +15,7 @@ And that lately, it is hungry.
 
 ## The war
 
-In December 0005 WL their hordes came out into the Borderlands. They lost at the Bleeding Totem, won at the Flooded Roads, and were stopped before Greyfield. See the [[Η ιστορία ως τώρα#The War with the Caves of Chaos|timeline]].
+In December 0005 WL their hordes came out into the Borderlands. They lost at the Bleeding Totem, won at the Flooded Roads, and were stopped before Greyfield. See the [[Major Events Timeline#The War with the Caves of Chaos|timeline]].
 
 ## Who lives there today
 

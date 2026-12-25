@@ -11,6 +11,7 @@ description: Τα NPCs που έχουν συναντήσει οι ήρωες ή
 
 <div class="etor-cards">
 <a class="etor-card" href="Χαρακτήρες/NPCs/Revenguard NPCs/index" data-no-popover="true"><img src="tobin-brindle.jpg" alt="" style="--pos: center 20%"><span class="etor-card-label">Revenguard</span></a>
+<a class="etor-card" href="Χαρακτήρες/NPCs/Black Keep NPCs/index" data-no-popover="true"><img src="black-keep-map.jpg" alt=""><span class="etor-card-label">Black Keep</span></a>
 <a class="etor-card" href="Χαρακτήρες/NPCs/Cult of the Dragon NPCs/index" data-no-popover="true"><img src="cult-of-the-dragon.jpg" alt=""><span class="etor-card-label">Cult of the Dragon</span></a>
 <a class="etor-card" href="Χαρακτήρες/NPCs/Cult of Ashardalon NPCs/index" data-no-popover="true"><img src="gulthias.jpg" alt="" style="--pos: center 25%"><span class="etor-card-label">Cult of Ashardalon</span></a>
 <a class="etor-card" href="Χαρακτήρες/NPCs/Shadow Market NPCs/index" data-no-popover="true"><img src="bone-merchant.jpg" alt="" style="--pos: center 25%"><span class="etor-card-label">Shadow Market</span></a>
@@ -20,9 +21,13 @@ description: Τα NPCs που έχουν συναντήσει οι ήρωες ή
 
 ## Revenguard
 
-[[Yibjib]] · [[Tobin Brindle|Tobin «Two-Teas» Brindle]] · [[Sister Calia]] · [[Kaelen Thornwood]] · [[Durgan Ironfist]] · [[Grashnak]]
+[[Yibjib]] · [[Tobin Brindle|Tobin «Two-Teas» Brindle]] · [[Sister Calia]] · [[Kaelen Thornwood]] · [[Durgan Ironfist]] · [[Maelis Stormforge]] · [[Grashnak]]
 
 Οι βαρώνοι της πόλης: Rhazien Varkesh · Lady Seraphine Halcyra · Lady Margaret Bales · Dorian Vex. Δείτε [[Revenguard#Οι βαρώνοι|Οι βαρώνοι]].
+
+## Black Keep
+
+[[Vaelis Thorne]]
 
 ## Cult of the Dragon
 

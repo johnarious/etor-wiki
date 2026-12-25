@@ -13,7 +13,7 @@ socialImage: images/etor-banner.jpg
 Κάθε χρωματιστό όνομα είναι link. Πατήστε το, ή αφήστε το ποντίκι από πάνω για μια γρήγορη ματιά.
 
 <div class="etor-cards">
-<a class="etor-card" href="Η ιστορία ως τώρα" data-no-popover="true"><img src="sec-player-characters.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Η ιστορία ως τώρα<span class="etor-card-text">Από εδώ ξεκινάτε.</span></span></a>
+<a class="etor-card" href="Major Events Timeline" data-no-popover="true"><img src="sec-player-characters.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Major Events Timeline<span class="etor-card-text">Η ιστορία ως τώρα. Από εδώ ξεκινάτε.</span></span></a>
 <a class="etor-card" href="Φήμες/index" data-no-popover="true"><img src="sec-rumours.jpg" alt=""><span class="etor-card-label">Φήμες<span class="etor-card-text">Ό,τι ψιθυρίζεται στα Borderlands.</span></span></a>
 <a class="etor-card" href="Φατρίες/index" data-no-popover="true"><img src="sec-factions.jpg" alt=""><span class="etor-card-label">Φατρίες<span class="etor-card-text">Οι δυνάμεις, ανά περιοχή.</span></span></a>
 <a class="etor-card" href="Χαρακτήρες/index" data-no-popover="true"><img src="sec-characters.jpg" alt=""><span class="etor-card-label">Χαρακτήρες<span class="etor-card-text">NPCs και ήρωες.</span></span></a>
@@ -24,7 +24,7 @@ socialImage: images/etor-banner.jpg
 
 ## Ξεκινήστε από εδώ
 
-**[[Η ιστορία ως τώρα]]**: ένα [[Η ιστορία ως τώρα#Timeline|timeline]] με όλα τα μεγάλα γεγονότα, πώς χάθηκε ο κόσμος σας, πώς ξαναβρέθηκε η Etor και πώς φτάσατε στην άκρη της.
+**[[Major Events Timeline]]**: η ιστορία ως τώρα. Ένα [[Major Events Timeline#Timeline|timeline]] με όλα τα μεγάλα γεγονότα, πώς χάθηκε ο κόσμος σας, πώς ξαναβρέθηκε η Etor και πώς φτάσατε στην άκρη της.
 
 **[[Timelines]]**: τα μικρότερα timelines, ένα για κάθε ιστορία: [[Obelisks of Mystra Timeline|Obelisks of Mystra]], [[Doomvault Timeline|Doomvault]] και [[Ashardalon Timeline|Ashardalon]].
 

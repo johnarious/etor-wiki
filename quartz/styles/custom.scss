@@ -688,6 +688,7 @@ $etor-folder-icons: (
   "Χαρακτήρες": "characters",
   "Χαρακτήρες/NPCs": "npcs",
   "Χαρακτήρες/NPCs/Revenguard NPCs": "revenguard-npcs",
+  "Χαρακτήρες/NPCs/Black Keep NPCs": "black-keep",
   "Χαρακτήρες/NPCs/Cult of the Dragon NPCs": "cult-of-the-dragon-npcs",
   "Χαρακτήρες/NPCs/Cult of Ashardalon NPCs": "cult-of-ashardalon-npcs",
   "Χαρακτήρες/NPCs/Shadow Market NPCs": "shadow-market-npcs",
@@ -700,16 +701,23 @@ $etor-folder-icons: (
   "Borderlands": "borderlands",
   "Borderlands/Outer Woods": "outer-woods",
   "Borderlands/Stolen Lands": "stolen-lands",
-  "Borderlands/Black Keep": "black-keep",
-  "Borderlands/Everhope": "everhope",
-  "Borderlands/Everhope/Revenguard": "revenguard",
-  "Borderlands/Everhope/Revenguard/Shops": "shops",
-  "Borderlands/Doomvault": "doomvault",
+  "Borderlands/Outer Woods/Kingdoms": "kingdoms",
+  "Borderlands/Outer Woods/Kingdoms/Black Keep": "black-keep",
+  "Borderlands/Outer Woods/Kingdoms/Black Keep/Shops": "shops",
+  "Borderlands/Outer Woods/Dungeons": "dungeons",
+  "Borderlands/Outer Woods/Dungeons/Doomvault": "doomvault",
+  "Borderlands/Stolen Lands/Kingdoms": "kingdoms-stolen",
+  "Borderlands/Stolen Lands/Kingdoms/Everhope": "everhope",
+  "Borderlands/Stolen Lands/Kingdoms/Everhope/Revenguard": "revenguard",
+  "Borderlands/Stolen Lands/Kingdoms/Everhope/Revenguard/Shops": "shops",
+  "Borderlands/Stolen Lands/Dungeons": "dungeons",
+  "Borderlands/Other": "other",
   "Session Recaps": "session-recaps",
   "Session Recaps/First Barons of Revenguard Sessions": "first-barons",
   "Session Recaps/Fractured Circle - Special Force Sessions": "fractured-circle",
   "Character Forge": "forge",
   "Timelines": "timelines",
+  "Timelines/Major Events Timeline": "major-events",
   "Timelines/Obelisks of Mystra Timeline": "obelisks",
   "Timelines/Doomvault Timeline": "doomvault",
   "Timelines/Ashardalon Timeline": "ashardalon",
@@ -1171,4 +1179,83 @@ article .etor-forms img {
   margin-top: 0.15rem;
   color: var(--soft-text);
   font-style: italic;
+}
+
+// ── Enchantment shops (quartz/components/scripts/etor-enchant.inline.ts) ──
+.etor-enchant [hidden] {
+  display: none !important;
+}
+.etor-enchant .etor-forge-controls .etor-forge-btn {
+  grid-column: 1 / -1;
+}
+.etor-forge-name.etor-tier-lesser { color: #4fbf7a; }
+.etor-forge-name.etor-tier-medium { color: #5aa2e6; }
+.etor-forge-name.etor-tier-major { color: #b57bee; }
+.etor-ench-list {
+  margin-top: 1rem;
+}
+.etor-ench-row {
+  display: grid;
+  grid-template-columns: 3.4rem 1fr;
+  gap: 0.9rem;
+  padding: 0.8rem 0;
+  border-top: 1px solid var(--etor-line);
+}
+.etor-ench-die {
+  display: grid;
+  place-items: center;
+  width: 3.4rem;
+  height: 3.4rem;
+  font-family: var(--etor-display);
+  font-size: 1.35rem;
+  color: #fff;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #7d45c9, #c04f9f);
+  box-shadow: 0 0 18px var(--etor-glow);
+}
+.etor-ench-label {
+  font-weight: 700;
+  color: var(--h3-color);
+}
+.etor-ench-row p {
+  margin: 0.15rem 0 0.4rem;
+}
+.etor-ench-before {
+  font-size: 0.85rem;
+  color: var(--soft-text);
+}
+.etor-ench-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+}
+.etor-ench-sub {
+  margin-left: 1.2rem;
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--etor-card-border);
+}
+.etor-ench-total {
+  align-items: center;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--etor-line);
+}
+.etor-enchant .etor-forge-tabs {
+  margin-top: 2rem;
+}
+.etor-ench-table {
+  list-style: none;
+  padding-left: 0 !important;
+}
+.etor-ench-table li {
+  padding: 0.25rem 0;
+}
+.etor-ench-table b {
+  display: inline-block;
+  min-width: 2.6rem;
+  color: var(--h3-color);
+}
+.popover .etor-enchant {
+  display: none;
 }

@@ -18,25 +18,25 @@ The otherworlders named the zone where the wilderness begins the Borderlands. He
 <div class="etor-cards">
 <a class="etor-card" href="Borderlands/Outer Woods/index" data-no-popover="true"><img src="outer-woods-map.jpg" alt=""><span class="etor-card-label">Outer Woods<span class="etor-card-text">The map with the hexes, up to the Caves of Chaos.</span></span></a>
 <a class="etor-card" href="Borderlands/Stolen Lands/index" data-no-popover="true"><img src="stolen-lands-hexmap.jpg" alt=""><span class="etor-card-label">Stolen Lands<span class="etor-card-text">The land around Revenguard.</span></span></a>
-<a class="etor-card" href="Borderlands/Black Keep/index" data-no-popover="true"><img src="black-keep-map.jpg" alt=""><span class="etor-card-label">Kingdom of Black Keep<span class="etor-card-text">The first home of the otherworlders.</span></span></a>
-<a class="etor-card" href="Borderlands/Everhope/index" data-no-popover="true"><img src="sec-everhope.jpg" alt=""><span class="etor-card-label">Kingdom of Everhope<span class="etor-card-text">The newer kingdom.</span></span></a>
-<a class="etor-card" href="Borderlands/Doomvault/index" data-no-popover="true"><img src="doomvault-map.webp" alt=""><span class="etor-card-label">Doomvault<span class="etor-card-text">An ancient stronghold in the Outer Woods.</span></span></a>
-<a class="etor-card" href="Shadow Market" data-no-popover="true"><img src="shadow-market.jpg" alt=""><span class="etor-card-label">Shadow Market<span class="etor-card-text">A market between the worlds.</span></span></a>
+<a class="etor-card" href="Borderlands/Other/index" data-no-popover="true"><img src="shadow-market.jpg" alt=""><span class="etor-card-label">Other Areas<span class="etor-card-text">The Shadow Market.</span></span></a>
 </div>
 
-## The maps
+Each hex on the maps is 24 miles (39 km). Click a hex to see what is there.
 
-Each hex is 24 miles (39 km). Click a hex on the map to see what is there.
+## Outer Woods
 
-- **[[Borderlands/Outer Woods/index|Borderlands - Outer Woods]]**: the forests, the hills and the swamps between Black Keep and the Caves of Chaos.
-- **[[Borderlands/Stolen Lands/index|Borderlands - Stolen Lands]]**: the land around Revenguard, as far as Breakwater and the Titanwilds.
+The forests, the hills and the swamps between Black Keep and the Caves of Chaos. **[[Borderlands/Outer Woods/index|The map]]**
 
-## The kingdoms
+- **[[Borderlands/Outer Woods/Kingdoms/index|Kingdoms]]**: the [[Black Keep|Kingdom of Black Keep]], the first home of the otherworlders.
+- **[[Borderlands/Outer Woods/Dungeons/index|Dungeons]]**: the [[Doomvault]], [[H3|The Sunless Citadel]], [[H4|Ember Forge]], [[H7|Whispering Cairn]] and others.
 
-- **[[Black Keep|Kingdom of Black Keep]]**: the first home of the otherworlders.
-- **[[Everhope|Kingdom of Everhope]]**: the newer kingdom, with [[Revenguard]] as its capital.
+## Stolen Lands
 
-## Other places
+The land around Revenguard, as far as [[Breakwater]] and the [[Titanwilds]]. **[[Borderlands/Stolen Lands/index|The map]]**
 
-- **[[Doomvault]]**: an ancient stronghold in the Outer Woods.
+- **[[Borderlands/Stolen Lands/Kingdoms/index|Kingdoms]]**: the [[Everhope|Kingdom of Everhope]], the newer kingdom, with [[Revenguard]] as its capital.
+- **[[Borderlands/Stolen Lands/Dungeons/index|Dungeons]]**: the [[E10|Temple of Nethys]].
+
+## Other Areas
+
 - **[[Shadow Market]]**: a market between the worlds.

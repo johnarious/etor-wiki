@@ -5,7 +5,7 @@ aliases:
   - Doomvault Timeline
 ---
 
-Όλα όσα έγιναν γύρω από το [[Doomvault]], με τη σειρά. Για τα μεγάλα γεγονότα του κόσμου δείτε το [[Η ιστορία ως τώρα#Timeline|κεντρικό timeline]].
+Όλα όσα έγιναν γύρω από το [[Doomvault]], με τη σειρά. Για τα μεγάλα γεγονότα του κόσμου δείτε το [[Major Events Timeline#Timeline|κεντρικό timeline]].
 
 <div class="etor-timeline">
 
@@ -25,7 +25,7 @@ aliases:
 - Τα ξωτικά σκοτώνουν τη Mystra, και τα πειράματα μέσα στο οχυρό γίνονται πιο τρελά. Το μέρος παίρνει το όνομα που έχει σήμερα: [[Doomvault]].
 - Ο Kazit Gul δεν πεθαίνει ποτέ στ’ αλήθεια. Γίνεται demilich.
 
-→ [[Η ιστορία ως τώρα#The War of the Magi|Κεντρικό timeline]] · [[Session 29 - Η Αίθουσα των Πυλών|Session 29]]
+→ [[Major Events Timeline#The War of the Magi|Κεντρικό timeline]] · [[Session 29 - Η Αίθουσα των Πυλών|Session 29]]
 
 <p class="etor-when"><span>🎭</span>Τα τελευταία χρόνια</p>
 

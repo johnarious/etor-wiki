@@ -6,7 +6,7 @@ aliases:
   - Obelisks of Mystra
 ---
 
-Everything that has happened around the Obelisks of Mystra, in order. For the great events of the world, see the [[Η ιστορία ως τώρα#Timeline|main timeline]].
+Everything that has happened around the Obelisks of Mystra, in order. For the great events of the world, see the [[Major Events Timeline#Timeline|main timeline]].
 
 <div class="etor-timeline">
 
@@ -18,7 +18,7 @@ Everything that has happened around the Obelisks of Mystra, in order. For the gr
 - The Rod of Law, used to pierce and imprison her, breaks into seven pieces. Ever since, it has been called the Rod of Seven Parts.
 - The Obelisk is made from her remains. The blue crystals, the veilstones, are her veins and her blood.
 
-→ [[Η ιστορία ως τώρα#The War of the Magi|Main timeline]] · [[Η πόλη που σκότωσε μια θεά|The City That Killed a Goddess]] · [[Session 5 - The Blood of a Goddess|Session 5]] · [[Session 8 - The Tomb of Wind and Law|Session 8]]
+→ [[Major Events Timeline#The War of the Magi|Main timeline]] · [[Η πόλη που σκότωσε μια θεά|The City That Killed a Goddess]] · [[Session 5 - The Blood of a Goddess|Session 5]] · [[Session 8 - The Tomb of Wind and Law|Session 8]]
 
 <p class="etor-when"><span>💥</span>–370 WL · 379 AE</p>
 
@@ -27,7 +27,7 @@ Everything that has happened around the Obelisks of Mystra, in order. For the gr
 - The emperor's two sons, Vaelen and Tharos, duel in the Hall of Crowns. The blast wipes out Eldarion.
 - The Obelisk breaks into three pieces, which are scattered across the whole world along with the veilstones.
 
-→ [[Η ιστορία ως τώρα#The Sundering of Eldarion|Main timeline]] · [[Η πόλη του κρυστάλλου|The Crystal City]]
+→ [[Major Events Timeline#The Sundering of Eldarion|Main timeline]] · [[Η πόλη του κρυστάλλου|The Crystal City]]
 
 <p class="etor-when"><span>🔮</span>0001 WL</p>
 
@@ -35,7 +35,7 @@ Everything that has happened around the Obelisks of Mystra, in order. For the gr
 
 - The first Obelisk of Mystra is revealed: a colossal black obelisk, visible even from the tower of [[Black Keep]].
 
-→ [[H10|The Shattered Obelisk]] · [[Η ιστορία ως τώρα#The Awakening of the Obelisks|Main timeline]]
+→ [[H10|The Shattered Obelisk]] · [[Major Events Timeline#The Awakening of the Obelisks|Main timeline]]
 
 <p class="etor-when"><span>🧭</span>July 0005 WL</p>
 
@@ -79,7 +79,7 @@ Everything that has happened around the Obelisks of Mystra, in order. For the gr
 - In the Spire of [[Iriolarthas]], a brain in a jar, Veneranda, tells the heroes what the Staff of Power does: if it is broken against Mystra's obelisk, spacetime breaks, and the world can be changed.
 - The heroes defeat Iriolarthas and take the Staff. A few days later the council of [[Black Keep]] votes that Buu should keep it.
 
-→ [[Η ιστορία ως τώρα#The Defeat of Iriolarthas|Main timeline]] · [[Session 9 - Spire of Iriolarthas|Session 9]] · [[Session 11 - War|Session 11]]
+→ [[Major Events Timeline#The Defeat of Iriolarthas|Main timeline]] · [[Session 9 - Spire of Iriolarthas|Session 9]] · [[Session 11 - War|Session 11]]
 
 <p class="etor-when"><span>🐉</span>14/12/0005 WL</p>
 

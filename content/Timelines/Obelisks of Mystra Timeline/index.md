@@ -6,7 +6,7 @@ aliases:
   - Obelisks of Mystra
 ---
 
-Όλα όσα έγιναν γύρω από τους Obelisks of Mystra, με τη σειρά. Για τα μεγάλα γεγονότα του κόσμου δείτε το [[Η ιστορία ως τώρα#Timeline|κεντρικό timeline]].
+Όλα όσα έγιναν γύρω από τους Obelisks of Mystra, με τη σειρά. Για τα μεγάλα γεγονότα του κόσμου δείτε το [[Major Events Timeline#Timeline|κεντρικό timeline]].
 
 <div class="etor-timeline">
 
@@ -18,7 +18,7 @@ aliases:
 - Το Rod of Law, που χρησιμοποιήθηκε για να την καρφώσει και να τη φυλακίσει, σπάει σε εφτά κομμάτια. Από τότε το λένε Rod of Seven Parts.
 - Από τα λείψανά της φτιάχνεται ο Obelisk. Οι μπλε κρύσταλλοι, τα veilstones, είναι οι φλέβες και το αίμα της.
 
-→ [[Η ιστορία ως τώρα#The War of the Magi|Κεντρικό timeline]] · [[Η πόλη που σκότωσε μια θεά]] · [[Session 5 - The Blood of a Goddess|Session 5]] · [[Session 8 - The Tomb of Wind and Law|Session 8]]
+→ [[Major Events Timeline#The War of the Magi|Κεντρικό timeline]] · [[Η πόλη που σκότωσε μια θεά]] · [[Session 5 - The Blood of a Goddess|Session 5]] · [[Session 8 - The Tomb of Wind and Law|Session 8]]
 
 <p class="etor-when"><span>💥</span>–370 WL · 379 AE</p>
 
@@ -27,7 +27,7 @@ aliases:
 - Οι δύο γιοι του αυτοκράτορα, ο Vaelen και ο Tharos, μονομαχούν στο Hall of Crowns. Η έκρηξη αφανίζει την Eldarion.
 - Ο Obelisk σπάει σε τρία κομμάτια, που σκορπίζονται σε όλο τον κόσμο μαζί με τα veilstones.
 
-→ [[Η ιστορία ως τώρα#The Sundering of Eldarion|Κεντρικό timeline]] · [[Η πόλη του κρυστάλλου]]
+→ [[Major Events Timeline#The Sundering of Eldarion|Κεντρικό timeline]] · [[Η πόλη του κρυστάλλου]]
 
 <p class="etor-when"><span>🔮</span>0001 WL</p>
 
@@ -35,7 +35,7 @@ aliases:
 
 - Αποκαλύπτεται ο πρώτος Obelisk of Mystra: ένας κολοσσιαίος μαύρος οβελίσκος, που φαίνεται ακόμα και από τον πύργο του [[Black Keep]].
 
-→ [[H10|The Shattered Obelisk]] · [[Η ιστορία ως τώρα#The Awakening of the Obelisks|Κεντρικό timeline]]
+→ [[H10|The Shattered Obelisk]] · [[Major Events Timeline#The Awakening of the Obelisks|Κεντρικό timeline]]
 
 <p class="etor-when"><span>🧭</span>Ιούλιος 0005 WL</p>
 
@@ -79,7 +79,7 @@ aliases:
 - Στο Spire του [[Iriolarthas]], ένας εγκέφαλος σε βάζο, η Veneranda, λέει στους ήρωες τι κάνει το Staff of Power: αν σπάσει πάνω στον οβελίσκο της Mystra, σπάει ο χωροχρόνος, και ο κόσμος μπορεί να αλλάξει.
 - Οι ήρωες νικούν τον Iriolarthas και παίρνουν το Staff. Λίγες μέρες αργότερα το συμβούλιο του [[Black Keep]] ψηφίζει να το κρατήσει ο Buu.
 
-→ [[Η ιστορία ως τώρα#The Defeat of Iriolarthas|Κεντρικό timeline]] · [[Session 9 - Spire of Iriolarthas|Session 9]] · [[Session 11 - War|Session 11]]
+→ [[Major Events Timeline#The Defeat of Iriolarthas|Κεντρικό timeline]] · [[Session 9 - Spire of Iriolarthas|Session 9]] · [[Session 11 - War|Session 11]]
 
 <p class="etor-when"><span>🐉</span>14/12/0005 WL</p>
 

@@ -5,7 +5,7 @@ description: The wood elves of the Outer Woods, led by Vesper, the White Wolf.
 
 A kingdom of wood elves, hidden inside the Outer Woods. They live in isolation and guard their forest.
 
-Their leader is Vesper the White, the White Wolf: a druid warrior. He can take the form of a white wolf, and he fights with an ancestral greatsword. In –30 WL (719 AE) he united the scattered tribes under the banner of balance. See the [[Η ιστορία ως τώρα#Vesper’s Covenant|timeline]].
+Their leader is Vesper the White, the White Wolf: a druid warrior. He can take the form of a white wolf, and he fights with an ancestral greatsword. In –30 WL (719 AE) he united the scattered tribes under the banner of balance. See the [[Major Events Timeline#Vesper’s Covenant|timeline]].
 
 ## What people say
 
