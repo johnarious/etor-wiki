@@ -1,5 +1,5 @@
 ---
-title: Cult of Ashardalon
+title: Cult of Ashardalon (Disbanded)
 description: The red dragon Ashardalon, and the two priests of his cult.
 ---
 
