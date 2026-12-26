@@ -643,6 +643,26 @@ article h1 {
   gap: 14px;
   margin: 1.25rem 0 1.75rem;
 }
+.etor-cards.etor-cards-three {
+  grid-template-columns: repeat(3, 1fr);
+}
+article .etor-cards-three a.etor-card {
+  aspect-ratio: 1;
+}
+// Hovering a link to a folded notice shows it open.
+.popover .callout.is-collapsed > .callout-content {
+  grid-template-rows: 1fr !important;
+}
+.etor-card-icon {
+  display: block;
+  width: 46px;
+  height: 46px;
+  margin-bottom: 0.45rem;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 2px #f0c04a,
+    0 0 16px rgba(240, 192, 74, 0.55);
+}
 article a.etor-card {
   position: relative;
   display: block;
@@ -730,6 +750,8 @@ article img.etor-emblem {
   }
   .etor-card-label { font-size: 1rem; padding: 1.8rem 0.6rem 0.55rem; }
   .etor-card-text { display: none; }
+  .etor-cards.etor-cards-three { grid-template-columns: 1fr; }
+  article .etor-cards-three a.etor-card { aspect-ratio: 5 / 2; }
   article img.etor-banner { height: 170px !important; }
 }
 
@@ -737,6 +759,10 @@ article img.etor-emblem {
 // Το data-path είναι η διαδρομή του φακέλου μέσα στο content/.
 $etor-folder-icons: (
   "Φήμες": "rumours",
+  "Φήμες/Φήμες της ταβέρνας": "tavern-rumours",
+  "Φήμες/Questboard": "questboard",
+  "Φήμες/Ανεξερεύνητα hexes": "unexplored",
+  "Φήμες/Major Rumours": "major-rumours",
   "Φατρίες": "factions",
   "Φατρίες/Outer Woods Factions": "outer-woods-factions",
   "Φατρίες/Caves of Chaos Factions": "caves-of-chaos-factions",
@@ -794,6 +820,42 @@ $etor-folder-icons: (
 }
 .explorer .folder-container:hover .nav-folder-title-content::before {
   filter: brightness(1.15);
+}
+// the ring around the picture needs a little room outside the text
+.explorer .nav-folder-title-content {
+  overflow: visible !important;
+}
+// Φήμες: πρώτα οι τρεις σελίδες για το παιχνίδι, με χρυσό δαχτυλίδι, και μετά οι μεγάλες ιστορίες.
+// Τα υπόλοιπα στοιχεία του μενού μένουν με αλφαβητική σειρά.
+$etor-play-first: ("Φήμες/Φήμες της ταβέρνας", "Φήμες/Questboard", "Φήμες/Ανεξερεύνητα hexes");
+.explorer li:has(> .folder-container[data-path="Φήμες"]) > .folder-outer > ul {
+  display: flex;
+  flex-direction: column;
+}
+@each $path in $etor-play-first {
+  .explorer li:has(> .folder-container[data-path="#{$path}"]) {
+    order: #{index($etor-play-first, $path) - 10};
+  }
+  .explorer .folder-container[data-path="#{$path}"] .nav-folder-title-content::before {
+    box-shadow:
+      0 0 0 2px #f0c04a,
+      0 0 12px rgba(240, 192, 74, 0.6);
+  }
+}
+// The same emblems on the cards of the Φήμες page and in the list of the home page.
+@each $icon in ("tavern-rumours", "questboard", "unexplored") {
+  .etor-icon-#{$icon} {
+    background: url("./images/icon-#{$icon}.jpg") center / cover no-repeat;
+  }
+}
+.etor-list-icon {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  margin-right: 0.25rem;
+  border-radius: 50%;
+  vertical-align: middle;
+  box-shadow: 0 0 0 2px #f0c04a;
 }
 
 // ════════════════════════════════════════════════════════════════════════════
@@ -1117,7 +1179,7 @@ article a.etor-pp-badge:hover {
 .etor-rumour-ask[hidden] { display: none; }
 .etor-rumour-ask p { margin: 0; }
 .etor-rumour-next { margin: 0.5rem 0 0; }
-article li a[href*="questboard#"] {
+article li a[href*="#^q-"] {
   font-size: 0.85em;
   white-space: nowrap;
 }

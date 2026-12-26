@@ -62,4 +62,4 @@ Since the end of 0005 WL, forces of chaos hold [[H5]], [[H7]], [[H8]] and [[H11]
 
 ## What people say
 
-The taverns have plenty to say about the caves: see the [[Φήμες της ταβέρνας#About the caves|rumours]] and the [[Questboard#Around the Caves of Chaos|notices]] that came from them.
+The taverns have plenty to say about the caves and the tribes: see the rumours [[Black Keep Rumours#About the caves and the tribes|of Black Keep]] and [[Everhope Rumours#About the caves and the tribes|of Everhope]]. Each one has its notice on the [[Questboard]].

@@ -95,6 +95,7 @@ Everything that has happened around the Obelisks of Mystra, in order. For the gr
 ### The Seal of the Ember Forge
 
 - In the Ember Forge the heroes break one more of the seals.
+- The Ember Forge is destroyed.
 
 → [[Ember Forge]] · [[Session 13 - Seal of the Ember Forge|Session 13]]
 

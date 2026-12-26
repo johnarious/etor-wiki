@@ -7,7 +7,7 @@ aliases:
 ---
 
 > “The dead walk near the caves. Not like zombies… as if they were waiting for orders.”
-> (a rumour in Black Keep)
+> (a rumour in Revenguard)
 
 Gnolls and ghouls from the tunnels of the [[Caves of Chaos]], who cannot control their hunger. Their mark is a spiral made of jawbones.
 

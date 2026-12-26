@@ -40,16 +40,19 @@ Every coloured name is a link. Click it, or hover over it for a quick look.
 
 ## Whispers of the Borderlands
 
-- **[[Questboard]]**: adventuring jobs that came from the rumours.
-- **[[Ανεξερεύνητα hexes|Unexplored Hexes]]**: where nobody has been yet, and what it takes to go there.
-- **[[Φήμες της ταβέρνας|Tavern Rumours]]**: what people say in the taverns. Some rumours are true and some are lies.
-- **[[Η πόλη του κρυστάλλου|The Crystal City]]**: “Everyone is looking for the crystal city. Nobody asks why it was lost.”
+- <span class="etor-list-icon etor-icon-tavern-rumours"></span> **[[Φήμες της ταβέρνας|Tavern Rumours]]**: what people say, in [[Black Keep Rumours|Black Keep]] and in [[Everhope Rumours|Everhope]]. Some rumours are true and some are lies.
+- <span class="etor-list-icon etor-icon-questboard"></span> **[[Questboard]]**: the jobs that came from the rumours, in [[Black Keep Quests|Black Keep]] and in [[Everhope Quests|Everhope]].
+- <span class="etor-list-icon etor-icon-unexplored"></span> **[[Ανεξερεύνητα hexes|Unexplored Hexes]]**: where nobody has been yet, and what it takes to go there.
+
+**[[Major Rumours]]**, the great stories:
+
 - **[[Η καρδιά που χτυπάει ακόμα|The Heart That Still Beats]]**: “Every so often, the ground beneath Black Keep trembles. Like a pulse.”
-- **[[Αντίλαλοι από το σκοτάδι|Echoes from the Dark]]**: “To defeat one evil, they set another free.”
-- **[[Caves of Chaos]]**: “All the tribes obey someone. Nobody has ever seen who.”
-- **[[Titanwilds]]**: “Whatever lives there is bigger than you. Even the grass.”
 - **[[Η Λευκή Μάσκα|The White Mask]]**: “They didn't save you. They rented you.”
+- **[[Αντίλαλοι από το σκοτάδι|Echoes from the Dark]]**: “To defeat one evil, they set another free.”
 - **[[Η πόλη που σκότωσε μια θεά|The City That Killed a Goddess]]**: the ruins of the city of the elves who killed Mystra.
+- **[[Η πόλη του κρυστάλλου|The Crystal City]]**: “Everyone was looking for the crystal city. Nobody asked why it was lost.”
+- **[[Titanwilds]]**: “Whatever lives there is bigger than you. Even the grass.”
+- **[[Caves of Chaos]]**: “All the tribes obey someone. Nobody has ever seen who.”
 
 ## Sessions
 

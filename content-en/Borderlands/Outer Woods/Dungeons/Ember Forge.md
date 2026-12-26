@@ -1,11 +1,12 @@
 ---
 title: Ember Forge
-description: "Its entrance was at the burnt oak. One of the seals of the obelisk was broken there, on 21/12/0005 WL."
+description: "Its entrance was at the burnt oak. One of the seals of the obelisk was broken there, on 21/12/0005 WL, and the Forge itself was destroyed."
 ---
 
 Its entrance was at the Old Battle-Scarred Oak, the giant oak that burns and never stops smoking.
 
 - **Hex:** [[H4]]
+- **Today:** destroyed, since 21/12/0005 WL.
 - **Last time the heroes went:** 21/12/0005 WL ([[Session 13 - Seal of the Ember Forge|Session 13]])
 
 > [!warning] It may have changed since then
@@ -21,6 +22,6 @@ Its entrance was at the Old Battle-Scarred Oak, the giant oak that burns and nev
 
 ## Inside the Ember Forge
 
-- **21/12/0005 WL.** The heroes broke another of the seals of the [[H10|obelisk]] there. ([[Session 13 - Seal of the Ember Forge|Session 13]])
+- **21/12/0005 WL.** The heroes broke another of the seals of the [[H10|obelisk]] there, and the Ember Forge was destroyed. ([[Session 13 - Seal of the Ember Forge|Session 13]])
 
 The recap does not say what else they found inside. If you were there, tell the others.

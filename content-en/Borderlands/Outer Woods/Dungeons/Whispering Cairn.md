@@ -26,5 +26,5 @@ It looked like a small tomb in a cave, plundered by time and grave robbers. But 
 ## What we know since then
 
 - They say there is still loot inside.
-- Nobody has opened the gates. There is [[Questboard#^q-zosiel|a notice about them]].
+- Nobody has opened the gates. There is [[Black Keep Quests#^q-zosiel|a notice about them]].
 - Since late 0005 WL, [[H7]] has been held by forces of chaos.

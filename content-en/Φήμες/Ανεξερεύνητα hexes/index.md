@@ -2,6 +2,7 @@
 title: Unexplored Hexes
 description: The hexes where nobody has been yet. How far they are, how to get there, and what you should bring.
 aliases:
+  - Ανεξερεύνητα hexes
   - Unexplored hexes
 ---
 
@@ -77,7 +78,7 @@ The Leader, the Lorekeeper and the Cartographer earn [[Plot Points]].
 
 - **How to get there:** [[H1]] → [[H4]] → [[H9]]. Two days.
 - **What can be seen:** the map shows a dead body and a hidden reward.
-- **What you need:** someone who reads tracks, and someone who can tell what a person died of. For the road, resistance to fire: animals in flames have been seen in [[H4]].
+- **What you need:** someone who reads tracks, and someone who can tell what killed a body. For the road, resistance to fire: animals in flames have been seen in [[H4]].
 - **Who it is for:** the unexplored hex closest to [[Black Keep]]. A good place to start.
 
 ### H8 · The swamp

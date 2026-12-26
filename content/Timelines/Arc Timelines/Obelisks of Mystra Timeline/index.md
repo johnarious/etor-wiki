@@ -95,6 +95,7 @@ aliases:
 ### The Seal of the Ember Forge
 
 - Στο Ember Forge οι ήρωες σπάνε άλλη μία από τις σφραγίδες.
+- Το Ember Forge καταστρέφεται.
 
 → [[Ember Forge]] · [[Session 13 - Seal of the Ember Forge|Session 13]]
 

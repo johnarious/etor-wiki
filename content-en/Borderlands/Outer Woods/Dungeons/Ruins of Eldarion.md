@@ -30,4 +30,4 @@ A whole city of elves, drowned in blue crystal and frozen in time. It is also ca
 
 ![[necropolis-map.jpg|Map of the necropolis]]
 
-For the story of the city, see [[Η πόλη του κρυστάλλου|The Crystal City]] and [[Η πόλη που σκότωσε μια θεά|The City That Killed a Goddess]]. For work there, see [[Questboard#^q-blight|the sickness of the necropolis]] and [[Questboard#^q-crystals|the living stones]].
+For the story of the city, see [[Η πόλη του κρυστάλλου|The Crystal City]] and [[Η πόλη που σκότωσε μια θεά|The City That Killed a Goddess]]. For work there, see [[Black Keep Quests#^q-blight|the sickness of the necropolis]] and [[Black Keep Quests#^q-late-scholars|the scholars who are late]].

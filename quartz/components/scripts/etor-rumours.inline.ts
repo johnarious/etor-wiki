@@ -1,11 +1,12 @@
 // Etor: random rumour. A page with <div class="etor-rumour-roll"></div> gets a button that
 // picks one rumour from the lists that follow it on the same page, and shows the heading
 // it sits under. The rumours stay in the markdown, so the page itself is the only source.
-// A rumour that ends in a link to a notice ([[Questboard#^q-roc|→ …]]) can be followed: the
-// notice is read from the Questboard page and shown under the rumour, as it is there today.
+// A rumour that ends in a link to a notice ([[Black Keep Quests#^q-roc|→ …]]) can be followed:
+// the notice is read from the page it is on and shown under the rumour, as it is there today.
+// Notices are folded on their own page, so a link to one of them opens it.
 import { button, el, say } from "./etor-ui"
 
-const NOTICE = 'a[href*="questboard#"]'
+const NOTICE = 'a[href*="#^q-"]'
 type Rumour = { text: string; where: string; notice: string }
 
 function collect(root: HTMLElement): Rumour[] {
@@ -31,7 +32,7 @@ function collect(root: HTMLElement): Rumour[] {
   return pool
 }
 
-// The Questboard page, downloaded once per visit.
+// The pages with the notices, each downloaded once per visit.
 const boards = new Map<string, Promise<Document>>()
 function readBoard(page: string, cache: RequestCache): Promise<Document> {
   const board = fetch(page, { cache }).then(async (r) => {
@@ -41,6 +42,23 @@ function readBoard(page: string, cache: RequestCache): Promise<Document> {
   board.catch(() => boards.delete(page))
   boards.set(page, board)
   return board
+}
+
+function unfold(notice: HTMLElement) {
+  notice.classList.remove("is-collapsed")
+  notice.querySelector(".callout-fold")?.classList.remove("is-collapsed")
+  const content = notice.querySelector<HTMLElement>(":scope > .callout-content")
+  if (content) content.style.gridTemplateRows = "1fr"
+}
+
+// The notice the address points to (…#^q-roc).
+function openLinked() {
+  const id = decodeURIComponent(location.hash.slice(1))
+  if (!id.startsWith("^q-")) return
+  const notice = document.getElementById(id)
+  if (!notice?.classList.contains("is-collapsed")) return
+  unfold(notice)
+  notice.scrollIntoView({ behavior: "instant" })
 }
 
 async function readNotice(address: string): Promise<HTMLElement> {
@@ -53,7 +71,11 @@ async function readNotice(address: string): Promise<HTMLElement> {
   if (!found) throw new Error("no notice " + id)
   const notice = document.importNode(found, true)
   notice.removeAttribute("id")
-  // the links are written for the Questboard's own address
+  // here it is always open: there is nothing to click
+  notice.classList.remove("is-collapsible", "is-collapsed")
+  notice.querySelector(".fold-callout-icon")?.remove()
+  unfold(notice)
+  // the links are written for the address of the page they are on
   for (const a of Array.from(notice.querySelectorAll("a[href]"))) a.setAttribute("href", new URL(a.getAttribute("href")!, page).href)
   return notice
 }
@@ -122,7 +144,15 @@ function setupRumours() {
   }
 }
 
-document.addEventListener("nav", setupRumours)
+document.addEventListener("nav", () => {
+  setupRumours()
+  openLinked()
+})
+window.addEventListener("hashchange", openLinked)
+// a link to a notice on the same page: the router changes the address without a hashchange
+document.addEventListener("click", (e) => {
+  if ((e.target as Element | null)?.closest?.(NOTICE)) setTimeout(openLinked)
+})
 setupRumours()
 
 // For tsc only: componentResources imports this file as the script text (a string).

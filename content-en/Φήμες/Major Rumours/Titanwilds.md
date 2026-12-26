@@ -1,6 +1,8 @@
 ---
 title: Titanwilds
 description: “Whatever lives there is bigger than you. Even the grass.”
+aliases:
+  - "Φήμες/Titanwilds"
 ---
 
 > “Whatever lives there is bigger than you. Even the grass.”

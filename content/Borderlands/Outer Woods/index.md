@@ -54,7 +54,7 @@ description: Τα δάση, οι λόφοι και οι βάλτοι ανάμε�
 | [[H1]] | **Sacrificial Pedestal.** Βράχος με ρούνους, ένα πέτρινο golem, ιερό της Chauntea. |
 | [[H2]] | **Silver Statue.** Ασημένιο άγαλμα, καταρράκτης με harpies, manticores. |
 | [[H3]] | **[[The Sunless Citadel]].** Ένα φρούριο θαμμένο σε ρήγμα της γης. |
-| [[H4]] | **Old Battle-Scarred Oak.** Μια καμένη βελανιδιά που καπνίζει. Εκεί βρέθηκε η είσοδος του [[Ember Forge]]. |
+| [[H4]] | **Old Battle-Scarred Oak.** Μια καμένη βελανιδιά που καπνίζει. Εκεί ήταν η είσοδος του [[Ember Forge]], που καταστράφηκε. |
 | [[H5]] | **[[The Swamp Temple of Chauntea\|Temple of Chauntea]].** Ιστοί αράχνης και ένας ναός στον βάλτο. Δυνάμεις του χάους. |
 | [[H6]] | **Collapsed Mine.** Ένα ορυχείο και ο τάφος του Elishar. |
 | [[H7]] | **[[Whispering Cairn]].** Ένα εγκαταλειμμένο χωριό και ένα dungeon. Δυνάμεις του χάους. |
