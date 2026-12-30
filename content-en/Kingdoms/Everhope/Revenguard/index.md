@@ -32,7 +32,7 @@ The [[Χαρακτήρες/Player Characters/First Barons of Revenguard/index|Fi
 Every shop has its own catalogue, with prices and stock.
 
 - **[[The Crimson Anvil]]**: the smithy of [[Durgan Ironfist]].
-- **[[Argent Forge]]**: the workshop of [[Maelis Stormforge]]. Enchantments for weapons and armor, up to Medium.
+- **[[Argent Forge]]**: the workshop of [[Maelis Stormforge]]. Enchantments for weapons and armor, ready-made magical pieces, rare materials and repairs.
 - **[[Hunters Mark|Hunter's Mark]]**: a shop for rangers and rogues, run by [[Kaelen Thornwood]].
 - **[[Bitterleaf and Brimstone|Bitterleaf & Brimstone]]**: the alchemy shop of [[Brynja Ashkettle]].
 - **[[The Crooked Candle]]**: magic items and scrolls, run by [[Old Merrick Thistlebloom]].
