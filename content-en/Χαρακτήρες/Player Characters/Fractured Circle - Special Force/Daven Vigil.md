@@ -23,6 +23,35 @@ Three weeks ago, the Order sent him to find where the blue lights come from, the
 
 Tonight, at the crossroads where the road to Illfelin disappears into the forest, a hooded woman was waiting for him. She was not afraid of the eye on his shield. She looked at the crystal on his belt and gave him a note sealed with a [[Σπασμένος Κύκλος|broken circle]]. “You hunt mages,” she said. “Tonight, in the Necropolis, the western gate. The crystal knows the way.” And before he could ask anything, she was gone. Daven does not know who she is, nor why she wants him there. He knows he should have reported it to Ser Halvard. He did not.
 
+## Bastion: The Tower of the Open Eye
+
+![[bastion-vigil.jpg|The Tower of the Open Eye]]
+
+The tower has only one large window, and the window is looking at you. Behind the glass burns a light that is not allowed to go out. On one side is the forest, on the other the rooftops of the city. And directly opposite, another tower, with a telescope. One of the two is watching the other. It is not clear who started it.
+
+- **Where:** [[Revenguard]], on the north-western wall, opposite Dorian Vex's Observatory. It belongs to the Order of the Watchful Eye.
+- **Who keeps it:** Hew Latch, the lamplighter. He is blind, and keeps the light burning by the feel of its heat on his face. He is the first to know when someone is lying.
+
+| Special facility | What it is here | What it gives |
+| --- | --- | --- |
+| **Library** | The archives of the Order: mages, wards, ruins. | **Research:** up to three true pieces of information on one subject, before the next expedition. |
+| **Barrack** | A few novices of the Order, who defend the tower. | **Recruit:** up to four Bastion Defenders each time, for free. It holds twelve. |
+| *The third* | *You choose it.* | *See the list below.* |
+
+Every seven days you can give one order to each special facility, as long as the character is in the bastion. While they are away, their people simply keep it running.
+
+> [!tip]- Choose the third special facility
+> - **Armory** (Trade): weapons and armor for the people who guard the bastion, the Bastion Defenders. In an attack, losses are rolled on d8s instead of d6s, so fewer of them fall. It costs 100 gp, plus 100 gp for each defender. After the attack it has to be stocked again.
+> - **Garden** (Harvest): you choose one kind of garden. Food: rations for 100 days. Herb: ten Healer's Kits or one Potion of Healing. Poison: two Antitoxins or one Basic Poison. Decorative: bouquets, perfumes or candles.
+> - **Sanctuary** (Craft): a Holy Symbol or a Druidic Focus. And after a Long Rest in the bastion, one Healing Word without a spell slot, once within the next seven days.
+> - **Smithy** (Craft): anything that can be made with Smith's Tools.
+> - **Storehouse** (Trade): it buys ordinary goods worth up to 500 gp, and later sells them for 10% more.
+> - **Workshop** (Craft): anything that can be made with six kinds of Artisan's Tools. And a Short Rest there gives Heroic Inspiration.
+>
+> The Arcane Study is not on the list, because it needs a character who casts spells with an Arcane Focus or with a tool.
+>
+> When you decide, tell the DM so that it can be written here.
+
 ## Backpack / Special items
 
 <div class="pc-box"><textarea class="pc-note" data-key="daven-backpack" rows="8" aria-label="Backpack / Special items: Daven" placeholder="Equipment, special items, gold..."></textarea></div>

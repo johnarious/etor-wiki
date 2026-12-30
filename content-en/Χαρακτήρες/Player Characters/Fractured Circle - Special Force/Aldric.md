@@ -54,6 +54,35 @@ In Etor, Edar is a forgotten god, and he is fading. All he has left is an old ce
 - **Brother Oren Vaelis**, the blind priest in the old cellar in Revenguard. He is the last cleric of Edar, he keeps the “Book of Unapologized Oaths”, and he is Aldric's conscience.
 - **Vespera, “The Pale Quill”**, the hooded woman. She works for the [[Σπασμένος Κύκλος|Fractured Circle]], in the network of [[Severin Hale]]. He finds her in Illfelin or at [[The Crooked Candle]]. She brings crystals, rumours and leads about the Doomvault. Her leads are true, but they come at a moral price.
 
+## Bastion: The House of the Empty Chair
+
+![[bastion-aldric.jpg|The House of the Empty Chair]]
+
+The table is laid for twelve, and five sit down to eat. At its head stands a tall chair with a cloak over its back. It is Ilsabet's chair, and Ilsabet sits next to it, on a stool. “This one is for whoever is still missing,” she says, and changes the candle.
+
+- **Where:** [[Revenguard]], just inside the Eastern Gate, on the road to the square. An old stone house that Ilsabet was fixing up with her own hands before she was taken.
+- **Who keeps it:** Berrick Stroud, Ilsabet's old steward. While she was away, he scolded anyone who said “was” instead of “is”. Now that she is back, he will not let her lift so much as a bucket.
+
+| Special facility | What it is here | What it gives |
+| --- | --- | --- |
+| **Sanctuary** | A corner for prayer to Edar, under the stained glass window with the scales. Brother Oren's shrine, in the old cellar, is separate. | **Craft:** a Holy Symbol or a Druidic Focus. After a Long Rest here, one Healing Word without a spell slot, once within the next seven days. |
+| **Barrack** | People who were saved and want to fight. They are not soldiers yet. | **Recruit:** up to four Bastion Defenders each time, for free. It holds twelve. |
+| *The third* | *You choose it.* | *See the list below.* |
+
+Every seven days you can give one order to each special facility, as long as the character is in the bastion. While they are away, their people simply keep it running.
+
+> [!tip]- Choose the third special facility
+> - **Armory** (Trade): weapons and armor for the people who guard the bastion, the Bastion Defenders. In an attack, losses are rolled on d8s instead of d6s, so fewer of them fall. It costs 100 gp, plus 100 gp for each defender. After the attack it has to be stocked again.
+> - **Garden** (Harvest): you choose one kind of garden. Food: rations for 100 days. Herb: ten Healer's Kits or one Potion of Healing. Poison: two Antitoxins or one Basic Poison. Decorative: bouquets, perfumes or candles.
+> - **Library** (Research): up to three true pieces of information about a legend, an event, a place, a person or an object.
+> - **Smithy** (Craft): anything that can be made with Smith's Tools.
+> - **Storehouse** (Trade): it buys ordinary goods worth up to 500 gp, and later sells them for 10% more.
+> - **Workshop** (Craft): anything that can be made with six kinds of Artisan's Tools. And a Short Rest there gives Heroic Inspiration.
+>
+> The Arcane Study is not on the list, because it needs a character who casts spells with an Arcane Focus or with a tool.
+>
+> When you decide, tell the DM so that it can be written here.
+
 ## Backpack / Special items
 
 <div class="pc-box"><textarea class="pc-note" data-key="aldric-backpack" rows="8" aria-label="Backpack / Special items: Aldric" placeholder="Equipment, special items, gold..."></textarea></div>

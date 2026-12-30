@@ -45,6 +45,34 @@ Three former adventurers, who now have their own shops in Revenguard.
 - **[[Brynja Ashkettle]]**, a former artificer, of [[Bitterleaf and Brimstone|Bitterleaf & Brimstone]]. She stitched up his scar, with nothing divine.
 - **Varek Holt, “Three-Fingers”**, a former rogue, of The Scales of Ash, near the western gate. Maps, spoils, trophies and rumours. He takes Bram's “scraped” spoils, and is his ears in the market.
 
+## Bastion: Nobody's Forge
+
+![[bastion-bram.jpg|Nobody's Forge]]
+
+The granary burned, but the beams held. Now they carry a roof over a fire Bram lit himself. Behind it stands the city wall, cracked. A ploughshare hangs above the door, and on the walls hang weapons with their symbols scraped off. In the yard, wheat is coming up through the ash.
+
+- **Where:** [[Revenguard]], at the edge of the Ash, the burned side of the old city, next to the southern breach in the wall. It was the granary that the farmers of Elmvale kept in the city.
+- **Who keeps it:** Wat Tiller, an old farmer from the valley next to Elmvale. He works without asking for wages, and does not say why.
+
+| Special facility | What it is here | What it gives |
+| --- | --- | --- |
+| **Smithy** | Here he scrapes and reworks every weapon. | **Craft:** anything that can be made with Smith's Tools. |
+| **Armory** | The wall with the mortal arsenal. It arms whoever stands in the breach. | **Trade:** it arms the Bastion Defenders. In an attack, losses are rolled on d8s instead of d6s. It costs 100 gp, plus 100 gp for each defender; with the Smithy, half that. After the attack it has to be stocked again. |
+| *The third* | *You choose it.* | *See the list below.* |
+
+Every seven days you can give one order to each special facility, as long as the character is in the bastion. While they are away, their people simply keep it running.
+
+> [!tip]- Choose the third special facility
+> - **Barrack** (Recruit): up to four Bastion Defenders each time, for free. It holds twelve.
+> - **Garden** (Harvest): you choose one kind of garden. Food: rations for 100 days. Herb: ten Healer's Kits or one Potion of Healing. Poison: two Antitoxins or one Basic Poison. Decorative: bouquets, perfumes or candles.
+> - **Library** (Research): up to three true pieces of information about a legend, an event, a place, a person or an object.
+> - **Storehouse** (Trade): it buys ordinary goods worth up to 500 gp, and later sells them for 10% more.
+> - **Workshop** (Craft): anything that can be made with six kinds of Artisan's Tools. And a Short Rest there gives Heroic Inspiration.
+>
+> Two are not on the list: the Arcane Study needs a character who casts spells with an Arcane Focus or with a tool, and the Sanctuary one who casts them with a Holy Symbol or a Druidic Focus.
+>
+> When you decide, tell the DM so that it can be written here.
+
 ## Backpack / Special items
 
 <div class="pc-box"><textarea class="pc-note" data-key="bram-backpack" rows="8" aria-label="Backpack / Special items: Bram" placeholder="Equipment, special items, gold..."></textarea></div>

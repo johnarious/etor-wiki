@@ -93,6 +93,35 @@ He had made his peace with the end of his life. Now that he is here again, he do
 - **A house of healing.** To open one in Everhope that will combine medicine with illusions, to help those in need. He may dedicate it to his wife's memory. *Motive: giving, and leaving something behind.*
 - **A new reason to live.** To form real bonds with his companions, to find his purpose again, and little by little to want to make use of the second life he was given.
 
+## Bastion: The Theatre of the Sea
+
+![[bastion-valu.jpg|The Theatre of the Sea]]
+
+Where the seats used to be, now there are beds. It smells of vinegar, thyme and salt. On the stage, where everyone knows there is a wall, the sun is setting into the sea. An old man in the front row asks them to turn the waves down a little.
+
+- **Where:** [[Revenguard]], in the Ash, the burned side of the old city, next to [[Sister Calia]]'s Garden of Names. It used to be a closed theatre.
+- **Who keeps it:** Odile Marsh, the theatre's prompter since the days of Greyfield. She knows every part by heart, and not one patient's name. She calls them by the names of heroes, and they like it.
+
+| Special facility | What it is here | What it gives |
+| --- | --- | --- |
+| **Garden (Herb)** | The balconies, full of herbs. | **Harvest:** ten Healer's Kits or one Potion of Healing. |
+| **Sanctuary** | The stage, under the two masks. It works with his holy symbol, the coin. | **Craft:** a Holy Symbol or a Druidic Focus. After a Long Rest here, one Healing Word without a spell slot, once within the next seven days. |
+| *The third* | *You choose it.* | *See the list below.* |
+
+Every seven days you can give one order to each special facility, as long as the character is in the bastion. While they are away, their people simply keep it running.
+
+> [!tip]- Choose the third special facility
+> - **Armory** (Trade): weapons and armor for the people who guard the bastion, the Bastion Defenders. In an attack, losses are rolled on d8s instead of d6s, so fewer of them fall. It costs 100 gp, plus 100 gp for each defender. After the attack it has to be stocked again.
+> - **Barrack** (Recruit): up to four Bastion Defenders each time, for free. It holds twelve.
+> - **Library** (Research): up to three true pieces of information about a legend, an event, a place, a person or an object.
+> - **Smithy** (Craft): anything that can be made with Smith's Tools.
+> - **Storehouse** (Trade): it buys ordinary goods worth up to 500 gp, and later sells them for 10% more.
+> - **Workshop** (Craft): anything that can be made with six kinds of Artisan's Tools. And a Short Rest there gives Heroic Inspiration.
+>
+> The Arcane Study is not on the list, because it needs a character who casts spells with an Arcane Focus or with a tool.
+>
+> When you decide, tell the DM so that it can be written here.
+
 ## Backpack / Special items
 
 <div class="pc-box"><textarea class="pc-note" data-key="valu-backpack" rows="8" aria-label="Backpack / Special items: Valu" placeholder="Equipment, special items, gold..."></textarea></div>
