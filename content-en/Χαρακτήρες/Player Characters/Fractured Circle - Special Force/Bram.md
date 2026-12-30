@@ -1,6 +1,6 @@
 ---
 title: Bram
-description: A farmer from Zyrraketh, settled in Elmvale, who lost his family to the paladins of Pelor.
+description: A farmer from Zyrraketh. The Order of Pelor burned his village, and he hunts the two who led it.
 ---
 
 <p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>2</b></a></p>
@@ -10,11 +10,40 @@ description: A farmer from Zyrraketh, settled in Elmvale, who lost his family to
 **Player:** Apostolis
 **Party:** [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]]
 
+Bram, “The Plowman”. Human, fighter (Battle Master). No gods and no patrons.
+
+> “I take no borrowed power, not from those above and not from those below. I slaughter them with their own creations.”
+
 ## Backstory
+
+### The valley
 
 He grew up a simple farmer in Zyrraketh. At 21 he came with his family in one of the first waves of otherworlders, and they set up a farm in Elmvale, near Greyfield (today [[Revenguard]]).
 
-When he was 22, the Paladins and Clerics of Pelor burned his valley “for the greater good”, killing his family (Millie, Valleria). When he buried them with his own hands, he also refused the power of the Patron, the “voice from the grave”. He learned to fight on his own, and with his file he scrapes every holy symbol off his spoils.
+When he was 22, the Order of Pelor burned his valley “for the greater good”. Before they set the fire, they branded the whole village with a red-hot iron. Their officer, Ser Cassian Veren, held Bram down in the mud, and their leader, Commander Solen Karr, pressed the iron to his cheek. They killed his family, Millie and Valleria.
+
+He buried them with his bare hands, and tore the brand from his own cheek.
+
+### The voice from the grave
+
+At the graves, a presence offered him a bargain: the “voice from the grave”. Bram refused its power. But it still haunts him in his most desperate moments, waiting for the day steel is not enough.
+
+### The weapons
+
+He learned to fight on his own. He collects and tests every weapon and every tool, and with his file he scrapes every holy symbol off his spoils. He has one aim: to find the mortal arsenal that will bring down the officer, and lead him to the leader.
+
+## Goals
+
+- **Ser Cassian Veren, the officer.** A cold Paladin-Captain of Pelor. He led the detachment. He has an old knife scar on his neck, below the right ear.
+- **Commander Solen Karr, the leader.** High Inquisitor of Pelor. He ordered the slaughter. He has a black and gold tattoo of a sun with twelve rays, from the nape of his neck to his temple, which glows red-hot with divine magic.
+
+## Contacts
+
+Three former adventurers, who now have their own shops in Revenguard.
+
+- **[[Kaelen Thornwood]]**, a former ranger, of [[Hunters Mark|Hunter's Mark]]. He helps him with tracking and hunting.
+- **[[Brynja Ashkettle]]**, a former artificer, of [[Bitterleaf and Brimstone|Bitterleaf & Brimstone]]. She stitched up his scar, with nothing divine.
+- **Varek Holt, “Three-Fingers”**, a former rogue, of The Scales of Ash, near the western gate. Maps, spoils, trophies and rumours. He takes Bram's “scraped” spoils, and is his ears in the market.
 
 ## Backpack / Special items
 

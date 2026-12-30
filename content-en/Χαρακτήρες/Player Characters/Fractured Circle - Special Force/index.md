@@ -17,8 +17,8 @@ The second column shows each character's [[Plot Points]]. We update them after e
 
 | Character | Plot Points | Player | At a glance |
 | --- | :---: | --- | --- |
-| [[Aldric]] | 2 | Vasilis Ster. | Squire to a lady knight of Edar. He swore to bring her back. |
-| [[Bram]] | 2 | Apostolis | A farmer from Zyrraketh, settled in Elmvale, who lost his family to the paladins of Pelor. |
+| [[Aldric]] | 2 | Vasilis Ster. | A knight of Edar. He brought his mentor back from the Doomvault, and hunts those who betrayed her. |
+| [[Bram]] | 2 | Apostolis | A farmer from Zyrraketh. The Order of Pelor burned his village, and he hunts the two who led it. |
 | [[Daven Vigil\|Daven Vigil “the Bloodhound”]] | 1 | Antonis | A mage hunter of the Order of the Watchful Eye. |
 | [[Nuri]] | 2 | Vasilis Tsi. | A child from Zyrraketh who hears voices. |
 | [[Severin\|Sehrevin]] | 2 | Alex | Drow elf, arcane trickster, from the Cult of the Dragon. |
@@ -40,7 +40,9 @@ What belongs to the whole party. If you find, give away or use up something, tel
 A personal quest gives 1 Plot Point for every session in which you try to achieve it.
 
 **In progress**
-- **Aldric:** Find Ilsabet
 - **Sehrevin:** Find Mergrim
 - **Sehrevin:** Kill his sister
 - **Sehrevin:** Take revenge on Phaia
+
+**Completed**
+- **Aldric:** Find Ilsabet

@@ -1,6 +1,6 @@
 ---
 title: Aldric
-description: Squire to a lady knight of Edar. He swore to bring her back.
+description: A knight of Edar. He brought his mentor back from the Doomvault, and hunts those who betrayed her.
 ---
 
 <p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>2</b></a></p>
@@ -10,15 +10,49 @@ description: Squire to a lady knight of Edar. He swore to bring her back.
 **Player:** Vasilis Ster.
 **Party:** [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]]
 
+Aldric Vale, “the Oathbound”. Human, paladin (Oath of Vengeance), knight of Edar.
+
+> “I swore to Edar that those who took her will pay. I did not ask forgiveness for that oath.”
+
 ## Backstory
 
-Aldric grew up as the second son of House Vale, a small noble house that came to [[Everhope]] with the first caravans of settlers, back when Greyfield was becoming [[Revenguard]]. The title would go to his brother; Aldric took the sword and the shield. At fifteen he became squire to Dame Ilsabet Corran, a knight of Edar whom the faithful called “chosen”: when she swore an oath, anyone near her who was telling lies could not bear to look her in the eye.
+### The second son
 
-A few weeks ago, Ilsabet followed rumours of wagons passing by night towards [[H14|Illfelin]], at the edge of the ruins of Eldarion. Aldric was with her. In the forest, men with robes and dragon symbols were waiting for them. They did not want Aldric; they left him for dead. They wanted her. The last thing he saw was a [[Η Λευκή Μάσκα|white mask]] leaning over her, as if weighing her up.
+Aldric is the second son of Lord Edwin Vale, from a small noble house of Ashe, today's Zyrraketh. The title would go to his older brother, Corwen; Aldric took the sword and the shield. The house came to [[Black Keep]] with the first caravans of settlers, and settled in [[Revenguard]].
 
-He woke in a house in Illfelin. Three days of fever, and on the third night, before the symbol of Edar, he did not pray for mercy. He swore the Oath of Vengeance: to hunt down those who took her, to show no mercy to those who do this to the innocent, to see it through to the end by whatever means it takes, and to bring Ilsabet back. The villagers told him of blue lights in the [[H14|Necropolis]] and of wagons that go in and never come out.
+At fifteen he became squire to Dame Ilsabet Corran, a knight of Edar whom the faithful called “chosen”: when she swore an oath, anyone near her who was telling lies could not bear to look her in the eye.
 
-Tonight, at the crossroads where the road to Illfelin disappears into the forest, a hooded woman was waiting for him. She gave him a piece of blue crystal, cold as ice, and a note sealed with a [[Σπασμένος Κύκλος|broken circle]]. “Those who took her are our enemies too,” she said. “The Necropolis, the western gate, tonight. The crystal will show you the way.” Aldric does not know who these people are, nor why they are helping him. He only knows that his oath leads through there.
+### The ambush
+
+A few weeks before the [[Doomvault]], Ilsabet followed rumours of wagons passing by night towards [[H14|Illfelin]], at the edge of the ruins of Eldarion. Aldric was with her. In the forest, men with robes and dragon symbols were waiting for them. They wanted her, and they left Aldric for dead. The last thing he saw was a [[Η Λευκή Μάσκα|white mask]] leaning over her, as if weighing her up.
+
+It was one of their own who gave them up. Ser Hadrian Drene was once Ilsabet's brother-knight in the service of Edar, until he broke. He was the one who betrayed her, and he was the one who left Aldric alive on purpose.
+
+### The oath
+
+He woke in a house in Illfelin. Three days of fever, and on the third night, before the symbol of Edar, he did not pray for mercy. He swore the Oath of Vengeance: to hunt down those who took her, to show no mercy to those who do this to the innocent, to see it through to the end by whatever means it takes, and to bring Ilsabet back. From then on, every night he carved a line into his shield, one for each day she was gone.
+
+The villagers told him of blue lights in the [[H14|Necropolis]] and of wagons that go in and never come out. At the crossroads where the road to Illfelin disappears into the forest, a hooded woman was waiting for him: Vespera. She gave him a piece of blue crystal, cold as ice, and a note sealed with a [[Σπασμένος Κύκλος|broken circle]]. “Those who took her are our enemies too,” she said. “The Necropolis, the western gate, tonight. The crystal will show you the way.” That night Aldric did not know who these people were, nor why they were helping him. He only knew that his oath led through there.
+
+### The return
+
+Aldric brought Ilsabet back from the Doomvault. The lines on the shield stopped. But he keeps them, to remember that the account with those who took her is still open.
+
+### The last flame of Edar
+
+In Etor, Edar is a forgotten god, and he is fading. All he has left is an old cellar in Revenguard, which is his shrine. Aldric carries the burden of keeping his law alive, without letting vengeance corrupt him.
+
+## Goals
+
+- **Ser Hadrian Drene, “the Broken Scales”.** The traitor of the ambush. He wears black armor with the sun of Edar cracked.
+- **[[The White Mask]].** The leader of the [[Cult of the Dragon]]. She was the one leaning over Ilsabet, for the experiments in the [[Temples of Extraction]]. She is the first target of his Vow of Enmity. He wants both her and Drene to stand before Edar.
+- **Ilsabet.** She is back, and he will help her get back on her feet.
+
+## Contacts
+
+- **Corwen Vale**, his older brother, in Revenguard. He handles the house's diplomacy with Baroness Seraphine Halcyra, and some suspicious loans. He presses Aldric to return to the family.
+- **Brother Oren Vaelis**, the blind priest in the old cellar in Revenguard. He is the last cleric of Edar, he keeps the “Book of Unapologized Oaths”, and he is Aldric's conscience.
+- **Vespera, “The Pale Quill”**, the hooded woman. She works for the [[Σπασμένος Κύκλος|Fractured Circle]], in the network of [[Severin Hale]]. He finds her in Illfelin or at [[The Crooked Candle]]. She brings crystals, rumours and leads about the Doomvault. Her leads are true, but they come at a moral price.
 
 ## Backpack / Special items
 
