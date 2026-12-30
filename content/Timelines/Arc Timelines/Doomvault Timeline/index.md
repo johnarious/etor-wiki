@@ -64,7 +64,7 @@ aliases:
 
 → [[Η Λευκή Μάσκα]] · [[Σπασμένος Κύκλος]]
 
-<p class="etor-when"><span>🚪</span>Φεβρουάριος 0006 WL</p>
+<p class="etor-when"><span>🚪</span>12/3/0006 WL</p>
 
 ### The Hall of Gates
 
@@ -72,7 +72,7 @@ aliases:
 
 → [[Severin Hale]] · [[Session 29 - Η Αίθουσα των Πυλών|Session 29]]
 
-<p class="etor-when"><span>🌲</span>Φεβρουάριος 0006 WL</p>
+<p class="etor-when"><span>🌲</span>12/3/0006 WL</p>
 
 ### Into the Forests of Slaughter
 
@@ -81,7 +81,7 @@ aliases:
 
 → [[Forests of Slaughter]] · [[Session 29 - Η Αίθουσα των Πυλών|Session 29]]
 
-<p class="etor-when"><span>💀</span>Φεβρουάριος 0006 WL</p>
+<p class="etor-when"><span>💀</span>12/3/0006 WL</p>
 
 ### Masters’ Domain
 
@@ -90,13 +90,30 @@ aliases:
 
 → [[Masters Domain|Masters' Domain]] · [[Session 30 - Masters Domain|Session 30]]
 
-<p class="etor-when"><span>🤝</span>Φεβρουάριος 0006 WL</p>
+<p class="etor-when"><span>🤝</span>12/3/0006 WL</p>
 
 ### The Alliance with the Trolls
 
 - Οι ήρωες κρατούν την υπόσχεσή τους: φέρνουν στην troll έναν μάγο της Cult. Τα trolls είναι πια με το μέρος τους, και η troll τούς δίνει το δικό της glyph key.
-- Τη συνέχεια τη γράφετε εσείς.
 
 → [[Forests of Slaughter]] · [[Session 30 - Masters Domain|Session 30]]
+
+<p class="etor-when"><span>⚔️</span>13/3/0006 WL</p>
+
+### Alia and Tarul Var
+
+- Οι ήρωες κάνουν συμμαχία με τον Ilsem, έναν vampire, και βρίσκουν την Alia, την αδερφή της [[Ilsa]].
+- Με τη βοήθειά της νικούν τον lich Tarul Var, αλλά εκείνος το σκάει. Από το χέρι του πεθαίνει η Ilsabet, η μέντορας του [[Aldric]].
+
+→ [[Ilsa]] · [[Session 31 - Tarul Var|Session 31]]
+
+<p class="etor-when"><span>🏕️</span>14/3/0006 WL</p>
+
+### Out of the Doomvault
+
+- Το Doomvault φυλάγεται πια πολύ καλά. Οι ήρωες γυρίζουν στη [[Revenguard]] για ανεφοδιασμό.
+- Τη συνέχεια τη γράφετε εσείς.
+
+→ [[Revenguard]] · [[Session 32 - Explore the Hills|Session 32]]
 
 </div>

@@ -25,7 +25,6 @@ Distances are in hexes, without crossing any hex that chaos holds. Where it says
 | [[O7]] | Hills with forest | 5 | 4 | A supernatural phenomenon |
 | [[O1]] | Wooded slopes | 5 | 5 | Ruins. Caverns. |
 | E3 | Dry hills | – | 2 | None |
-| E7 | Dry hills | – | 2 | None |
 | E8 | Dry hills | – | 3 | None |
 | E4 | Green hills | – | 3 | None |
 
@@ -164,12 +163,12 @@ The Leader, the Lorekeeper and the Cartographer earn [[Plot Points]].
 - **What you need:** silence, someone who knows magic, and an escape plan.
 - **Who it is for:** the experienced. The tribes of the caves are right above.
 
-### E3, E7, E8 and E4 · The eastern hills
+### E3, E8 and E4 · The eastern hills
 
-<div class="etor-hexmini" data-hex="E3, E7, E8, E4"></div>
+<div class="etor-hexmini" data-hex="E3, E8, E4"></div>
 
-- **How to get there:** from [[E2]], east of the lake. E3 and E7 are 2 hexes away, one day. E8 and E4 are 3 hexes away, two days.
-- **What can be seen:** dry hills, greener in E4. There are no signs on the map.
+- **How to get there:** from [[E2]], east of the lake. E3 is 2 hexes away, one day. E8 and E4 are 3 hexes away, two days. You can also reach E8 through [[E7]].
+- **What can be seen:** dry hills, greener in E4. There are no signs on the map. In [[E7]], right next to them, the heroes saw two black dragons.
 - **What you need:** water, and wax for your ears if you pass by the [[E2|Orchestra of Husks]].
 - **Who it is for:** Cartographers. The map is empty here.
 

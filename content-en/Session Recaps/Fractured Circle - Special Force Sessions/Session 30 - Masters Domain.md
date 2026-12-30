@@ -5,7 +5,7 @@ description: Six rooms of the Masters' Domain cleared, one orc set free and an a
 
 **Party:** [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]]
 
-[[Session 29 - Η Αίθουσα των Πυλών|← Session 29]]
+[[Session 29 - Η Αίθουσα των Πυλών|← Session 29]] · [[Session 31 - Tarul Var|Session 31 →]]
 
 ## Masters' Domain
 

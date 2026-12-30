@@ -3,7 +3,7 @@ title: "Zodos, The Still Winter"
 description: Former member of the Honor Guard. Student of the Monastery of the Eternal Seal.
 ---
 
-<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>0</b></a></p>
+<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>2</b></a></p>
 
 <div class="etor-forms">
 <figure><img src="pc-zodos.jpg" alt="Zodos"><figcaption>Zodos</figcaption></figure>
@@ -52,6 +52,41 @@ Now travelling as an adventurer, Zodos searches for Moleth, the mysterious diabo
 He still believes in the clan's ideals, even if the clan itself has turned its back on him. He seeks neither revenge nor wealth, only answers and the opportunity to fulfill his oath.
 
 He is Zodos, The Still Winter. And his watch is not yet over.
+
+## Bastion: The Frozen Watch
+
+![[bastion-zodos.jpg|The Frozen Watch]]
+
+The door opens, and your breath turns to mist. A ramp goes down into a round hall of ice. In the walls, dozens of deposit boxes, and in some of them you can still see what they keep: a crown, a violin, a child's shoe. In the middle, a candle. Its flame does not move at all. One box, right across from it, is empty.
+
+- **Where:** [[Revenguard]], in the Rows, under an empty lot. Above ground there is only a low stone building with a round iron door. Nobody built there, because the soil never thaws.
+- **Who keeps it:** Sigga Marl, an old former burglar of Greyfield. She lost two fingers to the cold. She was the last guard, and she still grumbles that Zodos sits on the wrong side of the candle.
+
+Where it is on the [[Revenguard#The map of the city|map of the city]]:
+
+<div class="etor-citymap">
+<img src="revenguard-map-en.webp" alt="Map of Revenguard" width="1600" height="1520">
+<span class="etor-pin" style="left:69.59%;top:29.80%"><span>Zodos</span></span>
+</div>
+
+| Special facility | What it is here | What it gives |
+| --- | --- | --- |
+| **Storehouse** | The deposit boxes. Here the party keeps whatever should not be out in the world, and from here ice is sold to the caravans. | **Trade:** it buys ordinary goods worth up to 500 gp, and later sells them for 10% more. |
+| **Library** | The ledgers: who left what, when, and who took it. Here he searches for Moleth. | **Research:** up to three true pieces of information about a subject, before the next expedition. |
+| *The third* | *You choose it.* | *See the list below.* |
+
+Every seven days you can give one order to each special facility, as long as the character is in the bastion. While they are away, their people simply keep it running.
+
+> [!tip]- Choose the third special facility
+> - **Armory** (Trade): weapons and armor for the people who guard the bastion, the Bastion Defenders. In an attack, losses are rolled on d8s instead of d6s, so fewer of them fall. It costs 100 gp, plus 100 gp for each defender. After the attack it has to be stocked again.
+> - **Barrack** (Recruit): up to four Bastion Defenders each time, for free. It holds twelve.
+> - **Garden** (Harvest): you choose one kind of garden. Food: rations for 100 days. Herb: ten Healer's Kits or one Potion of Healing. Poison: two Antitoxins or one Basic Poison. Decorative: bouquets, perfumes or candles.
+> - **Smithy** (Craft): anything that can be made with Smith's Tools.
+> - **Workshop** (Craft): anything that can be made with six kinds of Artisan's Tools. And a Short Rest there gives Heroic Inspiration.
+>
+> Two are not on the list: the Arcane Study needs a character who casts spells with an Arcane Focus or with a tool, and the Sanctuary one who casts them with a Holy Symbol or a Druidic Focus.
+>
+> When you decide, tell the DM so that it can be written here.
 
 ## Backpack / Special items
 

@@ -59,7 +59,7 @@ Every coloured name is a link. Click it, or hover over it for a quick look.
 **[[Session Recaps/index|Session Recaps]]**: what happened in each session, party by party, with links to every NPC and place that appeared. They go up after each session.
 
 - [[Session Recaps/First Barons of Revenguard Sessions/index|First Barons of Revenguard]]: Sessions 1–18.
-- [[Session Recaps/Fractured Circle - Special Force Sessions/index|Fractured Circle: Special Force]]: Sessions 27–30.
+- [[Session Recaps/Fractured Circle - Special Force Sessions/index|Fractured Circle: Special Force]]: Sessions 27–32.
 
 **[[Plot Points]]**: how you earn points in the sessions and what you get for them. How many each character has: [[Χαρακτήρες/Player Characters/First Barons of Revenguard/index|First Barons of Revenguard]] · [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]].
 

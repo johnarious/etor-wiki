@@ -64,7 +64,7 @@ Everything that has happened around the [[Doomvault]], in order. For the great e
 
 → [[Η Λευκή Μάσκα|The White Mask]] · [[Σπασμένος Κύκλος|Fractured Circle]]
 
-<p class="etor-when"><span>🚪</span>February 0006 WL</p>
+<p class="etor-when"><span>🚪</span>12/3/0006 WL</p>
 
 ### The Hall of Gates
 
@@ -72,7 +72,7 @@ Everything that has happened around the [[Doomvault]], in order. For the great e
 
 → [[Severin Hale]] · [[Session 29 - Η Αίθουσα των Πυλών|Session 29]]
 
-<p class="etor-when"><span>🌲</span>February 0006 WL</p>
+<p class="etor-when"><span>🌲</span>12/3/0006 WL</p>
 
 ### Into the Forests of Slaughter
 
@@ -81,7 +81,7 @@ Everything that has happened around the [[Doomvault]], in order. For the great e
 
 → [[Forests of Slaughter]] · [[Session 29 - Η Αίθουσα των Πυλών|Session 29]]
 
-<p class="etor-when"><span>💀</span>February 0006 WL</p>
+<p class="etor-when"><span>💀</span>12/3/0006 WL</p>
 
 ### Masters’ Domain
 
@@ -90,13 +90,30 @@ Everything that has happened around the [[Doomvault]], in order. For the great e
 
 → [[Masters Domain|Masters' Domain]] · [[Session 30 - Masters Domain|Session 30]]
 
-<p class="etor-when"><span>🤝</span>February 0006 WL</p>
+<p class="etor-when"><span>🤝</span>12/3/0006 WL</p>
 
 ### The Alliance with the Trolls
 
 - The heroes keep their promise: they bring the troll a mage of the Cult. The trolls are on their side now, and the troll gives them her own glyph key.
-- You are the ones writing what comes next.
 
 → [[Forests of Slaughter]] · [[Session 30 - Masters Domain|Session 30]]
+
+<p class="etor-when"><span>⚔️</span>13/3/0006 WL</p>
+
+### Alia and Tarul Var
+
+- The heroes make an alliance with Ilsem, a vampire, and find Alia, the sister of [[Ilsa]].
+- With her help they defeat the lich Tarul Var, but he gets away. Ilsabet, the mentor of [[Aldric]], dies at his hands.
+
+→ [[Ilsa]] · [[Session 31 - Tarul Var|Session 31]]
+
+<p class="etor-when"><span>🏕️</span>14/3/0006 WL</p>
+
+### Out of the Doomvault
+
+- The Doomvault is now very well guarded. The heroes return to [[Revenguard]] to resupply.
+- You are the ones writing what comes next.
+
+→ [[Revenguard]] · [[Session 32 - Explore the Hills|Session 32]]
 
 </div>

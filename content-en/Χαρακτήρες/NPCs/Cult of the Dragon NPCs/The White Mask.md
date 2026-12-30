@@ -31,7 +31,7 @@ The new leader of the [[Cult of the Dragon]]. Nobody has seen her face. They cal
 - [[Ilsa]]: the necromancer who works for her.
 - [[Severin Hale]] and the Fractured Circle: they believe she betrayed the Cult, and they want to stop her.
 - The drow [[Severin|Sehrevin]]: he used to work for her.
-- [[Aldric]]: she was the one leaning over Ilsabet, his mentor, when they took her for the experiments in the Temples of Extraction. He brought Ilsabet back, and now he hunts the White Mask.
+- [[Aldric]]: she was the one leaning over Ilsabet, his mentor, when they took her for the experiments in the Temples of Extraction. Ilsabet died in the Doomvault, at the hands of Tarul Var ([[Session 31 - Tarul Var|Session 31]]), and Aldric now hunts the White Mask.
 - [[Nuri]]: a dragon sent him to find out what she is doing.
 
 → [[Η Λευκή Μάσκα|The rumour]] · [[Doomvault Timeline|Timeline: Doomvault]]

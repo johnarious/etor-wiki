@@ -1,9 +1,9 @@
 ---
 title: Aldric
-description: A knight of Edar. He brought his mentor back from the Doomvault, and hunts those who betrayed her.
+description: A knight of Edar. He lost his mentor in the Doomvault, and hunts those who betrayed her.
 ---
 
-<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>2</b></a></p>
+<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>4</b></a></p>
 
 ![[pc-aldric.jpg|Aldric]]
 
@@ -34,9 +34,9 @@ He woke in a house in Illfelin. Three days of fever, and on the third night, bef
 
 The villagers told him of blue lights in the [[H14|Necropolis]] and of wagons that go in and never come out. At the crossroads where the road to Illfelin disappears into the forest, a hooded woman was waiting for him: Vespera. She gave him a piece of blue crystal, cold as ice, and a note sealed with a [[Σπασμένος Κύκλος|broken circle]]. “Those who took her are our enemies too,” she said. “The Necropolis, the western gate, tonight. The crystal will show you the way.” That night Aldric did not know who these people were, nor why they were helping him. He only knew that his oath led through there.
 
-### The return
+### Ilsabet's death
 
-Aldric brought Ilsabet back from the Doomvault. The lines on the shield stopped. But he keeps them, to remember that the account with those who took her is still open.
+Aldric found Ilsabet in the Doomvault, but he did not bring her back alive. She was killed by Tarul Var, the lich who runs the place ([[Session 31 - Tarul Var|Session 31]]). The lines on the shield stopped. But he keeps them, to remember that the account with those who took her is still open.
 
 ### The last flame of Edar
 
@@ -44,9 +44,9 @@ In Etor, Edar is a forgotten god, and he is fading. All he has left is an old ce
 
 ## Goals
 
-- **Ser Hadrian Drene, “the Broken Scales”.** The traitor of the ambush. He wears black armor with the sun of Edar cracked.
+- **Ser Hadrian Drene, “the Broken Scales”.** The traitor of the ambush. He wears black armor with the sun of Edar cracked. Aldric has asked [[Severin Hale]] to find information about him.
 - **[[The White Mask]].** The leader of the [[Cult of the Dragon]]. She was the one leaning over Ilsabet, for the experiments in the [[Temples of Extraction]]. She is the first target of his Vow of Enmity. He wants both her and Drene to stand before Edar.
-- **Ilsabet.** She is back, and he will help her get back on her feet.
+- **A lead.** In [[E1|Hearthmead]], a young woman saw the Order of Pelor heading south, because of the fires. They were looking for Ilsabet ([[Session 32 - Explore the Hills|Session 32]]).
 
 ## Contacts
 
@@ -58,10 +58,10 @@ In Etor, Edar is a forgotten god, and he is fading. All he has left is an old ce
 
 ![[bastion-aldric.jpg|The House of the Empty Chair]]
 
-The table is laid for twelve, and five sit down to eat. At its head stands a tall chair with a cloak over its back. It is Ilsabet's chair, and Ilsabet sits next to it, on a stool. “This one is for whoever is still missing,” she says, and changes the candle.
+The table is laid for twelve, and four sit down to eat. At its head stands a tall chair with a cloak over its back. It is Ilsabet's chair. The candle in front of it is new. Someone changes it every night.
 
 - **Where:** [[Revenguard]], just inside the Eastern Gate, on the road to the square. An old stone house that Ilsabet was fixing up with her own hands before she was taken.
-- **Who keeps it:** Berrick Stroud, Ilsabet's old steward. While she was away, he scolded anyone who said “was” instead of “is”. Now that she is back, he will not let her lift so much as a bucket.
+- **Who keeps it:** Berrick Stroud, Ilsabet's old steward. He still lays her place every night, and scolds anyone who says “was” instead of “is”.
 
 Where it is on the [[Revenguard#The map of the city|map of the city]]:
 

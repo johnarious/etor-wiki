@@ -10,7 +10,7 @@ type Sheet = { img: string; w: number; h: number; x0: number; y0: number; dx: nu
 const OUTER: Sheet = { img: "outer-woods-hexmap.jpg", w: 530, h: 746, x0: 45, y0: 35.4, dx: 57.06, dy: 65.85, k: 2, m: 1, page: "borderlands/outer-woods/" }
 const STOLEN: Sheet = { img: "stolen-lands-hexmap.jpg", w: 963, h: 655, x0: 40.25, y0: 51, dx: 79.82, dy: 92.2, k: 0, m: 0, page: "borderlands/stolen-lands/" }
 
-const EAST = say("φήμες/ανεξερεύνητα-hexes#e3-e7-e8-και-e4--οι-ανατολικοί-λόφοι", "φήμες/ανεξερεύνητα-hexes#e3-e7-e8-and-e4--the-eastern-hills")
+const EAST = say("φήμες/ανεξερεύνητα-hexes#e3-e8-και-e4--οι-ανατολικοί-λόφοι", "φήμες/ανεξερεύνητα-hexes#e3-e8-and-e4--the-eastern-hills")
 const CAVES = "kingdoms/caves-of-chaos/"
 type Hex = { name: string; k: number; m: number; page: string; sheet: Sheet }
 const outer = (name: string, k: number, m: number, page = OUTER.page + name.toLowerCase(), sheet = OUTER): Hex => ({ name, k: k + 2, m: m + 1, page, sheet })
@@ -26,7 +26,7 @@ const HEXES: Hex[] = [
   outer("Caves of Chaos", 3, 3, CAVES), outer("Caves of Chaos", 5, 3, CAVES), outer("Caves of Chaos", 4, 4, CAVES),
   stolen("Breakwater", 5, 1), stolen("E1", 8, 3), stolen("E2", 9, 3), stolen("E5", 8, 2),
   stolen("E6", 9, 2), stolen("E9", 9, 1), stolen("E10", 10, 1),
-  stolen("E7", 10, 3, EAST), stolen("E3", 10, 4, EAST), stolen("E8", 11, 3, EAST), stolen("E4", 11, 4, EAST),
+  stolen("E7", 10, 3), stolen("E3", 10, 4, EAST), stolen("E8", 11, 3, EAST), stolen("E4", 11, 4, EAST),
 ]
 
 const root = () => (document.body.dataset.basepath ?? "").replace(/\/+$/, "") + "/"

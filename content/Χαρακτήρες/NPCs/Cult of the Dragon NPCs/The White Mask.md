@@ -31,7 +31,7 @@ aliases:
 - [[Ilsa]]: η necromancer που δουλεύει για εκείνη.
 - [[Severin Hale]] και ο Σπασμένος Κύκλος: πιστεύουν ότι πρόδωσε την Cult, και θέλουν να τη σταματήσουν.
 - Ο drow [[Severin|Sehrevin]]: δούλευε για εκείνη.
-- [[Aldric]]: αυτή έσκυψε πάνω από την Ilsabet, τη μέντορά του, όταν την πήραν για τα πειράματα στους Temples of Extraction. Ο Aldric την έφερε πίσω, και τώρα κυνηγάει τη Λευκή Μάσκα.
+- [[Aldric]]: αυτή έσκυψε πάνω από την Ilsabet, τη μέντορά του, όταν την πήραν για τα πειράματα στους Temples of Extraction. Η Ilsabet πέθανε στο Doomvault, από το χέρι του Tarul Var ([[Session 31 - Tarul Var|Session 31]]), και ο Aldric κυνηγάει τώρα τη Λευκή Μάσκα.
 - [[Nuri]]: ένας δράκος τον έστειλε να μάθει τι κάνει.
 
 → [[Η Λευκή Μάσκα|Η φήμη]] · [[Doomvault Timeline|Timeline: Doomvault]]

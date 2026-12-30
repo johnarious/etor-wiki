@@ -59,7 +59,7 @@ socialImage: images/etor-banner.jpg
 **[[Session Recaps/index|Session Recaps]]**: τι έγινε σε κάθε session, party προς party, με link σε κάθε NPC και τόπο που εμφανίστηκε. Ανεβαίνουν μετά από κάθε session.
 
 - [[Session Recaps/First Barons of Revenguard Sessions/index|First Barons of Revenguard]]: Sessions 1–18.
-- [[Session Recaps/Fractured Circle - Special Force Sessions/index|Fractured Circle: Special Force]]: Sessions 27–30.
+- [[Session Recaps/Fractured Circle - Special Force Sessions/index|Fractured Circle: Special Force]]: Sessions 27–32.
 
 **[[Plot Points]]**: πώς κερδίζετε πόντους στα sessions και τι παίρνετε με αυτούς. Πόσους έχει ο κάθε χαρακτήρας: [[Χαρακτήρες/Player Characters/First Barons of Revenguard/index|First Barons of Revenguard]] · [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]].
 

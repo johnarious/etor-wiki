@@ -6,7 +6,7 @@ aliases:
   - Daven
 ---
 
-<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>1</b></a></p>
+<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>3</b></a></p>
 
 ![[pc-daven-vigil.jpg|Daven Vigil]]
 

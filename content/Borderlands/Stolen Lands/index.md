@@ -26,6 +26,7 @@ description: Η γη γύρω από τη Revenguard, που ανήκει στο
 <a class="hex" href="E2" aria-label="E2" style="left:78.78%;top:57.05%;width:11.05%;height:14.07%"></a>
 <a class="hex" href="E5" aria-label="E5" style="left:70.49%;top:35.94%;width:11.05%;height:14.07%"></a>
 <a class="hex" href="E6" aria-label="E6" style="left:78.78%;top:42.98%;width:11.05%;height:14.07%"></a>
+<a class="hex" href="E7" aria-label="E7" style="left:87.07%;top:50.02%;width:11.05%;height:14.07%"></a>
 <a class="hex" href="E9" aria-label="E9 · Scalehollow" style="left:78.78%;top:28.90%;width:11.05%;height:14.07%"></a>
 <a class="hex" href="E10" aria-label="E10 · Temple of Nethys" style="left:87.07%;top:21.86%;width:11.05%;height:14.07%"></a>
 <a class="area" href="Titanwilds" aria-label="Titanwilds" style="left:16.61%;top:21.53%;width:20.77%;height:6.11%"></a>
@@ -40,14 +41,15 @@ description: Η γη γύρω από τη Revenguard, που ανήκει στο
 
 ## Τα hexes
 
-Τα E3, E4, E7 και E8 δεν τα έχει εξερευνήσει κανείς: δείτε [[Ανεξερεύνητα hexes|τι χρειάζεται για να πάτε]]. Για δουλειές, δείτε το [[Questboard]].
+Τα E3, E4 και E8 δεν τα έχει εξερευνήσει κανείς: δείτε [[Ανεξερεύνητα hexes|τι χρειάζεται για να πάτε]]. Για δουλειές, δείτε το [[Questboard]].
 
 | Hex | Τι υπάρχει |
 | --- | --- |
-| [[E1]] | **Farmlands.** Χωράφια βόρεια της Revenguard. Έχει καθαριστεί. |
-| [[E2]] | **The Orchestra of Husks.** Χωράφια, και ένας κύκλος από άδειες πανοπλίες που τραγουδούν στον άνεμο. |
+| [[E1]] | **Οι Αγροί του Hearthmead.** Χωράφια βόρεια της Revenguard, ένα χωριό με έναν φούρνο που δεν σβήνει ποτέ, και μπλε σιτάρι κάτω από τη γη. |
+| [[E2]] | **The Orchestra of Husks.** Χωράφια, η λίμνη Wyndmere, ένας δράκος στο χορτάρι, και ένας κύκλος από άδειες πανοπλίες που τραγουδούν στον άνεμο. |
 | [[E5]] | **Upside-Down Oasis.** Μια όαση όπου το νερό ρέει προς τον ουρανό. |
 | [[E6]] | **The Library of Standing Dust.** Λόφοι από απολιθωμένα βιβλία και μια πέτρινη άρπα 15 μέτρων. |
+| [[E7]] | **Οι Πεδιάδες των Αδύνατων Οριζόντων.** Κομμάτια γης που αιωρούνται, και ένας κήπος από πέτρινα λουλούδια. |
 | [[E9]] | **Scalehollow.** Ένα χωριό από dragonborn και kobolds. |
 | [[E10]] | **[[Temple of Nethys]].** Ένας ναός σε πύργο, που φύλαγε τον Disk of the Eclipse. |
 

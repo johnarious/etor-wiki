@@ -480,9 +480,9 @@ Click a title to open the notice. How to take a job is explained on the [[Questb
 > *“In the east the map is empty. The mapmaker says he found nothing. He doesn't say that he never went.”*
 >
 > - **Type:** Explore
-> - **Where:** the eastern hills, E3 and E7.
+> - **Where:** the eastern hills, E3 and E8. [[E7]] has already been explored.
 > - **The job:** go there, and fill the map with what is really there.
-> - **What you need:** a Cartographer, water, and wax for the ears. See [[Ανεξερεύνητα hexes#E3, E7, E8 and E4 · The eastern hills|what it takes to go to the eastern hills]].
+> - **What you need:** a Cartographer, water, and wax for the ears. See [[Ανεξερεύνητα hexes#E3, E8 and E4 · The eastern hills|what it takes to go to the eastern hills]].
 > - **Danger:** unknown.
 > - **Taken by:** nobody yet.
 

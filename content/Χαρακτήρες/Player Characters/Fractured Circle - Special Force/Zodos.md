@@ -3,7 +3,7 @@ title: "Zodos, The Still Winter"
 description: Πρώην μέλος της Honor Guard. Μαθητής του Monastery of the Eternal Seal.
 ---
 
-<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>0</b></a></p>
+<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>2</b></a></p>
 
 <div class="etor-forms">
 <figure><img src="pc-zodos.jpg" alt="Zodos"><figcaption>Zodos</figcaption></figure>
@@ -52,6 +52,41 @@ description: Πρώην μέλος της Honor Guard. Μαθητής του Mon
 Πιστεύει ακόμα στα ιδανικά της clan, ακόμα κι αν η ίδια η clan του γύρισε την πλάτη. Δεν ζητά ούτε εκδίκηση ούτε πλούτη. Ζητά μόνο απαντήσεις, και την ευκαιρία να τηρήσει τον όρκο του.
 
 Είναι ο Zodos, The Still Winter. Και η βάρδιά του δεν τελείωσε ακόμα.
+
+## Bastion: Η Παγωμένη Βάρδια
+
+![[bastion-zodos.jpg|Η Παγωμένη Βάρδια]]
+
+Η πόρτα ανοίγει, και η ανάσα σου γίνεται σύννεφο. Μια ράμπα κατεβαίνει σε μια στρογγυλή αίθουσα από πάγο. Στους τοίχους, δεκάδες θυρίδες, και σε μερικές φαίνεται ακόμα τι φυλάνε: ένα στέμμα, ένα βιολί, ένα παιδικό παπούτσι. Στη μέση, ένα κερί. Η φλόγα του δεν κουνιέται καθόλου. Μία θυρίδα, ακριβώς απέναντι, είναι άδεια.
+
+- **Πού:** [[Revenguard]], στις Γραμμές, κάτω από ένα άδειο οικόπεδο. Πάνω φαίνεται μόνο ένα χαμηλό πέτρινο κτίσμα με μια στρογγυλή σιδερένια πόρτα. Εκεί δεν έχτισε κανείς, γιατί το χώμα δεν ξεπαγώνει.
+- **Ποια το κρατάει:** η Sigga Marl, γριά πρώην διαρρήκτρια της Greyfield. Της λείπουν δύο δάχτυλα από το κρύο. Ήταν η τελευταία φύλακας, και ακόμα γκρινιάζει ότι ο Zodos κάθεται στη λάθος μεριά του κεριού.
+
+Πού είναι στον [[Revenguard#Ο χάρτης της πόλης|χάρτη της πόλης]]:
+
+<div class="etor-citymap">
+<img src="revenguard-map.webp" alt="Χάρτης της Revenguard" width="1600" height="1520">
+<span class="etor-pin" style="left:69.59%;top:29.80%"><span>Zodos</span></span>
+</div>
+
+| Special facility | Τι είναι εδώ | Τι δίνει |
+| --- | --- | --- |
+| **Storehouse** | Οι θυρίδες. Εδώ φυλάει η ομάδα ό,τι δεν πρέπει να κυκλοφορεί, και από εδώ πουλιέται πάγος στα καραβάνια. | **Trade:** αγοράζει κοινά αγαθά αξίας ως 500 gp, και αργότερα τα πουλάει 10% ακριβότερα. |
+| **Library** | Τα κατάστιχα: ποιος άφησε τι, πότε, και ποιος το πήρε. Εδώ ψάχνει για τον Moleth. | **Research:** ως τρεις αληθινές πληροφορίες για ένα θέμα, πριν από την επόμενη έξοδο. |
+| *Το τρίτο* | *Το διαλέγετε εσείς.* | *Δείτε τη λίστα από κάτω.* |
+
+Κάθε επτά μέρες μπορείτε να δώσετε μία εντολή σε κάθε special facility, όσο ο χαρακτήρας είναι στο bastion του. Όσο λείπει, οι άνθρωποί του απλώς το συντηρούν.
+
+> [!tip]- Διαλέξτε το τρίτο special facility
+> - **Armory** (Trade): όπλα και πανοπλίες για όσους φυλάνε το bastion, τους Bastion Defenders. Σε μια επίθεση, οι απώλειες κρίνονται με d8 αντί για d6, άρα χάνονται λιγότεροι. Κοστίζει 100 gp, και άλλα 100 gp για κάθε defender. Μετά την επίθεση θέλει ξανά γέμισμα.
+> - **Barrack** (Recruit): ως τέσσερις Bastion Defenders κάθε φορά, δωρεάν. Χωράει δώδεκα.
+> - **Garden** (Harvest): διαλέγετε ένα είδος κήπου. Food: rations για 100 μέρες. Herb: δέκα Healer's Kits ή ένα Potion of Healing. Poison: δύο Antitoxin ή ένα Basic Poison. Decorative: μπουκέτα, αρώματα ή κεριά.
+> - **Smithy** (Craft): ό,τι φτιάχνεται με Smith's Tools.
+> - **Workshop** (Craft): ό,τι φτιάχνεται με έξι είδη Artisan's Tools. Και ένα Short Rest εκεί δίνει Heroic Inspiration.
+>
+> Δύο δεν είναι στη λίστα: το Arcane Study θέλει χαρακτήρα που κάνει spells με Arcane Focus ή με εργαλείο, και το Sanctuary με Holy Symbol ή Druidic Focus.
+>
+> Όταν αποφασίσετε, πείτε το στον DM για να γραφτεί εδώ.
 
 ## Backpack / Special items
 

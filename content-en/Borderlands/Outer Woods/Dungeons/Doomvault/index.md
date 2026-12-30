@@ -21,6 +21,12 @@ What the heroes know about each sector and where they have been. The pages are u
 - **[[Blood Pens]]**: the heroes have not entered it yet. They know something about the Dark Gardens.
 - **[[Temples of Extraction]]**: the heroes have not entered it yet.
 
+## Where things stand
+
+- Tarul Var, the lich who runs this place, lost a battle against the heroes and got away ([[Session 31 - Tarul Var|Session 31]]).
+- Inside the Doomvault the heroes have the trolls of the [[Forests of Slaughter]] and Ilsem, a vampire, as allies. Alia, the sister of [[Ilsa]], helped them too.
+- The heroes went back out, because the place is now very well guarded ([[Session 32 - Explore the Hills|Session 32]]).
+
 ## What people say
 
 - Deep inside it the White Mask had one of her two secret laboratories. See [[Η Λευκή Μάσκα|The White Mask]].

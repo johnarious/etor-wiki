@@ -3,7 +3,7 @@ title: Bram
 description: A farmer from Zyrraketh. The Order of Pelor burned his village, and he hunts the two who led it.
 ---
 
-<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>2</b></a></p>
+<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>4</b></a></p>
 
 ![[pc-bram.jpg|Bram]]
 
@@ -36,6 +36,7 @@ He learned to fight on his own. He collects and tests every weapon and every too
 
 - **Ser Cassian Veren, the officer.** A cold Paladin-Captain of Pelor. He led the detachment. He has an old knife scar on his neck, below the right ear.
 - **Commander Solen Karr, the leader.** High Inquisitor of Pelor. He ordered the slaughter. He has a black and gold tattoo of a sun with twelve rays, from the nape of his neck to his temple, which glows red-hot with divine magic.
+- **A lead.** In [[E1|Hearthmead]], a young woman saw the Order of Pelor heading south, because of the fires. They were looking for Ilsabet ([[Session 32 - Explore the Hills|Session 32]]).
 
 ## Contacts
 
@@ -43,7 +44,7 @@ Three former adventurers, who now have their own shops in Revenguard.
 
 - **[[Kaelen Thornwood]]**, a former ranger, of [[Hunters Mark|Hunter's Mark]]. He helps him with tracking and hunting.
 - **[[Brynja Ashkettle]]**, a former artificer, of [[Bitterleaf and Brimstone|Bitterleaf & Brimstone]]. She stitched up his scar, with nothing divine.
-- **Varek Holt, “Three-Fingers”**, a former rogue, of The Scales of Ash, near the western gate. Maps, spoils, trophies and rumours. He takes Bram's “scraped” spoils, and is his ears in the market.
+- **Varek Holt, “Three-Fingers”**, a former rogue, of The Scales of Ash, near the western gate. Maps, spoils, trophies and rumours. He takes Bram's “scraped” spoils, and is his ears in the market. He left for the unexplored hills, and Bram is looking for him. So far only a dagger of his has been found, inside a beast ([[Session 32 - Explore the Hills|Session 32]]).
 
 ## Bastion: Nobody's Forge
 

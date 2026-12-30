@@ -3,7 +3,7 @@ title: Bram
 description: Αγρότης από τη Zyrraketh. Το Τάγμα του Pelor έκαψε το χωριό του, και κυνηγάει τους δύο που το οδήγησαν.
 ---
 
-<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>2</b></a></p>
+<p class="etor-pp"><a class="etor-pp-badge" href="Χαρακτήρες/Player Characters/Plot Points" data-no-popover="true">✦ Plot Points <b>4</b></a></p>
 
 ![[pc-bram.jpg|Bram]]
 
@@ -36,6 +36,7 @@ Bram, «The Plowman». Human, fighter (Battle Master). Χωρίς θεούς κ�
 
 - **Ser Cassian Veren, ο αξιωματικός.** Ψυχρός Paladin-Captain του Pelor. Αυτός οδήγησε το απόσπασμα. Έχει μια παλιά ουλή από μαχαίρι στον λαιμό, κάτω από το δεξί αυτί.
 - **Commander Solen Karr, ο αρχηγός.** High Inquisitor του Pelor. Αυτός διέταξε τη σφαγή. Έχει ένα μαύρο και χρυσό τατουάζ ήλιου με δώδεκα ακτίνες, από τον σβέρκο ως τον κρόταφο, που πυρακτώνεται με τη θεϊκή μαγεία.
+- **Ένα ίχνος.** Στο [[E1|Hearthmead]], μια κοπέλα είδε το Τάγμα του Pelor να πηγαίνει νότια, για τις φωτιές. Έψαχναν την Ilsabet ([[Session 32 - Explore the Hills|Session 32]]).
 
 ## Επαφές
 
@@ -43,7 +44,7 @@ Bram, «The Plowman». Human, fighter (Battle Master). Χωρίς θεούς κ�
 
 - **[[Kaelen Thornwood]]**, πρώην ranger, με το [[Hunters Mark|Hunter's Mark]]. Τον βοηθάει με τα ίχνη και το κυνήγι.
 - **[[Brynja Ashkettle]]**, πρώην artificer, με το [[Bitterleaf and Brimstone|Bitterleaf & Brimstone]]. Αυτή έραψε την ουλή του, χωρίς τίποτα θεϊκό.
-- **Varek Holt, «Three-Fingers»**, πρώην rogue, με «Το Ζύγι της Στάχτης», κοντά στη δυτική πύλη. Χάρτες, λάφυρα, τρόπαια και φήμες. Παίρνει τα «ξυσμένα» λάφυρα του Bram, και είναι τα αυτιά του στην αγορά.
+- **Varek Holt, «Three-Fingers»**, πρώην rogue, με «Το Ζύγι της Στάχτης», κοντά στη δυτική πύλη. Χάρτες, λάφυρα, τρόπαια και φήμες. Παίρνει τα «ξυσμένα» λάφυρα του Bram, και είναι τα αυτιά του στην αγορά. Έφυγε για τους ανεξερεύνητους λόφους, και ο Bram τον ψάχνει. Ως τώρα βρέθηκε μόνο ένα dagger του, μέσα σε ένα θηρίο ([[Session 32 - Explore the Hills|Session 32]]).
 
 ## Bastion: Το Σιδεράδικο του Κανενός
 

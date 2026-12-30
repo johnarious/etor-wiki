@@ -26,6 +26,7 @@ The Stolen Lands are the land around [[Revenguard]], which belongs to the [[Ever
 <a class="hex" href="E2" aria-label="E2" style="left:78.78%;top:57.05%;width:11.05%;height:14.07%"></a>
 <a class="hex" href="E5" aria-label="E5" style="left:70.49%;top:35.94%;width:11.05%;height:14.07%"></a>
 <a class="hex" href="E6" aria-label="E6" style="left:78.78%;top:42.98%;width:11.05%;height:14.07%"></a>
+<a class="hex" href="E7" aria-label="E7" style="left:87.07%;top:50.02%;width:11.05%;height:14.07%"></a>
 <a class="hex" href="E9" aria-label="E9 · Scalehollow" style="left:78.78%;top:28.90%;width:11.05%;height:14.07%"></a>
 <a class="hex" href="E10" aria-label="E10 · Temple of Nethys" style="left:87.07%;top:21.86%;width:11.05%;height:14.07%"></a>
 <a class="area" href="Titanwilds" aria-label="Titanwilds" style="left:16.61%;top:21.53%;width:20.77%;height:6.11%"></a>
@@ -40,14 +41,15 @@ The hexes at the bottom of the map (O1–O11 and H21) are the same as the hexes 
 
 ## The hexes
 
-Nobody has explored E3, E4, E7 and E8: see [[Ανεξερεύνητα hexes|what it takes to go there]]. For jobs, see the [[Questboard]].
+Nobody has explored E3, E4 and E8: see [[Ανεξερεύνητα hexes|what it takes to go there]]. For jobs, see the [[Questboard]].
 
 | Hex | What is there |
 | --- | --- |
-| [[E1]] | **Farmlands.** Farmland north of Revenguard. It has been cleared. |
-| [[E2]] | **The Orchestra of Husks.** Farmland, and a circle of empty suits of armour that sing in the wind. |
+| [[E1]] | **The Fields of Hearthmead.** Farmland north of Revenguard, a village with an oven that never goes out, and blue wheat under the earth. |
+| [[E2]] | **The Orchestra of Husks.** Farmland, Lake Wyndmere, a dragon in the grass, and a circle of empty suits of armour that sing in the wind. |
 | [[E5]] | **Upside-Down Oasis.** An oasis where the water flows towards the sky. |
 | [[E6]] | **The Library of Standing Dust.** Hills of petrified books and a 15-metre stone harp. |
+| [[E7]] | **The Plains of Impossible Horizons.** Pieces of land that float, and a garden of stone flowers. |
 | [[E9]] | **Scalehollow.** A village of dragonborn and kobolds. |
 | [[E10]] | **[[Temple of Nethys]].** A temple in a tower, which guarded the Disk of the Eclipse. |
 
