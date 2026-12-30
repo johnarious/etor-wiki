@@ -34,6 +34,8 @@ Every shop has its own catalogue, with prices and stock.
 - **[[The Crimson Anvil]]**: the smithy of [[Durgan Ironfist]].
 - **[[Argent Forge]]**: the workshop of [[Maelis Stormforge]]. Enchantments for weapons and armor, up to Medium.
 - **[[Hunters Mark|Hunter's Mark]]**: a shop for rangers and rogues, run by [[Kaelen Thornwood]].
+- **[[Bitterleaf and Brimstone|Bitterleaf & Brimstone]]**: the alchemy shop of [[Brynja Ashkettle]].
+- **[[The Crooked Candle]]**: magic items and scrolls, run by [[Old Merrick Thistlebloom]].
 
 ## People
 
@@ -43,4 +45,6 @@ Every shop has its own catalogue, with prices and stock.
 - [[Kaelen Thornwood]]: the owner of [[Hunters Mark|Hunter's Mark]].
 - [[Maelis Stormforge]]: the owner of the [[Argent Forge]].
 - [[Durgan Ironfist]]: the owner of the [[The Crimson Anvil|Crimson Anvil]].
+- [[Brynja Ashkettle]]: the owner of [[Bitterleaf and Brimstone|Bitterleaf & Brimstone]].
+- [[Old Merrick Thistlebloom]]: the owner of the [[The Crooked Candle|Crooked Candle]].
 - [[Grashnak]]: an orc, a former cultist, who is learning to be a blacksmith.

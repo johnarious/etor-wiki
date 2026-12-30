@@ -13,3 +13,5 @@ aliases:
 - **[[The Crimson Anvil]]**: το σιδηρουργείο του [[Durgan Ironfist]]. Όπλα, πανοπλίες, μαγικά κομμάτια και επισκευές.
 - **[[Argent Forge]]**: το εργαστήριο της [[Maelis Stormforge]]. Enchantments σε όπλα και πανοπλίες, ως Medium.
 - **[[Hunters Mark|Hunter's Mark]]**: μαγαζί για rangers και rogues, του [[Kaelen Thornwood]]. Ειδικά βέλη, δερμάτινες πανοπλίες, εργαλεία, δηλητήρια.
+- **[[Bitterleaf and Brimstone|Bitterleaf & Brimstone]]**: το αλχημείο της [[Brynja Ashkettle]]. Φίλτρα, αλοιφές, λάδια για όπλα, αντίδοτα και υλικά από τέρατα.
+- **[[The Crooked Candle]]**: το μαγικό μαγαζί του [[Old Merrick Thistlebloom]]. Μαγικά αντικείμενα, μπιχλιμπίδια, scrolls και αναγνώριση αντικειμένων.

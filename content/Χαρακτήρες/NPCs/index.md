@@ -21,7 +21,7 @@ description: Τα NPCs που έχουν συναντήσει οι ήρωες ή
 
 ## Revenguard
 
-[[Yibjib]] · [[Tobin Brindle|Tobin «Two-Teas» Brindle]] · [[Sister Calia]] · [[Kaelen Thornwood]] · [[Durgan Ironfist]] · [[Maelis Stormforge]] · [[Grashnak]]
+[[Yibjib]] · [[Tobin Brindle|Tobin «Two-Teas» Brindle]] · [[Sister Calia]] · [[Kaelen Thornwood]] · [[Durgan Ironfist]] · [[Maelis Stormforge]] · [[Brynja Ashkettle]] · [[Old Merrick Thistlebloom]] · [[Grashnak]]
 
 Οι βαρώνοι της πόλης: Rhazien Varkesh · Lady Seraphine Halcyra · Lady Margaret Bales · Dorian Vex. Δείτε [[Revenguard#Οι βαρώνοι|Οι βαρώνοι]].
 

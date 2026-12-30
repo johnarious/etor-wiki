@@ -21,7 +21,7 @@ The NPCs the heroes have met or heard about, by where you will find them.
 
 ## Revenguard
 
-[[Yibjib]] · [[Tobin Brindle|Tobin «Two-Teas» Brindle]] · [[Sister Calia]] · [[Kaelen Thornwood]] · [[Durgan Ironfist]] · [[Maelis Stormforge]] · [[Grashnak]]
+[[Yibjib]] · [[Tobin Brindle|Tobin «Two-Teas» Brindle]] · [[Sister Calia]] · [[Kaelen Thornwood]] · [[Durgan Ironfist]] · [[Maelis Stormforge]] · [[Brynja Ashkettle]] · [[Old Merrick Thistlebloom]] · [[Grashnak]]
 
 The barons of the city: Rhazien Varkesh · Lady Seraphine Halcyra · Lady Margaret Bales · Dorian Vex. See [[Revenguard#The barons|The barons]].
 
