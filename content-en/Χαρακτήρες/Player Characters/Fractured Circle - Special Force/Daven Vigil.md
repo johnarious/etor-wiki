@@ -32,6 +32,13 @@ The tower has only one large window, and the window is looking at you. Behind th
 - **Where:** [[Revenguard]], on the north-western wall, opposite Dorian Vex's Observatory. It belongs to the Order of the Watchful Eye.
 - **Who keeps it:** Hew Latch, the lamplighter. He is blind, and keeps the light burning by the feel of its heat on his face. He is the first to know when someone is lying.
 
+Where it is on the [[Revenguard#The map of the city|map of the city]]:
+
+<div class="etor-citymap">
+<img src="revenguard-map-en.webp" alt="Map of Revenguard" width="1600" height="1520">
+<span class="etor-pin" style="left:30.90%;top:19.52%"><span>Vigil</span></span>
+</div>
+
 | Special facility | What it is here | What it gives |
 | --- | --- | --- |
 | **Library** | The archives of the Order: mages, wards, ruins. | **Research:** up to three true pieces of information on one subject, before the next expedition. |

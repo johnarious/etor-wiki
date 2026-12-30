@@ -63,6 +63,13 @@ The table is laid for twelve, and five sit down to eat. At its head stands a tal
 - **Where:** [[Revenguard]], just inside the Eastern Gate, on the road to the square. An old stone house that Ilsabet was fixing up with her own hands before she was taken.
 - **Who keeps it:** Berrick Stroud, Ilsabet's old steward. While she was away, he scolded anyone who said “was” instead of “is”. Now that she is back, he will not let her lift so much as a bucket.
 
+Where it is on the [[Revenguard#The map of the city|map of the city]]:
+
+<div class="etor-citymap">
+<img src="revenguard-map-en.webp" alt="Map of Revenguard" width="1600" height="1520">
+<span class="etor-pin left" style="left:84.68%;top:44.43%"><span>Aldric</span></span>
+</div>
+
 | Special facility | What it is here | What it gives |
 | --- | --- | --- |
 | **Sanctuary** | A corner for prayer to Edar, under the stained glass window with the scales. Brother Oren's shrine, in the old cellar, is separate. | **Craft:** a Holy Symbol or a Druidic Focus. After a Long Rest here, one Healing Word without a spell slot, once within the next seven days. |

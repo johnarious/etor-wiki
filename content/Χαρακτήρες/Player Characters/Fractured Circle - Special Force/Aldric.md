@@ -63,6 +63,13 @@ Aldric Vale, «ο Ορκισμένος». Human, paladin (Oath of Vengeance), ι
 - **Πού:** [[Revenguard]], λίγο μέσα από την Ανατολική Πύλη, στον δρόμο για την πλατεία. Ένα παλιό πέτρινο σπίτι, που το έφτιαχνε με τα χέρια της η Ilsabet πριν την αρπάξουν.
 - **Ποιος το κρατάει:** ο Berrick Stroud, ο γέρος οικονόμος της Ilsabet. Όσο εκείνη έλειπε, μάλωνε όποιον έλεγε «ήταν» αντί για «είναι». Τώρα που γύρισε, δεν την αφήνει να σηκώσει ούτε κουβά.
 
+Πού είναι στον [[Revenguard#Ο χάρτης της πόλης|χάρτη της πόλης]]:
+
+<div class="etor-citymap">
+<img src="revenguard-map.webp" alt="Χάρτης της Revenguard" width="1600" height="1520">
+<span class="etor-pin left" style="left:84.68%;top:44.43%"><span>Aldric</span></span>
+</div>
+
 | Special facility | Τι είναι εδώ | Τι δίνει |
 | --- | --- | --- |
 | **Sanctuary** | Μια γωνιά προσευχής στον Edar, κάτω από το βιτρό με τη ζυγαριά. Ο ναΐσκος του Brother Oren, στο παλιό κελάρι, είναι χωριστός. | **Craft:** ένα Holy Symbol ή Druidic Focus. Μετά από Long Rest εδώ, ένα Healing Word χωρίς spell slot, μία φορά μέσα στις επόμενες επτά μέρες. |

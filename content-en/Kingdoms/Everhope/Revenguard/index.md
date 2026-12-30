@@ -14,6 +14,21 @@ The capital of the [[Everhope|Kingdom of Everhope]], the newer kingdom of the ot
 
 It used to be a den of thieves and killers. The otherworlders held it with blood through a siege, and today it is a hard, young city that is growing fast.
 
+## The map of the city
+
+<div class="etor-citymap">
+<img src="revenguard-map-en.webp" alt="Map of Revenguard" width="1600" height="1520">
+</div>
+
+[[revenguard-map-full-en.webp|Open the map in full size]]
+
+- **The Rise:** **1** The Hall of Open Windows · **2** The Chapel of the Church · **3** The Guild House (Adventuring Guild).
+- **Well Square:** **4** The Statue of the Unknown Goblin · **5** The Arcade, the market · **6** The Half-House Inn, run by [[Tobin Brindle|Tobin “Two-Teas” Brindle]] · **7** The notice board.
+- **The Rows:** **8** The Builders' Yard · **9** The Registry · **10** The Observatory.
+- **The Ash, the burned side of the old city:** **11** The Garden of Names, tended by [[Sister Calia]] · **12** What Was Saved · **13** The Old Inn.
+- **The Eastern Gate:** **14** The Guard Barracks · **15** The Gate Smithy · **16** The Thornfoot Stall · **17** The Map Office.
+- **Outside the walls:** **18** The cemetery and the House of the Last Kindness.
+
 ## The barons
 
 The [[Χαρακτήρες/Player Characters/First Barons of Revenguard/index|First Barons of Revenguard]] have lost power. Revenguard has new lords, the **Barons of Revenguard**:

@@ -54,6 +54,13 @@ The granary burned, but the beams held. Now they carry a roof over a fire Bram l
 - **Where:** [[Revenguard]], at the edge of the Ash, the burned side of the old city, next to the southern breach in the wall. It was the granary that the farmers of Elmvale kept in the city.
 - **Who keeps it:** Wat Tiller, an old farmer from the valley next to Elmvale. He works without asking for wages, and does not say why.
 
+Where it is on the [[Revenguard#The map of the city|map of the city]]:
+
+<div class="etor-citymap">
+<img src="revenguard-map-en.webp" alt="Map of Revenguard" width="1600" height="1520">
+<span class="etor-pin" style="left:50.48%;top:78.06%"><span>Bram</span></span>
+</div>
+
 | Special facility | What it is here | What it gives |
 | --- | --- | --- |
 | **Smithy** | Here he scrapes and reworks every weapon. | **Craft:** anything that can be made with Smith's Tools. |

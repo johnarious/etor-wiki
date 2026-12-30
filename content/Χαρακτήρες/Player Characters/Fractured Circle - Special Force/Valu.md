@@ -102,6 +102,13 @@ Goliath, cleric (Trickery Domain), γιατρός της [[Everhope]].
 - **Πού:** [[Revenguard]], στη Στάχτη, την καμένη πλευρά της παλιάς πόλης, δίπλα στον Κήπο των Ονομάτων της [[Sister Calia]]. Ήταν ένα κλειστό θέατρο.
 - **Ποια το κρατάει:** η Odile Marsh, υποβολέας του θεάτρου από την εποχή της Greyfield. Θυμάται απ’ έξω κάθε ρόλο και κανένα όνομα ασθενή. Τους φωνάζει με ονόματα ηρώων, και τους αρέσει.
 
+Πού είναι στον [[Revenguard#Ο χάρτης της πόλης|χάρτη της πόλης]]:
+
+<div class="etor-citymap">
+<img src="revenguard-map.webp" alt="Χάρτης της Revenguard" width="1600" height="1520">
+<span class="etor-pin" style="left:34.39%;top:55.82%"><span>Valu</span></span>
+</div>
+
 | Special facility | Τι είναι εδώ | Τι δίνει |
 | --- | --- | --- |
 | **Garden (Herb)** | Οι εξώστες, γεμάτοι βότανα. | **Harvest:** δέκα Healer's Kits ή ένα Potion of Healing. |

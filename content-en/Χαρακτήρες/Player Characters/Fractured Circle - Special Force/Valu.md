@@ -102,6 +102,13 @@ Where the seats used to be, now there are beds. It smells of vinegar, thyme and 
 - **Where:** [[Revenguard]], in the Ash, the burned side of the old city, next to [[Sister Calia]]'s Garden of Names. It used to be a closed theatre.
 - **Who keeps it:** Odile Marsh, the theatre's prompter since the days of Greyfield. She knows every part by heart, and not one patient's name. She calls them by the names of heroes, and they like it.
 
+Where it is on the [[Revenguard#The map of the city|map of the city]]:
+
+<div class="etor-citymap">
+<img src="revenguard-map-en.webp" alt="Map of Revenguard" width="1600" height="1520">
+<span class="etor-pin" style="left:34.39%;top:55.82%"><span>Valu</span></span>
+</div>
+
 | Special facility | What it is here | What it gives |
 | --- | --- | --- |
 | **Garden (Herb)** | The balconies, full of herbs. | **Harvest:** ten Healer's Kits or one Potion of Healing. |

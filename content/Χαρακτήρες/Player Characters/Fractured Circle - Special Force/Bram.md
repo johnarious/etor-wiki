@@ -54,6 +54,13 @@ Bram, «The Plowman». Human, fighter (Battle Master). Χωρίς θεούς κ�
 - **Πού:** [[Revenguard]], στην άκρη της Στάχτης, της καμένης πλευράς της παλιάς πόλης, δίπλα στο νότιο ρήγμα του τείχους. Ήταν η σιταποθήκη που είχαν στην πόλη οι αγρότες του Elmvale.
 - **Ποιος το κρατάει:** ο Wat Tiller, γέρος αγρότης από την κοιλάδα δίπλα στο Elmvale. Δουλεύει χωρίς να ζητάει μισθό, και δεν λέει γιατί.
 
+Πού είναι στον [[Revenguard#Ο χάρτης της πόλης|χάρτη της πόλης]]:
+
+<div class="etor-citymap">
+<img src="revenguard-map.webp" alt="Χάρτης της Revenguard" width="1600" height="1520">
+<span class="etor-pin" style="left:50.48%;top:78.06%"><span>Bram</span></span>
+</div>
+
 | Special facility | Τι είναι εδώ | Τι δίνει |
 | --- | --- | --- |
 | **Smithy** | Εδώ ξύνει και ξαναδουλεύει κάθε όπλο. | **Craft:** ό,τι φτιάχνεται με Smith's Tools. |

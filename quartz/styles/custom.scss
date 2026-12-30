@@ -134,6 +134,53 @@ article img {
   content: none !important;
 }
 
+// City map (Revenguard), with a pin on a character's bastion
+.etor-citymap {
+  position: relative;
+  max-width: 720px;
+  margin: 1rem auto;
+  overflow: hidden;
+  line-height: 0;
+  border-radius: 8px;
+}
+.etor-citymap img {
+  display: block;
+  width: 100%;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: none !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+}
+.etor-pin {
+  position: absolute;
+  width: 1.1rem;
+  height: 1.1rem;
+  transform: translate(-50%, -50%);
+  border: 3px solid #3c140a;
+  border-radius: 50%;
+  background: #f0b02a;
+  box-shadow: 0 0 0 3px rgba(255, 236, 170, 0.9), 0 0 14px 4px rgba(240, 160, 30, 0.75);
+}
+.etor-pin > span {
+  position: absolute;
+  top: 50%;
+  left: calc(100% + 0.5rem);
+  transform: translateY(-50%);
+  padding: 0.15rem 0.55rem;
+  border-radius: 6px;
+  background: #7a2e1f;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+.etor-pin.left > span {
+  right: calc(100% + 0.5rem);
+  left: auto;
+}
+
 // Small map of a hex and its neighbours (quartz/components/scripts/etor-hexmini.inline.ts)
 .etor-hexmini {
   float: right;
