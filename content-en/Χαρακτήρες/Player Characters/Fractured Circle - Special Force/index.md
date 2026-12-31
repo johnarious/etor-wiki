@@ -38,6 +38,33 @@ What belongs to the whole party. If you find, give away or use up something, tel
 | Magic items of the [[Shadow Market]] | 2 | – | Found in [[E2]] ([[Session 32 - Explore the Hills\|Session 32]]). Tell the DM which ones they are, so that they can be written here. |
 | Varek's dagger | 1 | – | It was inside one of the beasts they fought ([[Session 32 - Explore the Hills\|Session 32]]). |
 
+## Active quests
+
+What you are after right now, all of you together. Each character's own quests are further down, under [[#Personal quests]].
+
+### Doomvault
+
+[[Severin Hale]] sent you into the [[Doomvault]] with three objectives ([[Session 29 - Η Αίθουσα των Πυλών|Session 29]]):
+
+1. Destroy the [[Cult of the Dragon|Cult]]'s monstrous experiments, as many as you can.
+2. Find the way to the Phylactery Vault, deep beneath the Doomvault. Its entrance is controlled by Kazit Gul.
+3. Destroy the phylacteries. If they fall, so does the [[The White Mask|White Mask]]'s hold over this place.
+
+And one more thing he asked for, more quietly: find out what the White Mask is doing in the [[Temples of Extraction|Temples]].
+
+**Where you stand:** you defeated Tarul Var, who runs the place, but he got away ([[Session 31 - Tarul Var|Session 31]]). The Doomvault is now very well guarded, and you returned to [[Revenguard]] to resupply ([[Session 32 - Explore the Hills|Session 32]]).
+
+### Find Varek Holt
+
+Varek is a friend of [[Bram]]. He left for the unexplored hills and has not come back.
+
+**Where you stand:** Varek himself has not been found. You found only one of his daggers, inside one of the beasts you fought ([[Session 32 - Explore the Hills|Session 32]]). What is left to search: [[Expedition - Session 32|Expedition Report]].
+
+### Rumours you are following
+
+- **[[Everhope Quests#^q-bell-gnoll|The little bell]]** (Bounty). *“There is a gnoll that wears a little bell around its neck. It rings it before attacking. It likes them to run.”* The job is to bring the bell to the gate.
+  - **Taken by:** those who were in [[Session 32 - Explore the Hills|Session 32]], that is [[Aldric]], [[Bram]], [[Daven Vigil]] and [[Zodos]], together with [[Clank-9]] from the [[Χαρακτήρες/Player Characters/Adventurer Guild of Revenguard/index|Adventurer Guild]].
+
 ## Personal quests
 
 A personal quest gives 1 Plot Point for every session in which you try to achieve it.
@@ -45,6 +72,7 @@ A personal quest gives 1 Plot Point for every session in which you try to achiev
 **In progress**
 - **Aldric:** Bring Ser Hadrian Drene before Edar
 - **Aldric:** Bring the [[The White Mask|White Mask]] before Edar
+- **Aldric:** Take revenge on Tarul Var, who killed Ilsabet
 - **Aldric:** Keep the law of Edar alive
 - **Bram:** Bring down the officer, Ser Cassian Veren
 - **Bram:** Get to the leader, Commander Solen Karr

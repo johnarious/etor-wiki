@@ -5,7 +5,7 @@ description: "Ένας ναός σε πύργο, που φύλαγε τον Disk
 
 ![[e10-temple-of-nethys.jpg|Ο ναός της Nethys]]
 
-Ένας ναός της Nethys, χτισμένος σε πύργο. Τον λένε και **The Drowned Temple of Nethys**.
+Ένας ναός της [[Θεοί/index#Nethys|Nethys]], χτισμένος σε πύργο. Τον λένε και **The Drowned Temple of Nethys**.
 
 - **Hex:** [[E10]]
 - **Τελευταία φορά που πήγαν οι ήρωες:** 11–13/1/0006 WL

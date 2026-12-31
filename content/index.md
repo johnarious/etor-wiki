@@ -12,14 +12,16 @@ socialImage: images/etor-banner.jpg
 
 Κάθε χρωματιστό όνομα είναι link. Πατήστε το, ή αφήστε το ποντίκι από πάνω για μια γρήγορη ματιά.
 
-<div class="etor-cards">
+<div class="etor-cards etor-cards-four">
 <a class="etor-card etor-card-wide" href="Major Events Timeline" data-no-popover="true"><img src="sec-player-characters.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Major Events Timeline<span class="etor-card-text">Η ιστορία ως τώρα. Από εδώ ξεκινάτε.</span></span></a>
 <a class="etor-card" href="Borderlands/index" data-no-popover="true"><img src="sec-borderlands.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Borderlands<span class="etor-card-text">Χάρτες και τόποι.</span></span></a>
 <a class="etor-card" href="Kingdoms/index" data-no-popover="true"><img src="revenguard.jpg" alt=""><span class="etor-card-label">Kingdoms<span class="etor-card-text">Black Keep, Everhope και Caves of Chaos.</span></span></a>
 <a class="etor-card" href="Φήμες/index" data-no-popover="true"><img src="sec-rumours.jpg" alt=""><span class="etor-card-label">Φήμες<span class="etor-card-text">Ό,τι ψιθυρίζεται στα Borderlands.</span></span></a>
 <a class="etor-card" href="Φατρίες/index" data-no-popover="true"><img src="sec-factions.jpg" alt=""><span class="etor-card-label">Φατρίες<span class="etor-card-text">Οι δυνάμεις, ανά περιοχή.</span></span></a>
 <a class="etor-card" href="Χαρακτήρες/index" data-no-popover="true"><img src="sec-characters.jpg" alt=""><span class="etor-card-label">Χαρακτήρες<span class="etor-card-text">NPCs και ήρωες.</span></span></a>
+<a class="etor-card" href="Θεοί/index" data-no-popover="true"><img src="sec-gods.jpg" alt=""><span class="etor-card-label">Θεοί<span class="etor-card-text">Τα σύμβολα και οι ιστορίες τους.</span></span></a>
 <a class="etor-card" href="Session Recaps/index" data-no-popover="true"><img src="sec-session-recaps.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Session Recaps<span class="etor-card-text">Τι έγινε σε κάθε session.</span></span></a>
+<a class="etor-card" href="Expedition Reports/index" data-no-popover="true"><img src="e7-upside-down-meadows.jpg" alt="" style="--pos: center 40%"><span class="etor-card-label">Expedition Reports<span class="etor-card-text">Τι βρήκατε, τι έμεινε πίσω.</span></span></a>
 <a class="etor-card etor-card-wide" href="Character Forge/index" data-no-popover="true"><img src="sec-forge.jpg" alt="" style="--pos: center 18%"><span class="etor-card-label">Character Forge<span class="etor-card-text">Φτιάχνετε νέο χαρακτήρα; Πάρτε ιδέες από τον κόσμο.</span></span></a>
 </div>
 
@@ -60,6 +62,8 @@ socialImage: images/etor-banner.jpg
 
 - [[Session Recaps/First Barons of Revenguard Sessions/index|First Barons of Revenguard]]: Sessions 1–18.
 - [[Session Recaps/Fractured Circle - Special Force Sessions/index|Fractured Circle: Special Force]]: Sessions 27–32.
+
+**[[Expedition Reports/index|Expedition Reports]]**: μία αναφορά για κάθε session με εξερεύνηση. Ποια hexes είδε η ομάδα, τι βρήκε και τι έμεινε πίσω.
 
 **[[Plot Points]]**: πώς κερδίζετε πόντους στα sessions και τι παίρνετε με αυτούς. Πόσους έχει ο κάθε χαρακτήρας: [[Χαρακτήρες/Player Characters/First Barons of Revenguard/index|First Barons of Revenguard]] · [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]].
 

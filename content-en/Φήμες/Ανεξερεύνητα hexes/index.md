@@ -168,10 +168,10 @@ The Leader, the Lorekeeper and the Cartographer earn [[Plot Points]].
 <div class="etor-hexmini" data-hex="E3, E8, E4"></div>
 
 - **How to get there:** from [[E2]], east of the lake. E3 is 2 hexes away, one day. E8 and E4 are 3 hexes away, two days. You can also reach E8 through [[E7]].
-- **What can be seen:** dry hills, greener in E4. There are no signs on the map. In [[E7]], right next to them, the heroes saw two black dragons.
+- **What can be seen:** dry hills, greener in E4. There are no signs on the map. In [[E7]], right next to them, the heroes saw two black dragons fighting an enormous creature, which still roams there.
 - **What you need:** water, and wax for your ears if you pass by the [[E2|Orchestra of Husks]].
 - **Who it is for:** Cartographers. The map is empty here.
 
 ## When you come back
 
-In the report, write what you found, what you left behind and what the next party will need. Then the hex leaves this list and gets a page of its own on the maps.
+In the [[Expedition Reports/index|Expedition Report]], write what you found, what you left behind and what the next party will need. Then the hex leaves this list and gets a page of its own on the maps.

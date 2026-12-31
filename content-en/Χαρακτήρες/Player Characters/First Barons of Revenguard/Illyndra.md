@@ -13,7 +13,7 @@ description: A paladin of Selûne from Mystia, captain of the guard of Revenguar
 ## Overview
 
 - Her parents are nobles of Mystia.
-- She could have been a queen, but she wanted to become a paladin of Selûne.
+- She could have been a queen, but she wanted to become a paladin of [[Θεοί/index#Selûne|Selûne]].
 - That is where she met her beloved, Itharion.
 - One day, together with other paladins, they went to find a lost party in the caves of Kaer.
   - Instead of the party they found a Demon lord: Orcus.

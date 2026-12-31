@@ -5,7 +5,7 @@ description: "A temple of Chauntea in the swamp. The heroes cleared it twice, in
 
 ![[swamp-temple-basilisk.jpg|A basilisk]]
 
-A temple of Chauntea, in the swamp and the forest. The heroes had to clear it twice.
+A temple of [[Θεοί/index#Chauntea|Chauntea]], in the swamp and the forest. The heroes had to clear it twice.
 
 - **Hex:** [[H5]]
 - **Last time the heroes went:** 23–27/8/0005 WL ([[Session 7 - Stolen Stars|Session 7]])

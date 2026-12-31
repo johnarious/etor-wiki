@@ -38,6 +38,33 @@ aliases:
 | Μαγικά αντικείμενα του [[Shadow Market]] | 2 | – | Τα βρήκαν στο [[E2]] ([[Session 32 - Explore the Hills\|Session 32]]). Πείτε στον DM ποια είναι, για να γραφτούν εδώ. |
 | Dagger του Varek | 1 | – | Ήταν μέσα σε ένα από τα θηρία που πολέμησαν ([[Session 32 - Explore the Hills\|Session 32]]). |
 
+## Ενεργά quests
+
+Ό,τι κυνηγάτε τώρα όλοι μαζί. Τα προσωπικά του κάθε χαρακτήρα είναι πιο κάτω, στα [[#Personal quests]].
+
+### Doomvault
+
+Ο [[Severin Hale]] σας έστειλε στο [[Doomvault]] με τρεις στόχους ([[Session 29 - Η Αίθουσα των Πυλών|Session 29]]):
+
+1. Καταστρέψτε τα τερατώδη πειράματα της [[Cult of the Dragon|Cult]], όσα μπορείτε.
+2. Βρείτε τον δρόμο για το Phylactery Vault, βαθιά κάτω από το Doomvault. Την είσοδο την ελέγχει ο Kazit Gul.
+3. Καταστρέψτε τα phylacteries. Αν πέσουν, πέφτει και η εξουσία της [[The White Mask|Λευκής Μάσκας]] πάνω σε αυτό το μέρος.
+
+Και κάτι ακόμα που ζήτησε, πιο σιγά: να μάθετε τι κάνει η Λευκή Μάσκα στους [[Temples of Extraction|Ναούς]].
+
+**Πού βρίσκεστε:** νικήσατε τον Tarul Var, που κάνει κουμάντο εκεί μέσα, αλλά το έσκασε ([[Session 31 - Tarul Var|Session 31]]). Το Doomvault φυλάγεται πια πολύ καλά, και γυρίσατε στη [[Revenguard]] για ανεφοδιασμό ([[Session 32 - Explore the Hills|Session 32]]).
+
+### Βρείτε τον Varek Holt
+
+Ο Varek είναι φίλος του [[Bram]]. Έφυγε για τους ανεξερεύνητους λόφους, και δεν έχει γυρίσει.
+
+**Πού βρίσκεστε:** ο ίδιος δεν έχει βρεθεί. Βρήκατε μόνο ένα dagger του, μέσα σε ένα από τα θηρία που πολεμήσατε ([[Session 32 - Explore the Hills|Session 32]]). Τι έμεινε να ψάξετε: [[Expedition - Session 32|Expedition Report]].
+
+### Φήμες που ακολουθείτε
+
+- **[[Everhope Quests#^q-bell-gnoll|Το κουδουνάκι]]** (Bounty). *«Ένα gnoll φοράει κουδουνάκι στον λαιμό. Το χτυπάει πριν επιτεθεί. Του αρέσει να τρέχουν.»* Ζητάνε να φέρετε το κουδουνάκι στην πύλη.
+  - **Την πήραν:** όσοι ήταν στο [[Session 32 - Explore the Hills|Session 32]], δηλαδή ο [[Aldric]], ο [[Bram]], ο [[Daven Vigil]] και ο [[Zodos]], μαζί με τον [[Clank-9]] από την [[Χαρακτήρες/Player Characters/Adventurer Guild of Revenguard/index|Adventurer Guild]].
+
 ## Personal quests
 
 Ένα personal quest δίνει 1 Plot Point για κάθε session που προσπαθείτε να το πετύχετε.
@@ -45,6 +72,7 @@ aliases:
 **Σε εξέλιξη**
 - **Aldric:** Να φέρει τον Ser Hadrian Drene μπροστά στον Edar
 - **Aldric:** Να φέρει τη [[The White Mask|Λευκή Μάσκα]] μπροστά στον Edar
+- **Aldric:** Να πάρει εκδίκηση από τον Tarul Var, που σκότωσε την Ilsabet
 - **Aldric:** Να κρατήσει ζωντανό τον νόμο του Edar
 - **Bram:** Να ρίξει τον αξιωματικό, τον Ser Cassian Veren
 - **Bram:** Να φτάσει στον αρχηγό, τον Commander Solen Karr

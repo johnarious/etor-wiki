@@ -696,6 +696,13 @@ article h1 {
 article .etor-cards-three a.etor-card {
   aspect-ratio: 1;
 }
+// The panels of the home page: eight of them, four in a row.
+.etor-cards.etor-cards-four {
+  grid-template-columns: repeat(4, 1fr);
+}
+article .etor-cards-four a.etor-card:not(.etor-card-wide) {
+  aspect-ratio: 1;
+}
 // Hovering a link to a folded notice shows it open.
 .popover .callout.is-collapsed > .callout-content {
   grid-template-rows: 1fr !important;
@@ -798,8 +805,55 @@ article img.etor-emblem {
   .etor-card-label { font-size: 1rem; padding: 1.8rem 0.6rem 0.55rem; }
   .etor-card-text { display: none; }
   .etor-cards.etor-cards-three { grid-template-columns: 1fr; }
+  .etor-cards.etor-cards-four { grid-template-columns: repeat(2, 1fr); }
+  article .etor-cards-four a.etor-card:not(.etor-card-wide) { aspect-ratio: 4 / 3; }
   article .etor-cards-three a.etor-card { aspect-ratio: 5 / 2; }
   article img.etor-banner { height: 170px !important; }
+}
+
+// ── Θεοί: μία κάρτα για κάθε θεό, με το σύμβολό του ──
+.etor-gods {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin: 1.25rem 0 2rem;
+}
+.etor-god {
+  display: grid;
+  grid-template-columns: 84px 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 14px;
+  align-content: start;
+  min-width: 0;
+  padding: 0.9rem;
+  border: 1px solid var(--etor-card-border);
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+article .etor-god > img {
+  grid-row: 1 / 3;
+  width: 84px !important;
+  height: 84px !important;
+  margin: 0 !important;
+  border-radius: 12px !important;
+}
+article .etor-god > h3 {
+  align-self: end;
+  margin: 0 !important;
+  scroll-margin-top: 1rem;
+}
+article .etor-god > h3 + p {
+  align-self: start;
+  margin: 0.1rem 0 0;
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+article .etor-god > h3 + p ~ * {
+  grid-column: 1 / -1;
+  margin: 0.7rem 0 0;
+}
+@media (max-width: 800px) {
+  .etor-gods { grid-template-columns: 1fr; }
 }
 
 // ── Μενού: στρογγυλή εικόνα για κάθε φάκελο (αντί για το εικονίδιο φακέλου) ──
@@ -841,6 +895,8 @@ $etor-folder-icons: (
   "Kingdoms/Everhope/Revenguard/Shops": "shops",
   "Kingdoms/Caves of Chaos": "caves-of-chaos",
   "Session Recaps": "session-recaps",
+  "Expedition Reports": "expeditions",
+  "Θεοί": "gods",
   "Session Recaps/First Barons of Revenguard Sessions": "first-barons",
   "Session Recaps/Fractured Circle - Special Force Sessions": "fractured-circle",
   "Character Forge": "forge",

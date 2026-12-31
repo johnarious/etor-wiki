@@ -7,7 +7,7 @@ aliases:
 
 ![[moon-elves-of-shar.jpg|A moon elf of Shar]]
 
-Moon elves whom nobody will accept. They worship Shar, the goddess of darkness and oblivion: the dark side of the moon.
+Moon elves whom nobody will accept. They worship [[Θεοί/index#Shar|Shar]], the goddess of darkness and oblivion: the dark side of the moon.
 
 ## What people say
 

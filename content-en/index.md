@@ -12,14 +12,16 @@ Welcome to the Borderlands. This is where everything your heroes know about Etor
 
 Every coloured name is a link. Click it, or hover over it for a quick look.
 
-<div class="etor-cards">
+<div class="etor-cards etor-cards-four">
 <a class="etor-card etor-card-wide" href="Major Events Timeline" data-no-popover="true"><img src="sec-player-characters.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Major Events Timeline<span class="etor-card-text">The story so far. Start here.</span></span></a>
 <a class="etor-card" href="Borderlands/index" data-no-popover="true"><img src="sec-borderlands.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Borderlands<span class="etor-card-text">Maps and places.</span></span></a>
 <a class="etor-card" href="Kingdoms/index" data-no-popover="true"><img src="revenguard.jpg" alt=""><span class="etor-card-label">Kingdoms<span class="etor-card-text">Black Keep, Everhope and the Caves of Chaos.</span></span></a>
 <a class="etor-card" href="Φήμες/index" data-no-popover="true"><img src="sec-rumours.jpg" alt=""><span class="etor-card-label">Rumours<span class="etor-card-text">What people whisper in the Borderlands.</span></span></a>
 <a class="etor-card" href="Φατρίες/index" data-no-popover="true"><img src="sec-factions.jpg" alt=""><span class="etor-card-label">Factions<span class="etor-card-text">The powers at play, region by region.</span></span></a>
 <a class="etor-card" href="Χαρακτήρες/index" data-no-popover="true"><img src="sec-characters.jpg" alt=""><span class="etor-card-label">Characters<span class="etor-card-text">NPCs and heroes.</span></span></a>
+<a class="etor-card" href="Θεοί/index" data-no-popover="true"><img src="sec-gods.jpg" alt=""><span class="etor-card-label">Gods<span class="etor-card-text">Their symbols and their stories.</span></span></a>
 <a class="etor-card" href="Session Recaps/index" data-no-popover="true"><img src="sec-session-recaps.jpg" alt="" style="--pos: center 30%"><span class="etor-card-label">Session Recaps<span class="etor-card-text">What happened in each session.</span></span></a>
+<a class="etor-card" href="Expedition Reports/index" data-no-popover="true"><img src="e7-upside-down-meadows.jpg" alt="" style="--pos: center 40%"><span class="etor-card-label">Expedition Reports<span class="etor-card-text">What you found, what was left behind.</span></span></a>
 <a class="etor-card etor-card-wide" href="Character Forge/index" data-no-popover="true"><img src="sec-forge.jpg" alt="" style="--pos: center 18%"><span class="etor-card-label">Character Forge<span class="etor-card-text">Making a new character? Take ideas from the world.</span></span></a>
 </div>
 
@@ -60,6 +62,8 @@ Every coloured name is a link. Click it, or hover over it for a quick look.
 
 - [[Session Recaps/First Barons of Revenguard Sessions/index|First Barons of Revenguard]]: Sessions 1–18.
 - [[Session Recaps/Fractured Circle - Special Force Sessions/index|Fractured Circle: Special Force]]: Sessions 27–32.
+
+**[[Expedition Reports/index|Expedition Reports]]**: one report for every session with exploration. Which hexes the party saw, what they found and what was left behind.
 
 **[[Plot Points]]**: how you earn points in the sessions and what you get for them. How many each character has: [[Χαρακτήρες/Player Characters/First Barons of Revenguard/index|First Barons of Revenguard]] · [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]].
 

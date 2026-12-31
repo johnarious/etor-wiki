@@ -1376,6 +1376,6 @@ Click a title to open the notice. How to take a job is explained on the [[Questb
 > - **The job:** bring the bell to the gate.
 > - **What you need:** someone who doesn't run, someone who sets traps, and something that smells of food. Read about the [[Bone-Harvesters]].
 > - **Danger:** great.
-> - **Taken by:** nobody yet.
+> - **Taken by:** the party [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]], those who were in [[Session 32 - Explore the Hills|Session 32]].
 
 ^q-bell-gnoll

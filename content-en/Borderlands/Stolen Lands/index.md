@@ -49,7 +49,7 @@ Nobody has explored E3, E4 and E8: see [[Ανεξερεύνητα hexes|what it 
 | [[E2]] | **The Orchestra of Husks.** Farmland, Lake Wyndmere, a dragon in the grass, and a circle of empty suits of armour that sing in the wind. |
 | [[E5]] | **Upside-Down Oasis.** An oasis where the water flows towards the sky. |
 | [[E6]] | **The Library of Standing Dust.** Hills of petrified books and a 15-metre stone harp. |
-| [[E7]] | **The Plains of Impossible Horizons.** Pieces of land that float, and a garden of stone flowers. |
+| [[E7]] | **The Plains of Impossible Horizons.** Pieces of land that float, and a garden of stone flowers. Not fully explored: something enormous roams there. |
 | [[E9]] | **Scalehollow.** A village of dragonborn and kobolds. |
 | [[E10]] | **[[Temple of Nethys]].** A temple in a tower, which guarded the Disk of the Eclipse. |
 

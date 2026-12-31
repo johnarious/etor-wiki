@@ -5,7 +5,7 @@ description: "A temple in a tower, which guarded the Disk of the Eclipse. The he
 
 ![[e10-temple-of-nethys.jpg|The temple of Nethys]]
 
-A temple of Nethys, built in a tower. It is also called **The Drowned Temple of Nethys**.
+A temple of [[Θεοί/index#Nethys|Nethys]], built in a tower. It is also called **The Drowned Temple of Nethys**.
 
 - **Hex:** [[E10]]
 - **Last time the heroes went:** 11–13/1/0006 WL

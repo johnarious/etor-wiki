@@ -1376,6 +1376,6 @@ description: Δουλειές για όσους ξεκινάνε από τη Rev
 > - **Η δουλειά:** φέρτε το κουδουνάκι στην πύλη.
 > - **Τι χρειάζεται:** κάποιον που δεν τρέχει, κάποιον που στήνει παγίδες, και κάτι που να μυρίζει φαγητό. Διαβάστε για τους [[Bone-Harvesters]].
 > - **Κίνδυνος:** μεγάλος.
-> - **Την πήρε:** κανείς ακόμα.
+> - **Την πήρε:** η ομάδα [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]], όσοι ήταν στο [[Session 32 - Explore the Hills|Session 32]].
 
 ^q-bell-gnoll

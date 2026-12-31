@@ -10,7 +10,7 @@ description: A knight of Edar. He lost his mentor in the Doomvault, and hunts th
 **Player:** Vasilis Ster.
 **Party:** [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]]
 
-Aldric Vale, “the Oathbound”. Human, paladin (Oath of Vengeance), knight of Edar.
+Aldric Vale, “the Oathbound”. Human, paladin (Oath of Vengeance), knight of [[Θεοί/index#Edar|Edar]].
 
 > “I swore to Edar that those who took her will pay. I did not ask forgiveness for that oath.”
 
@@ -46,6 +46,7 @@ In Etor, Edar is a forgotten god, and he is fading. All he has left is an old ce
 
 - **Ser Hadrian Drene, “the Broken Scales”.** The traitor of the ambush. He wears black armor with the sun of Edar cracked. Aldric has asked [[Severin Hale]] to find information about him.
 - **[[The White Mask]].** The leader of the [[Cult of the Dragon]]. She was the one leaning over Ilsabet, for the experiments in the [[Temples of Extraction]]. She is the first target of his Vow of Enmity. He wants both her and Drene to stand before Edar.
+- **Tarul Var.** The lich who runs the [[Doomvault]]. He is the one who killed Ilsabet. The heroes defeated him in [[Session 31 - Tarul Var|Session 31]], but he got away.
 - **A lead.** In [[E1|Hearthmead]], a young woman saw the Order of Pelor heading south, because of the fires. They were looking for Ilsabet ([[Session 32 - Explore the Hills|Session 32]]).
 
 ## Contacts

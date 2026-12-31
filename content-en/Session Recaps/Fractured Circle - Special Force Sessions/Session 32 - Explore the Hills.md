@@ -7,7 +7,7 @@ description: The fields of Hearthmead, Lake Wyndmere, the Upside-Down Meadows, a
 
 [[Session 31 - Tarul Var|← Session 31]]
 
-*14–17/3/0006 WL.*
+*14–17/3/0006 WL.* What they explored and what was left behind: [[Expedition - Session 32|Expedition Report]].
 
 ## Back to the city
 
@@ -33,6 +33,7 @@ There they decided to look for Varek, the friend of [[Bram]]. He had said he was
 - In [[E7]], two black dragons were fighting an enormous creature with an exoskeleton, the size of a large building.
 - In the Upside-Down Meadows they met a storm giant.
 - They passed through the Garden of Petrified Flowers.
+- They left in a hurry. The enormous creature still roams there, and the hex was not fully explored.
 
 ## Varek's dagger
 

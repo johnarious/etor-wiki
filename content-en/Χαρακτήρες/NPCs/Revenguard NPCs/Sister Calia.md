@@ -9,7 +9,7 @@ aliases:
 
 > “Even the darkest night eventually gives way to the dawn.”
 
-A healer of Selûne in [[Revenguard]]. She believes everyone deserves a chance at redemption, and she remains composed even in terrifying situations. She speaks softly but with deep conviction, often in images of the sky and the moon.
+A healer of [[Θεοί/index#Selûne|Selûne]] in [[Revenguard]]. She believes everyone deserves a chance at redemption, and she remains composed even in terrifying situations. She speaks softly but with deep conviction, often in images of the sky and the moon.
 
 ## What we know
 

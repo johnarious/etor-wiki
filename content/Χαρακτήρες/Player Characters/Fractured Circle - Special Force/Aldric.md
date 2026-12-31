@@ -10,7 +10,7 @@ description: Ιππότης του Edar. Έχασε τη μέντορά του �
 **Παίκτης:** Βασίλης Στερ.
 **Party:** [[Χαρακτήρες/Player Characters/Fractured Circle - Special Force/index|Fractured Circle: Special Force]]
 
-Aldric Vale, «ο Ορκισμένος». Human, paladin (Oath of Vengeance), ιππότης του Edar.
+Aldric Vale, «ο Ορκισμένος». Human, paladin (Oath of Vengeance), ιππότης του [[Θεοί/index#Edar|Edar]].
 
 > «Ορκίστηκα στον Edar ότι όσοι την πήραν θα πληρώσουν. Δεν ζήτησα συγχώρεση γι’ αυτό τον όρκο.»
 
@@ -46,6 +46,7 @@ Aldric Vale, «ο Ορκισμένος». Human, paladin (Oath of Vengeance), ι
 
 - **Ser Hadrian Drene, «ο Σπασμένος Ζυγός».** Ο προδότης της ενέδρας. Φοράει μαύρη πανοπλία με τον ήλιο του Edar ραγισμένο. Ο Aldric ζήτησε από τον [[Severin Hale]] να βρει πληροφορίες γι’ αυτόν.
 - **[[The White Mask|Η Λευκή Μάσκα]].** Η αρχηγός της [[Cult of the Dragon]]. Αυτή έσκυψε πάνω από την Ilsabet, για τα πειράματα στους [[Temples of Extraction]]. Είναι ο πρώτος στόχος του Vow of Enmity του. Θέλει να σταθούν μπροστά στον Edar και αυτή και ο Drene.
+- **Tarul Var.** Ο lich που κάνει κουμάντο στο [[Doomvault]]. Αυτός σκότωσε την Ilsabet. Τον νίκησαν στο [[Session 31 - Tarul Var|Session 31]], αλλά το έσκασε.
 - **Ένα ίχνος.** Στο [[E1|Hearthmead]], μια κοπέλα είδε το Τάγμα του Pelor να πηγαίνει νότια, για τις φωτιές. Έψαχναν την Ilsabet ([[Session 32 - Explore the Hills|Session 32]]).
 
 ## Επαφές
