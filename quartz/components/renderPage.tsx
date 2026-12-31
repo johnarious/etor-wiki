@@ -125,13 +125,15 @@ export function pageResources(
   // Offline, the index comes from static/contentIndex.js, loaded with a <script>: a browser
   // blocks fetch() on a site opened from disk.
   const offlineIndexPath = joinSegments(baseDir, "static/contentIndex.js")
+  // Etor: "no-cache" asks the server whether the index changed (a 304 if not). GitHub Pages lets
+  // browsers keep it for 10 minutes, so the menu and the search missed pages that were just added.
   const fetchData = isOffline(ctx?.argv)
     ? `const fetchData = new Promise((resolve) => {` +
       `const s = document.createElement("script"); s.src = "${offlineIndexPath}";` +
       `s.onload = () => resolve(window.${OFFLINE_CONTENT_INDEX_GLOBAL} ?? {});` +
       `s.onerror = () => { console.warn("[Quartz] Could not load ${offlineIndexPath}; is configuration.contentIndex disabled?"); resolve({}) };` +
       `document.head.appendChild(s) });`
-    : `const fetchData = fetch("${contentIndexPath}")` +
+    : `const fetchData = fetch("${contentIndexPath}", { cache: "no-cache" })` +
       `.then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json() })` +
       `.catch(e => { console.warn("[Quartz] Could not load ${contentIndexPath} (" + e.message + "); is configuration.contentIndex disabled?"); return {} });`
   const contentIndexScript =
