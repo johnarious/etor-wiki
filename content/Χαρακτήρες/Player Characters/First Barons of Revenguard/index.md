@@ -52,6 +52,7 @@ aliases:
 **Σε εξέλιξη**
 - **Govraxas:** Να φτιάξει στρατό και να γυρίσει στη Zyrraketh
 - **Govraxas:** Να βρει τον Tensai
+- **Govraxas:** Να μάθει αν είναι το golden child της προφητείας
 - **Las:** Να σκοτώσει το Roc *(+5 Plot Points)*
 - **Rumi:** Να βρει τον πατέρα της
 - **Rumi:** Να πάρει πίσω τη Rika

@@ -43,9 +43,32 @@ What belongs to the whole party. If you find, give away or use up something, tel
 A personal quest gives 1 Plot Point for every session in which you try to achieve it.
 
 **In progress**
+- **Aldric:** Bring Ser Hadrian Drene before Edar
+- **Aldric:** Bring the [[The White Mask|White Mask]] before Edar
+- **Aldric:** Keep the law of Edar alive
+- **Bram:** Bring down the officer, Ser Cassian Veren
+- **Bram:** Get to the leader, Commander Solen Karr
+- **Bram:** Find the mortal arsenal he needs to do it
+- **Bram:** Find Varek
+- **Daven Vigil:** Find where the blue lights in the Necropolis of Eldarion come from
+- **Daven Vigil:** Learn who the apprentice feared so much that he burned himself rather than talk
+- **Daven Vigil:** Decide whether to tell Ser Halvard about the hooded woman
+- **Nuri:** Learn what the [[The White Mask|White Mask]] is doing
+- **Nuri:** Learn what the voices he hears are
 - **Sehrevin:** Find Mergrim
-- **Sehrevin:** Kill his sister
+- **Sehrevin:** Kill his sister, Tsunyasa
+- **Sehrevin:** Learn what happened to his brother, Elios
+- **Sehrevin:** Learn the truth about his house, the Sorvin'Saar
 - **Sehrevin:** Take revenge on Phaia
+- **Valu:** Find [[Ilsa]]'s notes, and why the return of the three succeeded
+- **Valu:** Free the three from anything that ties them to Ilsa
+- **Valu:** Find the stranger who left him the silver coin
+- **Valu:** Make new potions
+- **Valu:** Open a house of healing in [[Everhope]]
+- **Zodos:** Find Moleth
+- **Zodos:** Find the lost artifact of the Sorvin'Saar
+- **Zodos:** Learn who the diabolist is who was after it
+- **Zodos:** Clear his name, and get back in touch with the Honor Guard
 
 **Completed**
 - **Aldric:** Find Ilsabet

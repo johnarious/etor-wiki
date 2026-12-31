@@ -34,9 +34,15 @@ A personal quest gives 1 Plot Point for every session in which you try to achiev
 
 **In progress**
 - **Clank-9:** Cure his leg
+- **Hadarious:** Understand magic
 - **Kravagos:** Become immortal
+- **Kravagos:** Perfect his own hybrid magic
+- **Kravagos:** Learn what role the flying Kaer of the drow has in mind for him
 - **Nyx:** Destroy Zellix Phor
 - **Nyx:** Make his house number one
 - **Nyx:** Kill his sisters and his mother
 - **Nyx:** Bring equality to the men
 - **Rhinar:** Become king of the Titanwilds
+- **Sir Godric:** Keep Elira and Lyanna safe
+- **Sir Godric:** Find threats before they reach the gates
+- **Sir Godric:** Learn what his nightmares mean

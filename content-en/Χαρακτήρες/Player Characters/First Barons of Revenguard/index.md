@@ -52,6 +52,7 @@ A personal quest gives 1 Plot Point for every session in which you try to achiev
 **In progress**
 - **Govraxas:** Build an army and return to Zyrraketh
 - **Govraxas:** Find Tensai
+- **Govraxas:** Learn whether he is the golden child of the prophecy
 - **Las:** Kill the Roc *(+5 Plot Points)*
 - **Rumi:** Find Father
 - **Rumi:** Get Rika Back
